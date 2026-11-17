@@ -1,0 +1,45 @@
+{
+  "id": "soured-milk",
+  "name": "Soured Milk",
+  "kind": "ingredient",
+  "category": "dairy",
+  "names": {
+    "notToBeConfusedWith": [
+      { "name": "Yoghurt", "note": "Thickened, set milk. Soured milk here is the thinner cultured drink, which is churned or drunk as it is rather than set." }
+    ]
+  },
+  "forms": [
+    {
+      "id": "buttermilk",
+      "label": "Cultured buttermilk, low fat",
+      "proseName": "cultured buttermilk",
+      "abvPercent": 0,
+      "densityGPerMl": 1.03,
+      "densitySource": "estimated",
+      "sugarGPer100": 5.36,
+      "nutritionPer100g": { "kcal": 40, "carbohydrateG": 4.79, "sugarsG": 5.36, "proteinG": 3.31, "fatG": 1.07, "fibreG": 0, "sodiumMg": 148 },
+      "animalOrigin": "dairy",
+      "allergenTags": ["dairy"],
+      "containsCaffeine": false,
+      "sourceDataset": "USDA FoodData Central (SR Legacy)",
+      "sourceId": "170874",
+      "sourceNote": "Milk, buttermilk, fluid, cultured, lowfat. Public domain. The record's own density is not used; the dairy-whole class stands in, marked estimated, for a cultured liquid of similar solids."
+    },
+    {
+      "id": "amasi",
+      "label": "Cultured milk, reduced fat",
+      "proseName": "soured milk",
+      "abvPercent": 0,
+      "densityGPerMl": 1.03,
+      "densitySource": "estimated",
+      "sugarGPer100": 5.3,
+      "nutritionPer100g": { "kcal": 56, "carbohydrateG": 5.3, "sugarsG": 5.3, "proteinG": 4.1, "fatG": 2, "fibreG": 0, "sodiumMg": 105 },
+      "animalOrigin": "dairy",
+      "allergenTags": ["dairy"],
+      "containsCaffeine": false,
+      "sourceDataset": "USDA FoodData Central (SR Legacy)",
+      "sourceId": "167697",
+      "sourceNote": "Milk, buttermilk, fluid, cultured, reduced fat. Public domain. Used as the nearest USDA record for amasi, which the Wikipedia article describes as a thick, sour milk made from unpasteurised cow's milk, usually whole, so the figures are approximate for amasi. Density from the dairy-whole class, marked estimated."
+    }
+  ]
+}

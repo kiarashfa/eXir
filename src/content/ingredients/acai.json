@@ -1,0 +1,26 @@
+{
+  "id": "acai",
+  "name": "Açaí",
+  "kind": "ingredient",
+  "category": "fruit",
+  "countryOfOrigin": "Brazil",
+  "names": {
+    "searchOnly": ["acai", "açaí berry", "acai berry", "euterpe oleracea"]
+  },
+  "forms": [
+    {
+      "id": "frozen-pulp",
+      "label": "Frozen pulp",
+      "proseName": "frozen açaí pulp",
+      "abvPercent": 0,
+      "densityGPerMl": 1.05,
+      "densitySource": "estimated",
+      "animalOrigin": "none",
+      "allergenTags": [],
+      "containsCaffeine": false,
+      "sourceDataset": "Open Food Facts (barcode 7898067460201)",
+      "sourceId": "7898067460201",
+      "sourceNote": "The reference pack is a frozen Brazilian açaí pulp listed on Open Food Facts. The source is the fruit as pulp, sold frozen; the Wikipedia article on the palm confirms that pulp is the form it is sold in for food manufacture and retail. The listing carries no sugar, energy or nutrition figure, so none is set and the drink's sugar comes from its banana and honey. Density is the banana-class figure, marked estimated, because the listing publishes none."
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+---
+id: classic
+label: Classic
+name: Bicerin
+subtitle: Espresso, thick hot chocolate and frothed milk poured in layers in a small heat-proof glass, drunk without stirring.
+defaultDrinks: 1
+method: layered
+dilutionClass: none
+glasswareRef: toddy-mug
+iceStyle: none
+servedOverIce: false
+bitterness: medium
+batchable: none
+batchNote: >-
+  Layered to order in the glass. The three layers are kept apart only while the
+  drink is still hot, so the chocolate is melted and poured as it is served.
+zeroProof: true
+difficulty: Medium
+tags:
+  category: [coffee]
+  origin: [italy]
+  method: [layered]
+names:
+  notToBeConfusedWith:
+    - name: Caffè mocha
+      note: Espresso and chocolate stirred together into one drink; the bicerin keeps the coffee, chocolate and milk in separate layers that are drunk without mixing.
+brew:
+  method: espresso
+  doseRef: coffee
+  waterRef: water
+  waterTempC: 93
+  grind: fine
+  contactSec: 28
+  yieldMl: 36
+ingredients:
+  - id: coffee
+    ingredientRef: coffee-beans
+    formRef: roasted
+    amount: 18
+    unit: g
+    consumedFraction: 0.2
+    consumedFractionNote: >-
+      About a fifth of the dose dissolves into the shot and the rest stays in the
+      puck, the middle of the Specialty Coffee Association's published extraction
+      band.
+  - id: water
+    ingredientRef: water
+    formRef: standard
+    amount: 50
+    unit: ml
+  - id: chocolate
+    ingredientRef: dark-chocolate
+    formRef: standard
+    amount: 15
+    unit: g
+  - id: milk
+    ingredientRef: milk
+    formRef: whole
+    amount: 60
+    unit: ml
+steps:
+  - { id: grind, durationSec: 45, type: active, phase: prep }
+  - { id: ganache, durationSec: 60, type: active, phase: make }
+  - { id: froth, durationSec: 30, type: active, phase: make }
+  - { id: extract, durationSec: 28, type: active, phase: make }
+  - { id: layer, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: layer
+    text: >-
+      The drink is layered rather than stirred: the thick chocolate goes in first,
+      then the espresso, then the frothed milk over the top, so each mouthful
+      moves between the three without mixing them.
+  - kind: pitfall
+    text: >-
+      Chocolate melted too thin turns the base into a hot milk and loses the body
+      that the layer is meant to hold. The ganache should pour slowly off the spoon.
+makeAhead:
+  aheadInstructions: >-
+    The chocolate can be melted into the milk ahead and kept warm, but the espresso
+    is pulled and the milk frothed for each glass.
+  freezable: false
+---
+
+<Step id="grind">
+  Grind the <Qty ref="coffee"/> fine for the espresso machine.
+</Step>
+
+<Step id="ganache">
+  Melt the <Qty ref="chocolate"/> into a little of the <Qty ref="milk"/> over gentle
+  heat until it is a thick, hot ganache, taking <Dur step="ganache"/> over it.
+</Step>
+
+<Step id="froth">
+  Froth the rest of the milk with steam until it is hot and softly foamed, taking
+  <Dur step="froth"/>.
+</Step>
+
+<Step id="extract">
+  Pull the <Qty ref="water"/> through the grounds at <Temp c={93}/> for
+  <Dur step="extract"/> over the ganache in the glass.
+</Step>
+
+<Step id="layer">
+  Spoon the frothed milk over the top of the espresso and serve at once, taking
+  <Dur step="layer"/> to finish the glass.
+</Step>

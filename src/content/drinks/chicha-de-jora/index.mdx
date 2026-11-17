@@ -1,0 +1,92 @@
+---
+id: classic
+label: Classic
+name: Chicha de Jora
+subtitle: Sprouted yellow maize boiled into a sweet wort, cooled and fermented for several days into a mildly alcoholic corn drink.
+defaultDrinks: 8
+method: fermented
+dilutionClass: none
+glasswareRef: collins
+iceStyle: none
+servedOverIce: false
+bitterness: none
+batchable: none
+batchNote: >-
+  Each batch is its own ferment: the wort is boiled, cooled and fermented in one vessel for days, and it cannot be split into portions that each start their own fermentation.
+zeroProof: false
+difficulty: Medium
+names:
+  notToBeConfusedWith:
+    - name: Chicha Morada
+      note: A purple corn drink from the Andes that is boiled and cooled without fermentation, so it is not alcoholic. Chicha de jora is fermented from sprouted yellow maize.
+ferment:
+  stages:
+    - { id: f1, label: Primary, days: 5, tempC: [18, 24], sealed: false }
+  developsAlcohol: true
+  estimatedAbvRange: [1, 3]
+  safetyNote: >-
+    Keep the vessel covered loosely rather than sealed, since the fermentation gives off gas. A brew that smells sharply of solvent or shows pink, orange or fuzzy growth on its surface has spoiled and should be discarded rather than tasted.
+tags:
+  category: [kitchen-ferment]
+  origin: [south-america]
+  method: [fermented]
+ingredients:
+  - id: jora
+    ingredientRef: jora-corn
+    formRef: sprouted
+    amount: 250
+    unit: g
+    consumedFraction: 0
+    consumedFractionNote: >-
+      The sprouted maize is boiled into the wort and strained out again before the ferment. It is not an input to the finished drink, and its sugar is counted through the ferment.
+  - id: water
+    ingredientRef: water
+    formRef: standard
+    amount: 2000
+    unit: ml
+  - id: sugar
+    ingredientRef: piloncillo
+    formRef: cone
+    amount: 50
+    unit: g
+steps:
+  - { id: boil, durationSec: 3600, type: active, phase: prep }
+  - { id: strain, durationSec: 120, type: active, phase: prep }
+  - { id: cool, durationSec: 7200, type: passive, phase: rest }
+  - { id: ferment, durationSec: 432000, type: passive, phase: rest }
+  - { id: serve, durationSec: 30, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: boil
+    text: >-
+      The sprouted maize is boiled into a sweet wort before the ferment begins, because the yeast needs the sugars the sprouting has released, and the drink is what that wort becomes.
+  - kind: pitfall
+    text: >-
+      Left to ferment in a closed container the brew gains pressure and sourness together. Keep it covered loosely and taste it on the fifth day, when the sourness is what defines the drink.
+makeAhead:
+  aheadInstructions: >-
+    The brew is made as one ferment and is best drunk on the day it is ready; it sours further if it is kept.
+  batchKeepDays: 2
+  batchStorage: refrigerated and covered loosely
+  freezable: false
+---
+
+<Step id="boil">
+  Boil the <Qty ref="jora"/> in the <Qty ref="water"/> for <Dur step="boil"/>, until the grain has softened and the liquid has taken on the colour of the malt.
+</Step>
+
+<Step id="strain">
+  Strain the wort into a clean earthenware or glass vessel, discarding the grain, and stir in the <Qty ref="sugar"/>.
+</Step>
+
+<Step id="cool">
+  Leave the wort to cool to room temperature before anything is added to it.
+</Step>
+
+<Step id="ferment">
+  Cover loosely and let the brew ferment for <Dur step="ferment"/>, until it has turned sharp and faintly fizzy.
+</Step>
+
+<Step id="serve">
+  Strain once more into a jug and serve cold in a glass.
+</Step>

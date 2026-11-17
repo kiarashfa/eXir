@@ -1,0 +1,21 @@
+{
+  "id": "jora-corn",
+  "name": "Jora Corn",
+  "kind": "ingredient",
+  "category": "grain",
+  "names": {
+    "searchOnly": ["jora", "sprouted maize", "malted maize"]
+  },
+  "forms": [
+    {
+      "id": "sprouted",
+      "label": "Sprouted maize",
+      "proseName": "sprouted jora maize",
+      "abvPercent": 0,
+      "animalOrigin": "none",
+      "allergenTags": [],
+      "containsCaffeine": false,
+      "sourceNote": "Jora is a yellow maize sprouted to release its starch as malt sugar, per the Wikipedia article on chicha de jora. No loaded dataset gives figures for sprouted maize. The grain is boiled and strained out of the wort, so it adds no volume and no figures are stated. The sugar the wort gives the ferment is charged through the ferment's declared alcohol, not from this record."
+    }
+  ]
+}

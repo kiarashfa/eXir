@@ -1,0 +1,90 @@
+---
+id: classic
+label: Classic
+name: El Presidente
+subtitle: White rum, dry and bianco vermouth, orange curaçao and grenadine, stirred and strained up.
+defaultDrinks: 1
+method: stirred
+dilutionClass: stirred
+glasswareRef: coupe
+iceStyle: none
+servedOverIce: false
+bitterness: low
+batchable: full
+difficulty: Easy
+family: old-fashioned
+tags:
+  category: [cocktail]
+  origin: [caribbean]
+  method: [stirred]
+ingredients:
+  - id: rum
+    ingredientRef: white-rum
+    formRef: gold
+    amount: 50
+    unit: ml
+  - id: dry-vermouth
+    ingredientRef: dry-vermouth
+    formRef: standard
+    amount: 15
+    unit: ml
+  - id: bianco
+    ingredientRef: blanc-vermouth
+    formRef: standard
+    amount: 15
+    unit: ml
+  - id: curacao
+    ingredientRef: orange-curacao
+    formRef: standard
+    amount: 10
+    unit: ml
+  - id: grenadine
+    ingredientRef: grenadine
+    amount: 2.5
+    unit: ml
+  - id: orange
+    ingredientRef: orange
+    amount: 140
+    unit: g
+    garnish: true
+    consumedFraction: 0
+    consumedFractionNote: >-
+      A strip of zest is cut, expressed over the surface and dropped in. The rest of the fruit is not part of the drink, but it is still bought.
+steps:
+  - { id: chill, durationSec: 30, type: active, phase: prep }
+  - { id: combine, durationSec: 20, type: active, phase: make }
+  - { id: stir, durationSec: 25, type: active, phase: make }
+  - { id: strain, durationSec: 15, type: active, phase: make }
+  - { id: garnish, durationSec: 20, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: stir
+    text: >-
+      Every component is a spirit, a wine or a syrup, so the drink is stirred to a clear, chilled finish. The grenadine is a sugar syrup and would not stay evenly mixed through a shaken drink, which is why the stir is the method rather than a shake.
+  - kind: pitfall
+    text: >-
+      The curaçao must be an orange one, and a dry one. A blue curaçao is the wrong bottle for this drink, which is built on a dry orange curaçao and would take on a colour and a sweetness the recipe does not call for.
+---
+
+<Step id="chill">
+  Chill a coupe.
+</Step>
+
+<Step id="combine">
+  Combine the <Qty ref="rum"/>, the <Qty ref="dry-vermouth"/>, the
+  <Qty ref="bianco"/>, the <Qty ref="curacao"/> and the <Qty ref="grenadine"/>
+  in a mixing glass filled with cubed ice.
+</Step>
+
+<Step id="stir">
+  Stir for <Dur step="stir"/>, until the outside of the glass is frosted.
+</Step>
+
+<Step id="strain">
+  Strain into the chilled coupe, leaving the ice behind.
+</Step>
+
+<Step id="garnish">
+  Cut a strip of zest from the orange, express it over the surface of the drink
+  and use it as the garnish.
+</Step>

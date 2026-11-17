@@ -1,0 +1,32 @@
+{
+  "id": "grappa",
+  "name": "Grappa",
+  "kind": "ingredient",
+  "category": "grappa",
+  "pantryStaple": false,
+  "names": {
+    "searchOnly": ["grappa di vinaccia", "marc brandy"]
+  },
+  "forms": [
+    {
+      "id": "standard",
+      "label": "Grappa, 40% ABV",
+      "proseName": "grappa",
+      "abvPercent": 40,
+      "densityGPerMl": 0.95,
+      "densitySource": "estimated",
+      "sugarGPer100": 0,
+      "acidPercent": 0,
+      "nutritionPer100g": {
+        "kcal": 231,
+        "carbohydrateG": 0
+      },
+      "animalOrigin": "none",
+      "allergenTags": [],
+      "containsCaffeine": false,
+      "sourceDataset": "USDA FoodData Central (SR Legacy)",
+      "sourceId": "174815",
+      "sourceNote": "Energy and carbohydrate are the USDA figures for distilled spirit at 80 proof, the record the gin records use, since no grappa record exists. Grappa is distilled from pomace and is unsweetened, so the sugar is zero. The density is the spirit class at 40% ABV, marked estimated, because the record is a figure for a spirit in general rather than a measurement of grappa."
+    }
+  ]
+}

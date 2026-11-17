@@ -1,0 +1,101 @@
+---
+id: classic
+label: Classic
+name: John Collins
+subtitle: Bourbon, lemon and sugar shaken, then topped with soda water in a tall glass.
+defaultDrinks: 1
+method: shaken
+dilutionClass: shaken
+glasswareRef: collins
+iceStyle: cubed
+servedOverIce: true
+bitterness: none
+batchable: partial
+batchNote: >-
+  The bourbon, lemon and syrup can be pre-shaken and chilled, but the soda
+  water is poured to order so it keeps its fizz into the glass.
+zeroProof: false
+family: highball
+familyRole: canonical
+difficulty: Easy
+tags:
+  category: [cocktail]
+  origin: [british-isles]
+  method: [shaken]
+names:
+  notToBeConfusedWith:
+    - name: Tom Collins
+      note: >-
+        The gin version of the same build. A John Collins in this sense is made
+        with whiskey, and a Tom Collins with gin.
+ingredients:
+  - id: bourbon
+    ingredientRef: bourbon
+    formRef: standard
+    amount: 45
+    unit: ml
+  - id: lemon
+    ingredientRef: lemon-juice
+    formRef: fresh
+    amount: 22.5
+    unit: ml
+  - id: syrup
+    ingredientRef: simple-syrup
+    formRef: standard
+    amount: 15
+    unit: ml
+  - id: soda
+    ingredientRef: water
+    formRef: soda
+    amount: 45
+    unit: ml
+    addedAfterDilution: true
+  - id: cherry
+    ingredientRef: maraschino-cherry
+    formRef: standard
+    amount: 4
+    unit: g
+    garnish: true
+    consumedFraction: 0
+    consumedFractionNote: >-
+      Dropped in for its look, not usually eaten as part of the drink, so it
+      stays out of the composition.
+steps:
+  - { id: juice, durationSec: 45, type: active, phase: prep }
+  - { id: build, durationSec: 25, type: active, phase: make }
+  - { id: shake, durationSec: 12, type: active, phase: make }
+  - { id: strain, durationSec: 15, type: active, phase: make }
+  - { id: top, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: shake
+    text: >-
+      Bourbon brings caramel and oak where gin brings juniper, so the same
+      measures read rounder. The shake is the same, and the soda is still added
+      last and unshaken, for the same reason as in the gin version.
+  - kind: pitfall
+    text: >-
+      A John Collins and a Tom Collins look identical in a Collins glass. The
+      only difference is the base spirit, so the order has to name it.
+---
+
+<Step id="juice">
+  Squeeze the <Qty ref="lemon"/> and strain out the pips and pulp.
+</Step>
+
+<Step id="build">
+  Combine the <Qty ref="bourbon"/>, the <Qty ref="lemon"/> and the
+  <Qty ref="syrup"/> in a shaker with cubed ice.
+</Step>
+
+<Step id="shake">
+  Shake for <Dur step="shake"/> until the tin frosts over.
+</Step>
+
+<Step id="strain">
+  Strain into a collins glass filled with fresh cubed ice.
+</Step>
+
+<Step id="top">
+  Top with the <Qty ref="soda"/> and drop in the <Qty ref="cherry"/>.
+</Step>

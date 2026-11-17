@@ -1,0 +1,81 @@
+---
+id: classic
+label: Classic
+name: Seedlip and Tonic
+subtitle: Spice 94 and tonic water over ice, with no alcohol in the glass.
+defaultDrinks: 1
+method: built
+dilutionClass: built-over-ice
+glasswareRef: collins
+iceStyle: cubed
+servedOverIce: true
+bitterness: low
+batchable: none
+zeroProof: true
+family: highball
+familyRole: riff
+difficulty: Easy
+tags:
+  category: [zero-proof]
+  origin: [british-isles]
+  method: [built]
+names:
+  notToBeConfusedWith:
+    - name: Gin and Tonic
+      note: >-
+        The same serve with gin in place of the spirit. Seedlip is not gin and
+        has no alcohol, so this drink is alcohol-free.
+ingredients:
+  - id: seedlip
+    ingredientRef: seedlip
+    formRef: spice-94
+    amount: 40
+    unit: ml
+  - id: tonic
+    ingredientRef: tonic-water
+    formRef: standard
+    amount: 120
+    unit: ml
+  - id: lime
+    ingredientRef: lime
+    formRef: standard
+    amount: 20
+    unit: g
+    garnish: true
+    consumedFraction: 0
+    consumedFractionNote: >-
+      A wedge set on the rim. The juice is not counted, and the rest of the
+      fruit is still bought.
+steps:
+  - { id: build, durationSec: 20, type: active, phase: make }
+  - { id: top, durationSec: 15, type: active, phase: make }
+  - { id: lift, durationSec: 5, type: active, phase: make }
+  - { id: garnish, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: lift
+    text: >-
+      The tonic is poured last and lifted once. With no alcohol in the glass,
+      the bitterness and sweetness come from the tonic alone, so its fizz is the
+      only lift the drink has.
+  - kind: pitfall
+    text: >-
+      A tonic that has been open loses the carbonation that carries the botanicals.
+      Pour from a fresh bottle, or the drink tastes like a flat, bitter soda.
+---
+
+<Step id="build">
+  Pour the <Qty ref="seedlip"/> over cubed ice in a collins glass.
+</Step>
+
+<Step id="top">
+  Top with the <Qty ref="tonic"/>.
+</Step>
+
+<Step id="lift">
+  Lift once with a bar spoon.
+</Step>
+
+<Step id="garnish">
+  Set the <Qty ref="lime"/> wedge on the rim.
+</Step>

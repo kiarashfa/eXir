@@ -1,0 +1,102 @@
+---
+id: classic
+label: Classic
+name: Spritz Veneziano
+subtitle: Still white wine and a red bitter over ice, topped with soda and finished with an olive.
+defaultDrinks: 1
+method: built
+dilutionClass: built-over-ice
+glasswareRef: double-rocks
+iceStyle: cubed
+servedOverIce: true
+bitterness: medium
+batchable: partial
+batchNote: >-
+  The wine and bitter can be measured together and kept cold, but the soda is
+  poured at service so it keeps its fizz.
+zeroProof: false
+family: highball
+familyRole: canonical
+difficulty: Easy
+tags:
+  category: [cocktail]
+  origin: [italy]
+  method: [built]
+  occasion: [aperitivo]
+names:
+  notToBeConfusedWith:
+    - name: Aperol Spritz
+      note: >-
+        The same spritz shape with Aperol and prosecco. Aperol is a different
+        bitter, lower in strength and sweeter, and it is the drink most people now mean.
+ingredients:
+  - id: wine
+    ingredientRef: white-wine
+    formRef: standard
+    amount: 60
+    unit: ml
+  - id: bitter
+    ingredientRef: campari
+    formRef: standard
+    amount: 40
+    unit: ml
+  - id: soda
+    ingredientRef: water
+    formRef: soda
+    amount: 20
+    unit: ml
+    addedAfterDilution: true
+  - id: olive
+    ingredientRef: olive
+    formRef: green-brined
+    amount: 5
+    unit: g
+    garnish: true
+    consumedFraction: 0
+    consumedFractionNote: >-
+      Skewered and set on the rim. The olive is not eaten as part of the drink,
+      and its brine is not counted.
+  - id: peel
+    ingredientRef: orange
+    formRef: standard
+    amount: 5
+    unit: g
+    garnish: true
+    consumedFraction: 0
+    consumedFractionNote: >-
+      A twist of peel expressed over the glass and then discarded. Only the
+      oil reaches the drink.
+steps:
+  - { id: build, durationSec: 20, type: active, phase: make }
+  - { id: top, durationSec: 15, type: active, phase: make }
+  - { id: stir, durationSec: 10, type: active, phase: make }
+  - { id: twist, durationSec: 20, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: top
+    text: >-
+      The soda goes in last and is stirred only briefly. For a spritz the bubbles
+      are the point of the top, and a long stir knocks them out.
+  - kind: pitfall
+    text: >-
+      A still white wine opened for a day loses the freshness the drink depends
+      on. Use a bottle opened for this drink.
+---
+
+<Step id="build">
+  Fill a double rocks glass with cubed ice, then pour in the <Qty ref="wine"/>
+  and the <Qty ref="bitter"/>.
+</Step>
+
+<Step id="top">
+  Top with the <Qty ref="soda"/>, pouring it down the side of the glass.
+</Step>
+
+<Step id="stir">
+  Stir briefly for <Dur step="stir"/>, so the soda is not knocked flat.
+</Step>
+
+<Step id="twist">
+  Express the <Qty ref="peel"/> over the glass and discard it, then skewer the
+  <Qty ref="olive"/> and set it on the rim.
+</Step>

@@ -1,0 +1,25 @@
+{
+  "id": "creme-de-cassis",
+  "name": "Crème de cassis",
+  "kind": "ingredient",
+  "category": "liqueur",
+  "names": {
+    "searchOnly": ["cassis liqueur", "blackcurrant liqueur"]
+  },
+  "forms": [
+    {
+      "id": "standard",
+      "label": "Standard",
+      "proseName": "crème de cassis",
+      "abvPercent": 15,
+      "densityGPerMl": 1.09,
+      "densitySource": "estimated",
+      "animalOrigin": "none",
+      "allergenTags": [],
+      "containsCaffeine": false,
+      "sourceDataset": "Wikipedia (Crème de cassis)",
+      "sourceId": "https://en.wikipedia.org/wiki/Cr%C3%A8me_de_cassis",
+      "sourceNote": "Blackcurrants are soaked in alcohol, then sugar is added. The article states the bottling strength as 15% ABV, which is the figure used here. It gives no sugar figure, so sugar and energy are omitted rather than estimated; the composition therefore understates this liqueur's sweetness. No density was published, so the sweetened-liqueur class is used and marked estimated."
+    }
+  ]
+}

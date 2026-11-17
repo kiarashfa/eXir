@@ -1,0 +1,95 @@
+---
+id: classic
+label: Classic
+name: Espresso Macchiato
+subtitle: A single espresso marked with a spoonful of foamed milk, the milk only enough to stain the crema.
+defaultDrinks: 1
+method: brewed
+dilutionClass: none
+glasswareRef: espresso-cup
+iceStyle: none
+servedOverIce: false
+bitterness: medium
+batchable: none
+batchNote: >-
+  Pulled and marked to order. The foam sits on the crema for a short time and
+  then sinks, so the milk is added as the shot is poured.
+zeroProof: true
+difficulty: Medium
+tags:
+  category: [coffee]
+  origin: [italy]
+  method: [brewed]
+names:
+  notToBeConfusedWith:
+    - name: Latte macchiato
+      note: "The reverse: a glass of steamed milk with a shot of espresso poured into it, rather than a shot with a spoonful of milk on top."
+brew:
+  method: espresso
+  doseRef: coffee
+  waterRef: water
+  waterTempC: 93
+  grind: fine
+  contactSec: 28
+  yieldMl: 36
+ingredients:
+  - id: coffee
+    ingredientRef: coffee-beans
+    formRef: roasted
+    amount: 18
+    unit: g
+    consumedFraction: 0.2
+    consumedFractionNote: >-
+      About a fifth of the dose dissolves into the shot and the rest stays in the
+      puck, the middle of the Specialty Coffee Association's published extraction
+      band.
+  - id: water
+    ingredientRef: water
+    formRef: standard
+    amount: 50
+    unit: ml
+  - id: milk
+    ingredientRef: milk
+    formRef: whole
+    amount: 10
+    unit: ml
+steps:
+  - { id: grind, durationSec: 45, type: active, phase: prep }
+  - { id: foam, durationSec: 20, type: active, phase: make }
+  - { id: extract, durationSec: 28, type: active, phase: make }
+  - { id: mark, durationSec: 10, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: foam
+    text: >-
+      The milk is warmed and given only a thin layer of foam, enough to sit on the
+      shot as a mark and not enough to change the cup. A spoonful of foam is what
+      makes the drink a macchiato, and a larger pour makes it a different drink.
+  - kind: pitfall
+    text: >-
+      Too much milk turns the cup into a small cortado, pale and softened all the
+      way through. The point of the drink is the dark shot with the mark on top.
+makeAhead:
+  aheadInstructions: >-
+    Nothing is made ahead. The milk is foamed and the shot pulled together.
+  freezable: false
+---
+
+<Step id="grind">
+  Grind the <Qty ref="coffee"/> fine for the espresso machine.
+</Step>
+
+<Step id="foam">
+  Warm the <Qty ref="milk"/> and give it just enough air to make a thin foam,
+  taking <Dur step="foam"/> over the jug.
+</Step>
+
+<Step id="extract">
+  Pull the <Qty ref="water"/> through the grounds at <Temp c={93}/> for
+  <Dur step="extract"/>, so the crema builds on top of the cup.
+</Step>
+
+<Step id="mark">
+  Spoon a little of the foam onto the crema, taking <Dur step="mark"/> to place it,
+  and serve at once.
+</Step>

@@ -1,0 +1,80 @@
+---
+id: classic
+label: Classic
+name: Dalgona Coffee
+subtitle: Instant coffee, sugar and hot water whipped into a stiff tan cream, spooned over cold milk.
+defaultDrinks: 1
+method: whisked
+dilutionClass: none
+glasswareRef: mug
+iceStyle: none
+servedOverIce: false
+bitterness: low
+batchable: none
+batchNote: >-
+  Whipped by hand as the drink is made. The foam holds for a short time and
+  then settles into the milk, so the cream is whipped just before it is spooned on.
+zeroProof: true
+difficulty: Easy
+tags:
+  category: [coffee]
+  origin: [china]
+  method: [whisked]
+names:
+  notToBeConfusedWith:
+    - name: Dalgona
+      note: The Korean honeycomb toffee the drink is named for; the coffee contains no toffee and is a whipped cream on milk.
+    - name: Beaten coffee
+      note: The Indian whipped coffee, phenti hui, which is close to this recipe but pours the milk over the whipped mix rather than the mix onto the milk.
+ingredients:
+  - id: instant
+    ingredientRef: instant-coffee
+    formRef: standard
+    amount: 10
+    unit: g
+  - id: sugar
+    ingredientRef: granulated-sugar
+    formRef: standard
+    amount: 10
+    unit: g
+  - id: water
+    ingredientRef: water
+    formRef: standard
+    amount: 15
+    unit: ml
+  - id: milk
+    ingredientRef: milk
+    formRef: whole
+    amount: 200
+    unit: ml
+steps:
+  - { id: whip, durationSec: 180, type: active, phase: make }
+  - { id: spoon, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: whip
+    text: >-
+      Equal parts of coffee, sugar and hot water are beaten until the mix lightens
+      and stiffens to a tan cream. The sugar and the instant coffee carry the
+      structure, so there is no need for cream or an egg.
+  - kind: pitfall
+    text: >-
+      Whipping with cold water instead of hot never stiffens the cream, and the
+      spoonful sinks into the milk as a sludge rather than sitting on it.
+makeAhead:
+  aheadInstructions: >-
+    The cream is whipped as the drink is made. It does not keep, so nothing is
+    made ahead.
+  freezable: false
+---
+
+<Step id="whip">
+  Beat the <Qty ref="instant"/>, the <Qty ref="sugar"/> and the <Qty ref="water"/>
+  together with a whisk or an electric beater for <Dur step="whip"/>, until the
+  mix is a stiff, pale tan cream.
+</Step>
+
+<Step id="spoon">
+  Pour the <Qty ref="milk"/> into a mug, then spoon the cream over the top and
+  leave it to sit for <Dur step="spoon"/> before stirring it in.
+</Step>

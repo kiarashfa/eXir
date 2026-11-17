@@ -1,0 +1,46 @@
+---
+id: classic
+label: Fresh
+name: Fresh Apple Cider
+subtitle: Unfiltered apple juice pressed from whole apples, served cold and unfermented.
+defaultDrinks: 1
+method: built
+dilutionClass: none
+glasswareRef: highball
+iceStyle: none
+servedOverIce: false
+bitterness: none
+batchable: full
+difficulty: Easy
+zeroProof: true
+tags:
+  category: [juice]
+  origin: [united-states]
+  method: [built]
+  occasion: [party]
+ingredients:
+  - id: cider
+    ingredientRef: apple
+    formRef: juice
+    amount: 250
+    unit: ml
+steps:
+  - { id: chill, durationSec: 30, type: passive, phase: prep }
+  - { id: pour, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: chill
+    text: >-
+      Fresh cider is raw and unpasteurised, so it is kept cold from the press to the glass. It is a short-keeping drink, and the handling matters as much as the flavour.
+  - kind: pitfall
+    text: >-
+      Unpasteurised cider can carry bacteria that cause illness. People with weakened immune systems should drink only pasteurised juice.
+---
+
+<Step id="chill">
+  Chill the <Qty ref="cider"/> of fresh cider in the refrigerator until it is cold.
+</Step>
+
+<Step id="pour">
+  Pour into a chilled highball and serve, with no ice.
+</Step>

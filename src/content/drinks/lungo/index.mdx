@@ -1,0 +1,86 @@
+---
+id: classic
+label: Classic
+name: Lungo
+subtitle: The same dose as an espresso, drawn with twice the water for a longer, thinner cup.
+defaultDrinks: 1
+method: brewed
+dilutionClass: none
+glasswareRef: cappuccino-cup
+iceStyle: none
+servedOverIce: false
+bitterness: low
+batchable: none
+batchNote: >-
+  Pulled to order. A longer pull is the one most likely to go bitter as it stands,
+  so it is poured as it is made.
+zeroProof: true
+difficulty: Medium
+tags:
+  category: [coffee]
+  origin: [italy]
+  method: [brewed]
+names:
+  notToBeConfusedWith:
+    - name: Americano
+      note: An espresso with hot water added after it is pulled; a lungo is extracted with more water through the same bed, so the coffee is drawn differently.
+brew:
+  method: espresso
+  doseRef: coffee
+  waterRef: water
+  waterTempC: 93
+  grind: medium
+  contactSec: 40
+  yieldMl: 80
+ingredients:
+  - id: coffee
+    ingredientRef: coffee-beans
+    formRef: roasted
+    amount: 18
+    unit: g
+    consumedFraction: 0.2
+    consumedFractionNote: >-
+      About a fifth of the dose dissolves into the cup and the rest stays in the
+      puck, the middle of the Specialty Coffee Association's published extraction
+      band. A longer pull dissolves more of the dose, and the figure does not
+      adjust for that.
+  - id: water
+    ingredientRef: water
+    formRef: standard
+    amount: 100
+    unit: ml
+steps:
+  - { id: grind, durationSec: 45, type: active, phase: prep }
+  - { id: tamp, durationSec: 20, type: active, phase: prep }
+  - { id: extract, durationSec: 40, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: grind
+    text: >-
+      The grind is coarser than a standard shot, because a lungo passes twice the
+      water through the same bed and a finer grind would choke the extraction and
+      run the shot bitter.
+  - kind: pitfall
+    text: >-
+      Passing too much water through the grounds adds the harsher, papery flavours
+      that a standard shot never reaches, so a lungo is pulled to its stated yield
+      and stopped there.
+makeAhead:
+  aheadInstructions: >-
+    Nothing is made ahead. The shot is pulled into the cup it is served in.
+  freezable: false
+---
+
+<Step id="grind">
+  Grind the <Qty ref="coffee"/> medium, a little coarser than for a standard shot.
+</Step>
+
+<Step id="tamp">
+  Distribute the grounds evenly in the basket and tamp them level for
+  <Dur step="tamp"/>.
+</Step>
+
+<Step id="extract">
+  Lock in the portafilter and pull the <Qty ref="water"/> through the puck at
+  <Temp c={93}/> for <Dur step="extract"/>, stopping at the stated yield.
+</Step>

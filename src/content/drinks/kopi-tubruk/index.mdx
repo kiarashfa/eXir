@@ -1,0 +1,90 @@
+---
+id: classic
+label: Classic
+name: Kopi Tubruk
+subtitle: Finely ground coffee steeped in hot water in the glass itself, with no filter, and left to settle.
+defaultDrinks: 1
+method: steeped
+dilutionClass: none
+glasswareRef: teacup
+iceStyle: none
+servedOverIce: false
+bitterness: medium
+batchable: none
+batchNote: >-
+  Made in the glass as it is drunk. The grounds settle over the time it takes to
+  finish the cup, so there is nothing to keep.
+zeroProof: true
+difficulty: Easy
+tags:
+  category: [coffee]
+  origin: [southeast-asia]
+  method: [steeped]
+names:
+  notToBeConfusedWith:
+    - name: Kopi susu
+      note: The milk coffee with sweetened condensed milk; tubruk is the black, unfiltered coffee with the grounds left in the glass.
+brew:
+  method: immersion
+  doseRef: coffee
+  waterRef: water
+  waterTempC: 95
+  grind: fine
+  contactSec: 180
+  yieldMl: 130
+ingredients:
+  - id: coffee
+    ingredientRef: coffee-beans
+    formRef: roasted
+    amount: 15
+    unit: g
+    consumedFraction: 0.2
+    consumedFractionNote: >-
+      About a fifth of the dose dissolves into the cup and the rest settles to the
+      bottom of the glass as sediment, the middle of the Specialty Coffee
+      Association's published extraction band.
+  - id: water
+    ingredientRef: water
+    formRef: standard
+    amount: 150
+    unit: ml
+  - id: sugar
+    ingredientRef: palm-sugar
+    formRef: standard
+    amount: 10
+    unit: g
+steps:
+  - { id: grind, durationSec: 45, type: active, phase: prep }
+  - { id: steep, durationSec: 180, type: passive, phase: make }
+  - { id: settle, durationSec: 60, type: passive, phase: rest }
+notes:
+  - kind: technique
+    stepRef: steep
+    text: >-
+      The grounds go straight into the glass with the sugar and the hot water, and
+      nothing filters them out. Waiting for the grounds to settle is part of the
+      drink, because the last of the cup is the sediment.
+  - kind: pitfall
+    text: >-
+      Pouring the last of the glass into the cup stirs the sediment up and gives a
+      gritty, bitter mouthful. The drinker leaves the final spoonful behind.
+makeAhead:
+  aheadInstructions: >-
+    Nothing is made ahead. The grounds are steeped in the glass as it is served.
+  freezable: false
+---
+
+<Step id="grind">
+  Grind the <Qty ref="coffee"/> very fine, finer than a filter grind.
+</Step>
+
+<Step id="steep">
+  Put the grounds and the <Qty ref="sugar"/> into a glass, pour the
+  <Qty ref="water"/> over them just off the boil, and stir for <Dur step="steep"/>
+  while the sugar dissolves.
+</Step>
+
+<Step id="settle">
+  Leave the glass to stand for <Dur step="settle"/> so the grounds sink, then serve
+  it with the last spoonful left behind.
+</Step>

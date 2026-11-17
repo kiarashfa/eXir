@@ -1,0 +1,81 @@
+---
+id: classic
+label: Classic
+name: Rum Swizzle
+subtitle: Aged blended rum, falernum, lime, lemon and demerara syrup churned through crushed ice with a dash of bitters.
+defaultDrinks: 1
+method: swizzled
+dilutionClass: churned-crushed
+glasswareRef: collins
+iceStyle: crushed
+servedOverIce: true
+bitterness: low
+batchable: partial
+batchNote: >-
+  The rum, falernum, juices, syrup and bitters batch, but the swizzle is done in the glass with crushed ice, which does the chilling and the dilution. Make the ice part to order.
+difficulty: Medium
+tags:
+  category: [cocktail]
+  origin: [caribbean]
+  method: [swizzled]
+  occasion: [party]
+names:
+  notToBeConfusedWith:
+    - name: Queen's Park Swizzle
+      note: A different swizzle with light gold rum, mint and no falernum, from Trinidad; the two share the crushed-ice technique and little else.
+ingredients:
+  - id: rum
+    ingredientRef: dark-rum
+    formRef: standard
+    amount: 60
+    unit: ml
+  - id: falernum
+    ingredientRef: falernum
+    formRef: standard
+    amount: 20
+    unit: ml
+  - id: lime
+    ingredientRef: lime-juice
+    formRef: fresh
+    amount: 15
+    unit: ml
+  - id: lemon
+    ingredientRef: lemon-juice
+    formRef: fresh
+    amount: 7.5
+    unit: ml
+  - id: syrup
+    ingredientRef: demerara-syrup
+    formRef: standard
+    amount: 15
+    unit: ml
+  - id: bitters
+    ingredientRef: angostura-bitters
+    formRef: standard
+    amount: 0.9
+    unit: ml
+steps:
+  - { id: build, durationSec: 15, type: active, phase: make }
+  - { id: swizzle, durationSec: 30, type: active, phase: make }
+  - { id: top, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: swizzle
+    text: >-
+      The drink is churned through crushed ice with a swizzle stick or bar spoon until the glass frosts. Two stages of ice do the work: the first is churned in, and the second fills the glass and is churned again.
+  - kind: pitfall
+    text: >-
+      Cubed ice does not churn. A swizzle built on it stays warm and never frosts, so use crushed ice throughout.
+---
+
+<Step id="build">
+  Pour the <Qty ref="rum"/>, the <Qty ref="falernum"/>, the <Qty ref="lime"/>, the <Qty ref="lemon"/>, the <Qty ref="syrup"/> and the <Qty ref="bitters"/> into a chilled collins.
+</Step>
+
+<Step id="swizzle">
+  Fill the glass about two-thirds full with crushed ice and swizzle for <Dur step="swizzle"/>.
+</Step>
+
+<Step id="top">
+  Add more crushed ice to fill the glass, swizzle again for <Dur step="top"/>, and garnish with an orange wheel and a mint sprig.
+</Step>

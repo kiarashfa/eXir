@@ -1,0 +1,30 @@
+{
+  "id": "rooh-afza",
+  "name": "Rooh Afza",
+  "kind": "ingredient",
+  "category": "syrup",
+  "proprietary": true,
+  "producer": "Hamdard (Hamdard India)",
+  "countryOfOrigin": "India",
+  "forms": [
+    {
+      "id": "standard",
+      "label": "Concentrate",
+      "proseName": "Rooh Afza",
+      "abvPercent": 0,
+      "densityGPerMl": 1.26,
+      "densitySource": "estimated",
+      "animalOrigin": "none",
+      "allergenTags": [],
+      "containsCaffeine": false,
+      "sourceNote": "Proprietary concentrate from Hamdard. No producer sheet was loaded, so the sugar is the Open Food Facts figure for the Hamdard Rooh Afza record (77 g per 100 g, kcal 307 per 100 g). Other Open Food Facts records for the same product read 74 to 77 g per 100 g, and some drink records read far lower, so the figure is a cross-check rather than a label reading. Energy is only what that record gives. The density is the syrup-like class, marked estimated. The Wikipedia article on the drink describes it as a concentrated squash built on about thirteen cooling herbs and fruits; the ingredient list is not reproduced here.",
+      "sugarGPer100": 77,
+      "nutritionPer100g": {
+        "kcal": 307,
+        "sugarsG": 77
+      },
+      "sourceDataset": "Open Food Facts",
+      "sourceId": "8964000122075"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+---
+id: classic
+label: Classic
+name: Es Teler
+subtitle: Avocado, jackfruit and young coconut over crushed ice, finished with sweetened condensed milk and coconut water.
+defaultDrinks: 1
+method: built
+dilutionClass: none
+glasswareRef: soda-fountain
+iceStyle: crushed
+servedOverIce: true
+bitterness: none
+batchable: none
+batchNote: >-
+  Assembled in the glass to order, because the fruit discolours and the crushed ice melts into the condensed milk if it is layered in advance.
+zeroProof: true
+difficulty: Easy
+names:
+  notToBeConfusedWith:
+    - name: Fruit Cocktail
+      note: Canned mixed fruit in syrup. Es teler is a fresh, layered drink of avocado and jackfruit over crushed ice, finished with condensed milk.
+    - name: Es Cendol
+      note: The Indonesian drink on this site built on green rice-flour jelly and palm sugar. Es teler has no jelly and no palm sugar, and its base is the fruit and coconut water.
+tags:
+  category: [smoothie-shake]
+  origin: [southeast-asia]
+  method: [built]
+ingredients:
+  - id: avocado
+    ingredientRef: avocado
+    formRef: raw
+    amount: 40
+    unit: g
+  - id: jackfruit
+    ingredientRef: jackfruit
+    formRef: raw
+    amount: 40
+    unit: g
+  - id: coconut
+    ingredientRef: coconut-water
+    formRef: raw
+    amount: 40
+    unit: ml
+  - id: condensed
+    ingredientRef: condensed-milk
+    formRef: standard
+    amount: 30
+    unit: g
+steps:
+  - { id: layer, durationSec: 60, type: active, phase: make }
+  - { id: ice, durationSec: 30, type: active, phase: make }
+  - { id: finish, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: layer
+    text: >-
+      The fruit is cut into pieces the size of a spoonful rather than mashed, so each mouthful keeps its texture against the crushed ice.
+  - kind: pitfall
+    text: >-
+      Avocado browns within minutes of cutting. Cut it last and serve the drink while it is still green.
+makeAhead:
+  aheadInstructions: >-
+    Cut the fruit ahead only if it is kept covered and cold; assemble the glass to order.
+  freezable: false
+---
+
+<Step id="layer">
+  Cut the <Qty ref="avocado"/> and the <Qty ref="jackfruit"/> into small pieces and put them in the glass, then add the <Qty ref="coconut"/>.
+</Step>
+
+<Step id="ice">
+  Fill the glass with crushed ice, packing it around the fruit.
+</Step>
+
+<Step id="finish">
+  Pour the <Qty ref="condensed"/> over the top and serve with a spoon.
+</Step>

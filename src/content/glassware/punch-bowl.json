@@ -1,0 +1,9 @@
+{
+  "id": "punch-bowl",
+  "name": "Punch bowl",
+  "capacityMl": 4000,
+  "shapeFamily": "bowl",
+  "note": "Large format served from a bowl and shared; the capacity is the plan's figure, not a single serving.",
+  "iceDisplacementMl": { "none": 0 },
+  "iceDisplacementNote": "Used only for drinks not served over ice. No existing bowl carries a solid-ice figure, so only the none value is given, and a drink served with ice in this bowl would need one."
+}

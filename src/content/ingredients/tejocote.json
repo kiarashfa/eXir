@@ -1,0 +1,25 @@
+{
+  "id": "tejocote",
+  "name": "Tejocote",
+  "kind": "ingredient",
+  "category": "fruit",
+  "names": {
+    "notToBeConfusedWith": [
+      { "name": "Hawthorn", "note": "A related genus sold dried or in syrup; tejocote is the Mexican species, used fresh in ponche." }
+    ]
+  },
+  "forms": [
+    {
+      "id": "raw",
+      "label": "Raw",
+      "proseName": "tejocote",
+      "abvPercent": 0,
+      "densityGPerMl": 1.05,
+      "densitySource": "estimated",
+      "animalOrigin": "none",
+      "allergenTags": [],
+      "containsCaffeine": false,
+      "sourceNote": "No loaded USDA record covers fresh tejocote (Crataegus mexicana), and the hawthorn entries are dried or canned products, so no sugar, energy or acidity is stated. A drink using it is understated in sugar by that omission. The density is the juice-sweet class for blended fruit flesh, marked estimated."
+    }
+  ]
+}

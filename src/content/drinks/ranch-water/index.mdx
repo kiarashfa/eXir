@@ -1,0 +1,102 @@
+---
+id: classic
+label: Classic
+name: Ranch Water
+subtitle: Blanco tequila, lime and orange liqueur built in a Collins and topped with mineral water.
+defaultDrinks: 1
+method: built
+dilutionClass: built-over-ice
+glasswareRef: collins
+iceStyle: cubed
+servedOverIce: true
+bitterness: none
+batchable: none
+zeroProof: false
+family: highball
+difficulty: Easy
+tags:
+  category: [cocktail]
+  origin: [united-states]
+  method: [built]
+names:
+  notToBeConfusedWith:
+    - name: Margarita
+      note: >-
+        Tequila and lime, but shaken and served up or on the rocks. Ranch water
+        is built in a Collins and topped with mineral water instead of ice-cold juice.
+ingredients:
+  - id: tequila
+    ingredientRef: tequila
+    formRef: blanco
+    amount: 45
+    unit: ml
+  - id: lime
+    ingredientRef: lime-juice
+    formRef: fresh
+    amount: 22.5
+    unit: ml
+  - id: orange-liqueur
+    ingredientRef: orange-liqueur
+    formRef: standard
+    amount: 10
+    unit: ml
+  - id: agave
+    ingredientRef: agave-nectar
+    formRef: standard
+    amount: 10
+    unit: ml
+  - id: saline
+    ingredientRef: saline-solution
+    formRef: standard
+    amount: 0.2
+    unit: ml
+  - id: mineral
+    ingredientRef: water
+    formRef: soda
+    amount: 75
+    unit: ml
+  - id: lime-wedge
+    ingredientRef: lime
+    formRef: standard
+    amount: 30
+    unit: g
+    garnish: true
+    consumedFraction: 0
+    consumedFractionNote: >-
+      A wedge set on the rim. The juice is taken from the lime line above,
+      and the rest of the fruit is still bought.
+steps:
+  - { id: build, durationSec: 20, type: active, phase: make }
+  - { id: stir, durationSec: 10, type: active, phase: make }
+  - { id: top, durationSec: 15, type: active, phase: make }
+  - { id: garnish, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: build
+    text: >-
+      The tequila, lime, liqueur, agave and saline are stirred into the glass
+      before the mineral water goes on. The sweetness and acid are mixed into the
+      spirit, not left to sink through the soda.
+  - kind: pitfall
+    text: >-
+      Mineral water left open loses the bite the drink is built on. Pour the
+      bottle at service, and do not keep a part-bottle for the next glass.
+---
+
+<Step id="build">
+  Pour the <Qty ref="tequila"/>, the <Qty ref="lime"/>, the
+  <Qty ref="orange-liqueur"/>, the <Qty ref="agave"/> and the
+  <Qty ref="saline"/> into a collins glass.
+</Step>
+
+<Step id="stir">
+  Stir for <Dur step="stir"/> until the sweet and the acid have gone into the spirit.
+</Step>
+
+<Step id="top">
+  Add the <Qty ref="mineral"/>, then fill the glass with cubed ice.
+</Step>
+
+<Step id="garnish">
+  Set the <Qty ref="lime-wedge"/> on the rim.
+</Step>

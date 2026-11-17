@@ -1,0 +1,36 @@
+{
+  "id": "malt-powder",
+  "name": "Malt powder",
+  "kind": "ingredient",
+  "category": "flavouring",
+  "names": {
+    "searchOnly": ["malted milk powder", "malted milk", "malted drink mix", "malt"]
+  },
+  "forms": [
+    {
+      "id": "dry",
+      "label": "Dry powder",
+      "proseName": "malted milk powder",
+      "abvPercent": 0,
+      "densityGPerMl": 1.587,
+      "densitySource": "estimated",
+      "sugarGPer100": 47.62,
+      "nutritionPer100g": {
+        "kcal": 428,
+        "carbohydrateG": 71.21,
+        "sugarsG": 47.62,
+        "proteinG": 14.29,
+        "fatG": 9.52,
+        "saturatedFatG": 4.762,
+        "fibreG": 0.1,
+        "sodiumMg": 405
+      },
+      "animalOrigin": "dairy",
+      "allergenTags": ["dairy", "gluten"],
+      "containsCaffeine": false,
+      "sourceDataset": "USDA FoodData Central (SR Legacy)",
+      "sourceId": "173220",
+      "sourceNote": "Beverages, Malted drink mix, natural, powder, dairy based, dry. Public domain. The Wikipedia article on malted milk describes the powder as malted barley, wheat flour and evaporated whole milk powder, which is why the record carries dairy and gluten. The record gives no density for the dry powder; the sugar-dominant solid class is used, marked estimated, as the nearest class for a powder this sugary. The sugar figure is the record's own, and it is per 100 g of powder."
+    }
+  ]
+}

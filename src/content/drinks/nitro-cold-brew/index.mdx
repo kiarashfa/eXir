@@ -1,0 +1,102 @@
+---
+id: classic
+label: Classic
+name: Nitro Cold Brew
+subtitle: Cold brew coffee dispensed from a keg charged with nitrogen, poured dark and foamy with no ice.
+defaultDrinks: 1
+method: cold-brewed
+dilutionClass: none
+glasswareRef: pint
+iceStyle: none
+servedOverIce: false
+bitterness: low
+batchable: none
+batchNote: >-
+  The coffee is steeped as a batch, but the nitrogen is applied in the keg and
+  the foam lasts only a short time in the glass, so each pour is drawn as it is
+  ordered.
+zeroProof: true
+difficulty: Easy
+tags:
+  category: [coffee]
+  origin: [united-states]
+  method: [steeped]
+names:
+  notToBeConfusedWith:
+    - name: Cold brew coffee
+      note: The same steep served still and usually over ice; the nitrogen gives this one a dense, creamy head and a softer mouthfeel, and it is served without ice.
+brew:
+  method: cold-brew
+  doseRef: coffee
+  waterRef: water
+  waterTempC: 4
+  grind: coarse
+  contactSec: 57600
+  yieldMl: 260
+ingredients:
+  - id: coffee
+    ingredientRef: coffee-beans
+    formRef: roasted
+    amount: 25
+    unit: g
+    consumedFraction: 0.2
+    consumedFractionNote: >-
+      About a fifth of the dose dissolves into the steep and the rest stays in the
+      grounds, the middle of the Specialty Coffee Association's published extraction
+      band.
+  - id: water
+    ingredientRef: water
+    formRef: standard
+    amount: 320
+    unit: ml
+steps:
+  - { id: grind, durationSec: 45, type: active, phase: prep }
+  - { id: build, durationSec: 30, type: active, phase: prep }
+  - { id: steep, durationSec: 57600, type: passive, phase: rest }
+  - { id: strain, durationSec: 60, type: active, phase: make }
+  - { id: pour, durationSec: 30, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: pour
+    text: >-
+      Nitrogen is not an ingredient on this page. The gas is injected into the keg
+      under pressure and comes out of the tap with the coffee, forming the foam and
+      the cascade. It is a property of how the drink is dispensed, so it has no line
+      and no figure in the composition.
+  - kind: pitfall
+    text: >-
+      Ice put into a nitro pour knocks out the foam and makes the cup watery at
+      once, so the glass is poured neat.
+makeAhead:
+  aheadInstructions: >-
+    The steep is made ahead and strained into a keg, which is then charged with
+    nitrogen. It holds in the keg for a short time, and the foam is lost once the
+    keg is opened and poured out.
+  batchKeepDays: 7
+  batchStorage: strained, kept cold and charged in a keg, sealed
+  freezable: false
+---
+
+<Step id="grind">
+  Grind the <Qty ref="coffee"/> coarse, coarser than a drip grind.
+</Step>
+
+<Step id="build">
+  Put the grounds into a sealed container with the <Qty ref="water"/> at cold
+  temperature, and stir the grounds into the water until they are fully wet.
+</Step>
+
+<Step id="steep">
+  Leave the mixture to steep in the refrigerator for <Dur step="steep"/>, which is
+  most of a day.
+</Step>
+
+<Step id="strain">
+  Strain the coffee into a keg, discarding the grounds, and take <Dur step="strain"/>
+  over the strainer.
+</Step>
+
+<Step id="pour">
+  Dispense the coffee through a nitrogen tap into a pint glass, letting the foam
+  settle for <Dur step="pour"/> before serving.
+</Step>

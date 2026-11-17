@@ -1,0 +1,66 @@
+---
+id: classic
+label: Classic
+name: Bamboo
+subtitle: Fino sherry and dry vermouth in equal parts, stirred and strained up with orange bitters.
+defaultDrinks: 1
+method: stirred
+dilutionClass: stirred
+glasswareRef: coupe
+iceStyle: none
+servedOverIce: false
+bitterness: low
+batchable: full
+difficulty: Easy
+family: old-fashioned
+tags:
+  category: [cocktail]
+  origin: [united-states]
+  method: [stirred]
+ingredients:
+  - id: sherry
+    ingredientRef: sherry
+    formRef: fino
+    amount: 22.5
+    unit: ml
+  - id: vermouth
+    ingredientRef: dry-vermouth
+    formRef: standard
+    amount: 22.5
+    unit: ml
+  - id: bitters
+    ingredientRef: orange-bitters
+    formRef: standard
+    amount: 1.8
+    unit: ml
+steps:
+  - { id: chill, durationSec: 30, type: active, phase: prep }
+  - { id: combine, durationSec: 20, type: active, phase: make }
+  - { id: stir, durationSec: 25, type: active, phase: make }
+  - { id: strain, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: stir
+    text: >-
+      Nothing in the glass is cloudy and everything in it is wine or bitters, so the drink is stirred. Shaken, the dry sherry and the vermouth would be aerated and chilled past the point where their fragrance opens.
+  - kind: pitfall
+    text: >-
+      Both halves of this drink are wine. A dry vermouth and a fino opened at the same time and kept on a shelf lose their brightness together, and the flat result looks like a fault in the bitters, which is the one component that does not change.
+---
+
+<Step id="chill">
+  Chill a coupe.
+</Step>
+
+<Step id="combine">
+  Combine the <Qty ref="sherry"/>, the <Qty ref="vermouth"/> and the
+  <Qty ref="bitters"/> in a mixing glass filled with cubed ice.
+</Step>
+
+<Step id="stir">
+  Stir for <Dur step="stir"/>, until the outside of the glass is frosted.
+</Step>
+
+<Step id="strain">
+  Strain into the chilled coupe and serve straight up, with nothing added.
+</Step>

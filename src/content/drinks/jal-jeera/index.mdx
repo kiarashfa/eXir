@@ -1,0 +1,93 @@
+---
+id: classic
+label: Classic
+name: Jal Jeera
+subtitle: Ground cumin, black pepper, mint and lime in cold water, a sharp cooler served over ice.
+defaultDrinks: 8
+method: built
+dilutionClass: none
+glasswareRef: collins
+iceStyle: cubed
+servedOverIce: true
+bitterness: low
+batchable: full
+zeroProof: true
+difficulty: Easy
+names:
+  alsoKnownAs:
+    - name: Jaljeera
+      region: India
+  notToBeConfusedWith:
+    - name: Aam Panna
+      note: A summer cooler from green mango with sugar, not a spice water. The fruit is what sets it apart, and it is sweet where this drink is sharp.
+tags:
+  category: [soft-traditional]
+  origin: [south-asia]
+  method: [built]
+ingredients:
+  - id: lime
+    ingredientRef: lime-juice
+    formRef: fresh
+    amount: 60
+    unit: ml
+  - id: water
+    ingredientRef: water
+    formRef: standard
+    amount: 1000
+    unit: ml
+  - id: cumin
+    ingredientRef: cumin
+    formRef: ground
+    amount: 3
+    unit: g
+  - id: pepper
+    ingredientRef: black-pepper
+    formRef: whole
+    amount: 1
+    unit: g
+  - id: salt
+    ingredientRef: black-salt
+    formRef: standard
+    amount: 2
+    unit: g
+  - id: ginger
+    ingredientRef: ginger
+    formRef: standard
+    amount: 5
+    unit: g
+  - id: mint
+    ingredientRef: mint
+    formRef: dried
+    amount: 3
+    unit: g
+steps:
+  - { id: squeeze, durationSec: 45, type: active, phase: prep }
+  - { id: stir, durationSec: 30, type: active, phase: make }
+  - { id: pour, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: stir
+    text: >-
+      The spices are stirred into cold water rather than simmered, so the cumin and pepper stay sharp and the drink reads as a cooler rather than a warm infusion.
+  - kind: pitfall
+    text: >-
+      Fresh mint turns grassy and faintly bitter in the acid of the lime within minutes, which is why the dried leaf is used here.
+makeAhead:
+  aheadInstructions: >-
+    The spice water keeps chilled; add the lime only at serving, because the citrus sharpens and dulls as it stands.
+  batchKeepDays: 2
+  batchStorage: refrigerated and sealed, without the lime
+  freezable: false
+---
+
+<Step id="squeeze">
+  Squeeze the <Qty ref="lime"/> into a jug and reserve the juice.
+</Step>
+
+<Step id="stir">
+  Stir the <Qty ref="water"/>, <Qty ref="cumin"/>, <Qty ref="pepper"/>, <Qty ref="salt"/>, <Qty ref="ginger"/> and <Qty ref="mint"/> together for <Dur step="stir"/>, until the salt has dissolved and the spices are suspended.
+</Step>
+
+<Step id="pour">
+  Add the lime juice, then pour over cubed ice in the glass and serve at once.
+</Step>

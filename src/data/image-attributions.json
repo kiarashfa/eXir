@@ -1,4 +1,74 @@
 {
+  "drink:aam-panna": {
+    "slug": "aam-panna",
+    "kind": "drink",
+    "alt": "A tall glass of pale green raw mango drink topped with a mint leaf, beside slices of green mango on a patterned tray",
+    "renditions": {
+      "hero": {
+        "file": "/images/drinks/aam-panna-hero.webp",
+        "width": 1600,
+        "height": 2000,
+        "bytes": 106086
+      },
+      "card": {
+        "file": "/images/drinks/aam-panna-card.webp",
+        "width": 800,
+        "height": 1000,
+        "bytes": 36238
+      },
+      "thumb": {
+        "file": "/images/drinks/aam-panna-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 1342
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Keri Ka Sharbat.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Keri_Ka_Sharbat.JPG",
+      "author": "Miansari66",
+      "credit": "Own work",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
+  "drink:adonis": {
+    "slug": "adonis",
+    "kind": "drink",
+    "alt": "An Adonis cocktail in a stemmed glass, deep red shading to pale at the base, with a lemon twist on the rim, on a wooden bar",
+    "renditions": {
+      "hero": {
+        "file": "/images/drinks/adonis-hero.webp",
+        "width": 1600,
+        "height": 2000,
+        "bytes": 57318
+      },
+      "card": {
+        "file": "/images/drinks/adonis-card.webp",
+        "width": 800,
+        "height": 1000,
+        "bytes": 21470
+      },
+      "thumb": {
+        "file": "/images/drinks/adonis-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 1320
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Adonis Cocktail.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adonis_Cocktail.JPG",
+      "author": "Cocktailmarler",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
   "drink:affogato": {
     "slug": "affogato",
     "kind": "drink",
@@ -69,6 +139,41 @@
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
+  "drink:agua-de-sandia": {
+    "slug": "agua-de-sandia",
+    "kind": "drink",
+    "alt": "Pink watermelon agua fresca in a glass jar with ice, a straw and a lime wheel, beside a tall swing-top bottle of the same drink",
+    "renditions": {
+      "hero": {
+        "file": "/images/drinks/agua-de-sandia-hero.webp",
+        "width": 1600,
+        "height": 2000,
+        "bytes": 241758
+      },
+      "card": {
+        "file": "/images/drinks/agua-de-sandia-card.webp",
+        "width": 800,
+        "height": 1000,
+        "bytes": 83466
+      },
+      "thumb": {
+        "file": "/images/drinks/agua-de-sandia-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 2394
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Agua fresca de sandía (14355283017).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agua_fresca_de_sand%C3%ADa_(14355283017).jpg",
+      "author": "Joy",
+      "credit": "Watermelon agua fresca",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
   "drink:agua-de-tamarindo": {
     "slug": "agua-de-tamarindo",
     "kind": "drink",
@@ -101,6 +206,41 @@
       "license": "CC BY-SA 2.0",
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir.",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    }
+  },
+  "drink:amaretto-sour": {
+    "slug": "amaretto-sour",
+    "kind": "drink",
+    "alt": "An Amaretto Sour in a heavy-based rocks glass, amber under a pale foam head with a lemon wedge and black straw, on a bar napkin",
+    "renditions": {
+      "hero": {
+        "file": "/images/drinks/amaretto-sour-hero.webp",
+        "width": 1600,
+        "height": 2000,
+        "bytes": 79594
+      },
+      "card": {
+        "file": "/images/drinks/amaretto-sour-card.webp",
+        "width": 800,
+        "height": 1000,
+        "bytes": 16480
+      },
+      "thumb": {
+        "file": "/images/drinks/amaretto-sour-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 1204
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:VTR - 12007817486.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:VTR_-_12007817486.jpg",
+      "author": "Edsel L",
+      "credit": "https://www.flickr.com/photos/27119975@N00/12007817486/",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
   "drink:amazake": {
@@ -205,6 +345,41 @@
       "credit": "Own work",
       "license": "CC BY 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
+  "drink:arnold-palmer": {
+    "slug": "arnold-palmer",
+    "kind": "drink",
+    "alt": "A tall glass of Arnold Palmer in two layers, amber iced tea over pale lemonade, with a lemon wedge and a black straw, on a dark wooden table",
+    "renditions": {
+      "hero": {
+        "file": "/images/drinks/arnold-palmer-hero.webp",
+        "width": 1600,
+        "height": 2000,
+        "bytes": 117592
+      },
+      "card": {
+        "file": "/images/drinks/arnold-palmer-card.webp",
+        "width": 800,
+        "height": 1000,
+        "bytes": 39638
+      },
+      "thumb": {
+        "file": "/images/drinks/arnold-palmer-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 1878
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Arnold Palmer (923219061).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arnold_Palmer_(923219061).jpg",
+      "author": "rick from San Francisco, USA",
+      "credit": "Arnold Palmer",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
@@ -313,6 +488,41 @@
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
+  "drink:badam-milk": {
+    "slug": "badam-milk",
+    "kind": "drink",
+    "alt": "Warm badam milk in a white paper cup held in one hand, pale cream with soaked almond pieces floating in it",
+    "renditions": {
+      "hero": {
+        "file": "/images/drinks/badam-milk-hero.webp",
+        "width": 1600,
+        "height": 2000,
+        "bytes": 109408
+      },
+      "card": {
+        "file": "/images/drinks/badam-milk-card.webp",
+        "width": 800,
+        "height": 1000,
+        "bytes": 27012
+      },
+      "thumb": {
+        "file": "/images/drinks/badam-milk-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 1398
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Bapatla Badam Milk.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bapatla_Badam_Milk.jpg",
+      "author": "Saiphani02",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
   "drink:banana-smoothie": {
     "slug": "banana-smoothie",
     "kind": "drink",
@@ -418,6 +628,41 @@
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
+  "drink:bicerin": {
+    "slug": "bicerin",
+    "kind": "drink",
+    "alt": "A bicerin in a stemmed glass on a white saucer with a spoon, dark chocolate and coffee layers under a cap of milk foam, on a marble table",
+    "renditions": {
+      "hero": {
+        "file": "/images/drinks/bicerin-hero.webp",
+        "width": 1600,
+        "height": 2000,
+        "bytes": 96752
+      },
+      "card": {
+        "file": "/images/drinks/bicerin-card.webp",
+        "width": 800,
+        "height": 1000,
+        "bytes": 31136
+      },
+      "thumb": {
+        "file": "/images/drinks/bicerin-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 1502
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Bicerin.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bicerin.jpg",
+      "author": "Jeremy hunsinger",
+      "credit": "bicerin Uploaded by [[User:Di�doco|Di�doco]]",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
   "drink:bissap": {
     "slug": "bissap",
     "kind": "drink",
@@ -450,6 +695,41 @@
       "credit": "Own work",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
+  "drink:black-russian": {
+    "slug": "black-russian",
+    "kind": "drink",
+    "alt": "A Black Russian in a diamond-cut rocks glass over a large ice cube, dark reddish-brown, on an orange checked cloth",
+    "renditions": {
+      "hero": {
+        "file": "/images/drinks/black-russian-hero.webp",
+        "width": 1600,
+        "height": 2000,
+        "bytes": 125146
+      },
+      "card": {
+        "file": "/images/drinks/black-russian-card.webp",
+        "width": 800,
+        "height": 1000,
+        "bytes": 45510
+      },
+      "thumb": {
+        "file": "/images/drinks/black-russian-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 1404
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Black Russian.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black_Russian.jpg",
+      "author": "Will Shenton",
+      "credit": "https://bevvy.co/cocktail/black-russian/bjh",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
@@ -520,6 +800,41 @@
       "credit": "Flickr .mw-parser-output .messagebox{margin:4px 0;width:auto;border-collapse:collapse;border:2px solid var(--border-color-progressive,#6485d1);background-color:var(--background-color-neutral-subtle,#fbfcff);color:var(--color-base,#202122);box-sizing:border-box;border-inline-start-width:8px}.mw-parser-output .messagebox.mbox-small{font-size:88%;line-height:1.25em}.mw-parser-output .mbox-warning,.mw-parser-output .mbox-speedy{border:2px solid var(--border-color-error,#b22222);background:var(--background-color-error-subtle,#ffdbdb);border-inline-start-width:8px}.mw-parser-output .mbox-serious,.mw-parser-output .mbox-delete,.mw-parser-output .mbox-stop{border:2px solid var(--border-color-error,#b22222);border-inline-start-width:8px}.mw-parser-output .mbox-issue,.mw-parser-output .mbox-content{border:2px solid #f28500;background:var(--background-color-warning-subtle,#ffe);border-inline-start-width:8px}.mw-parser-output .mbox-query,.mw-parser-output .mbox-style{border:2px solid #f4c430;background:var(--background-color-warning-subtle,#ffe);border-inline-start-width:8px}.mw-parser-output .mbox-shit{border:2px solid #960;border-inline-start-width:8px}.mw-parser-output .mbox-license{border:2px solid #88a;border-inline-start-width:initial}.mw-parser-output .mbox-legal{border:2px solid var(--border-color-notice,#666);background:var(--background-color-base,#fff);border-inline-start-width:8px}.mw-parser-output .mbox-honor{border:2px solid #ca3;background:var(--background-color-warning-subtle,#fcf4db);border-inline-start-width:8px}.mw-parser-output .mbox-growth{border:2px solid #8d4;background:var(--background-color-success-subtle,#d5fdf4);border-inline-start-width:8px}.mw-parser-output .mbox-move{border:2px solid #93c;border-inline-start-width:8px}.mw-parser-output .mbox-protection,.mw-parser-output .mbox-message{border:2px solid var(--border-color-base,#aaa);border-inline-start-width:8px}.mw-parser-output .messagebox .mbox-text{border:none;padding:0.25em 0.9em;width:100%}.mw-parser-output .messagebox .mbox-image{border:none;padding-top:2px;padding-bottom:2px;padding-inline-start:0.9em;padding-inline-end:0;text-align:center}.mw-parser-output .messagebox .mbox-imageright{border:none;padding-top:2px;padding-bottom:2px;padding-inline-start:0;padding-inline-end:0.9em;text-align:center}.mw-parser-output .messagebox .mbox-empty-cell{border:none;padding:0;width:1px}.mw-parser-output .messagebox .mbox-invalid-type{text-align:center}@media(min-width:720px){.mw-parser-output .messagebox{margin:4px 10%}.mw-parser-output .messagebox.mbox-small{clear:right;float:right;margin:4px 0 4px 1em;width:238px}}body.skin--responsive .mw-parser-output table.messagebox img{max-width:none!important}This photograph was submitted to Wikimedia Commons by \"Will Murray (Willscrlt)\".",
       "license": "CC BY 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
+  "drink:boricha": {
+    "slug": "boricha",
+    "kind": "drink",
+    "alt": "A clear glass mug of amber boricha, Korean roasted barley tea, on a wooden table with a few roasted barley grains scattered beside it",
+    "renditions": {
+      "hero": {
+        "file": "/images/drinks/boricha-hero.webp",
+        "width": 1600,
+        "height": 2000,
+        "bytes": 140992
+      },
+      "card": {
+        "file": "/images/drinks/boricha-card.webp",
+        "width": 800,
+        "height": 1000,
+        "bytes": 51260
+      },
+      "thumb": {
+        "file": "/images/drinks/boricha-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 1344
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Boricha (barley tea).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boricha_(barley_tea).jpg",
+      "author": "국립국어원",
+      "credit": "https://krdicmedia.korean.go.kr/front/search/searchResultView.do?file_no=195629",
+      "license": "CC BY-SA 2.0 kr",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/kr/deed.en",
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
@@ -663,6 +978,41 @@
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
+  "drink:breakfast-martini": {
+    "slug": "breakfast-martini",
+    "kind": "drink",
+    "alt": "A Breakfast Martini in a stemmed martini glass with a black foot, pale yellow, with an orange peel heart floating on top and a triangle of toast on the rim",
+    "renditions": {
+      "hero": {
+        "file": "/images/drinks/breakfast-martini-hero.webp",
+        "width": 1600,
+        "height": 2000,
+        "bytes": 50074
+      },
+      "card": {
+        "file": "/images/drinks/breakfast-martini-card.webp",
+        "width": 800,
+        "height": 1000,
+        "bytes": 17862
+      },
+      "thumb": {
+        "file": "/images/drinks/breakfast-martini-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 826
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Breakfast Martini.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Breakfast_Martini.jpg",
+      "author": "popvoid",
+      "credit": "https://www.flickr.com/photos/46304091@N00/51190000113/",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
   "drink:bubble-tea": {
     "slug": "bubble-tea",
     "kind": "drink",
@@ -730,6 +1080,41 @@
       "credit": "Own work",
       "license": "CC0",
       "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
+  "drink:buko-juice": {
+    "slug": "buko-juice",
+    "kind": "drink",
+    "alt": "A young coconut with a square opening cut in the top, filled with pale buko juice, and a white straw leaning in, on a dark table",
+    "renditions": {
+      "hero": {
+        "file": "/images/drinks/buko-juice-hero.webp",
+        "width": 1600,
+        "height": 2000,
+        "bytes": 112630
+      },
+      "card": {
+        "file": "/images/drinks/buko-juice-card.webp",
+        "width": 800,
+        "height": 1000,
+        "bytes": 40616
+      },
+      "thumb": {
+        "file": "/images/drinks/buko-juice-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 1158
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Buko juice (coconut water in the Philippines).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Buko_juice_(coconut_water_in_the_Philippines).jpg",
+      "author": "John Ong",
+      "credit": "https://www.flickr.com/photos/puck777/3005011671/",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
@@ -1013,6 +1398,41 @@
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
+  "drink:caffe-shakerato": {
+    "slug": "caffe-shakerato",
+    "kind": "drink",
+    "alt": "A caffè shakerato in a martini glass, dark espresso under a thick pale foam, on a café table with an illy sugar caddy behind",
+    "renditions": {
+      "hero": {
+        "file": "/images/drinks/caffe-shakerato-hero.webp",
+        "width": 1600,
+        "height": 2000,
+        "bytes": 113872
+      },
+      "card": {
+        "file": "/images/drinks/caffe-shakerato-card.webp",
+        "width": 800,
+        "height": 1000,
+        "bytes": 37034
+      },
+      "thumb": {
+        "file": "/images/drinks/caffe-shakerato-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 1456
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Shakerato in a martini glass.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shakerato_in_a_martini_glass.jpg",
+      "author": "Jdlrobson",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
   "drink:caipirinha": {
     "slug": "caipirinha",
     "kind": "drink",
@@ -1044,6 +1464,41 @@
       "author": "Weetjesman",
       "credit": "Own work",
       "license": "Public domain",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
+  "drink:cantarito": {
+    "slug": "cantarito",
+    "kind": "drink",
+    "alt": "A terracotta cantarito mug with a chili and salt rim, filled with a pale citrus drink and ice",
+    "renditions": {
+      "hero": {
+        "file": "/images/drinks/cantarito-hero.webp",
+        "width": 1600,
+        "height": 2000,
+        "bytes": 81820
+      },
+      "card": {
+        "file": "/images/drinks/cantarito-card.webp",
+        "width": 800,
+        "height": 1000,
+        "bytes": 32370
+      },
+      "thumb": {
+        "file": "/images/drinks/cantarito-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 1132
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Cantarito 2025.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cantarito_2025.jpg",
+      "author": "मल्ल",
+      "credit": "Own work",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
@@ -1079,6 +1534,111 @@
       "credit": "https://roamingsmith.files.wordpress.com/2019/10/img_20191015_0939133703010751970128835.jpg",
       "license": "CC BY 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
+  "drink:carajillo": {
+    "slug": "carajillo",
+    "kind": "drink",
+    "alt": "A carajillo in a small ribbed tumbler, a layer of amber brandy at the bottom under black espresso and a thin band of crema",
+    "renditions": {
+      "hero": {
+        "file": "/images/drinks/carajillo-hero.webp",
+        "width": 1600,
+        "height": 2000,
+        "bytes": 97432
+      },
+      "card": {
+        "file": "/images/drinks/carajillo-card.webp",
+        "width": 800,
+        "height": 1000,
+        "bytes": 24150
+      },
+      "thumb": {
+        "file": "/images/drinks/carajillo-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 1030
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Café Carajillo2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Caf%C3%A9_Carajillo2.jpg",
+      "author": "Shht!",
+      "credit": "https://www.flickr.com/photos/shht/4896679361/",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
+  "drink:carrot-juice": {
+    "slug": "carrot-juice",
+    "kind": "drink",
+    "alt": "A glass of bright orange carrot juice beside three whole carrots on a speckled white surface",
+    "renditions": {
+      "hero": {
+        "file": "/images/drinks/carrot-juice-hero.webp",
+        "width": 1600,
+        "height": 2000,
+        "bytes": 134380
+      },
+      "card": {
+        "file": "/images/drinks/carrot-juice-card.webp",
+        "width": 800,
+        "height": 1000,
+        "bytes": 45500
+      },
+      "thumb": {
+        "file": "/images/drinks/carrot-juice-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 1286
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:GlassOfJuice and carrots.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:GlassOfJuice_and_carrots.JPG",
+      "author": "Salix",
+      "credit": "Own work",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
+  "drink:chaas": {
+    "slug": "chaas",
+    "kind": "drink",
+    "alt": "A glass of masala buttermilk topped with a coriander leaf, on a pink plate with flatbread, fried snacks and cake",
+    "renditions": {
+      "hero": {
+        "file": "/images/drinks/chaas-hero.webp",
+        "width": 1600,
+        "height": 2000,
+        "bytes": 184232
+      },
+      "card": {
+        "file": "/images/drinks/chaas-card.webp",
+        "width": 800,
+        "height": 1000,
+        "bytes": 76032
+      },
+      "thumb": {
+        "file": "/images/drinks/chaas-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 2544
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Masala Buttermilk.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Masala_Buttermilk.JPG",
+      "author": "Amarnujju",
+      "credit": "Own work",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
@@ -1152,6 +1712,41 @@
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
+  "drink:chartreuse-swizzle": {
+    "slug": "chartreuse-swizzle",
+    "kind": "drink",
+    "alt": "A tall glass of pale green-gold Chartreuse Swizzle packed with crushed ice, a mint sprig and a metal straw, on a coaster at a bar",
+    "renditions": {
+      "hero": {
+        "file": "/images/drinks/chartreuse-swizzle-hero.webp",
+        "width": 1600,
+        "height": 2000,
+        "bytes": 155064
+      },
+      "card": {
+        "file": "/images/drinks/chartreuse-swizzle-card.webp",
+        "width": 800,
+        "height": 1000,
+        "bytes": 63062
+      },
+      "thumb": {
+        "file": "/images/drinks/chartreuse-swizzle-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 1856
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Chartreuse swizzle.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chartreuse_swizzle.jpg",
+      "author": "BanjoZebra",
+      "credit": "Own work",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
   "drink:cheryomukha": {
     "slug": "cheryomukha",
     "kind": "drink",
@@ -1184,6 +1779,40 @@
       "credit": "Own work",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
+  "drink:chicha-de-jora": {
+    "slug": "chicha-de-jora",
+    "kind": "drink",
+    "alt": "A small glass of cloudy amber chicha de jora beside a plastic bottle of it and a clay pot tied with red and white ribbons, on a white cloth",
+    "renditions": {
+      "hero": {
+        "file": "/images/drinks/chicha-de-jora-hero.webp",
+        "width": 1600,
+        "height": 2000,
+        "bytes": 187432
+      },
+      "card": {
+        "file": "/images/drinks/chicha-de-jora-card.webp",
+        "width": 800,
+        "height": 1000,
+        "bytes": 47260
+      },
+      "thumb": {
+        "file": "/images/drinks/chicha-de-jora-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 1904
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Chicha de jora.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chicha_de_jora.JPG",
+      "author": "Dtarazona",
+      "credit": "Own work",
+      "license": "Public domain",
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
@@ -1222,6 +1851,76 @@
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
+  "drink:chilcano": {
+    "slug": "chilcano",
+    "kind": "drink",
+    "alt": "A tall glass of chilcano with ice and a lime slice, pale and fizzy, with limes, green chilies and a ginger ale can behind",
+    "renditions": {
+      "hero": {
+        "file": "/images/drinks/chilcano-hero.webp",
+        "width": 1600,
+        "height": 2000,
+        "bytes": 175224
+      },
+      "card": {
+        "file": "/images/drinks/chilcano-card.webp",
+        "width": 800,
+        "height": 1000,
+        "bytes": 67932
+      },
+      "thumb": {
+        "file": "/images/drinks/chilcano-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 1904
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Chilcanito.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chilcanito.jpg",
+      "author": "Monica Zorrilla Photography",
+      "credit": "https://www.flickr.com/photos/lpgmo/49956358953/",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
+  "drink:chocolate-a-la-taza": {
+    "slug": "chocolate-a-la-taza",
+    "kind": "drink",
+    "alt": "A white cup of thick, glossy dark hot chocolate beside a plate of golden churros, seen from above on a pale table",
+    "renditions": {
+      "hero": {
+        "file": "/images/drinks/chocolate-a-la-taza-hero.webp",
+        "width": 1600,
+        "height": 2000,
+        "bytes": 93906
+      },
+      "card": {
+        "file": "/images/drinks/chocolate-a-la-taza-card.webp",
+        "width": 800,
+        "height": 1000,
+        "bytes": 27832
+      },
+      "thumb": {
+        "file": "/images/drinks/chocolate-a-la-taza-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 1686
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Xocolata i xurros Santa Catalina.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Xocolata_i_xurros_Santa_Catalina.jpg",
+      "author": "Francesc Fort",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
   "drink:chocolate-caliente": {
     "slug": "chocolate-caliente",
     "kind": "drink",
@@ -1251,6 +1950,76 @@
       "file": "File:Dark Hot Chocolate, San Churro Leederville, 2026 (01).jpg",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dark_Hot_Chocolate,_San_Churro_Leederville,_2026_(01).jpg",
       "author": "Bahnfrend",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
+  "drink:chrysanthemum-tea": {
+    "slug": "chrysanthemum-tea",
+    "kind": "drink",
+    "alt": "A white teacup of pale gold chrysanthemum tea with whole flower heads floating in it, pink flowers beside the cup",
+    "renditions": {
+      "hero": {
+        "file": "/images/drinks/chrysanthemum-tea-hero.webp",
+        "width": 1600,
+        "height": 2000,
+        "bytes": 122258
+      },
+      "card": {
+        "file": "/images/drinks/chrysanthemum-tea-card.webp",
+        "width": 800,
+        "height": 1000,
+        "bytes": 36374
+      },
+      "thumb": {
+        "file": "/images/drinks/chrysanthemum-tea-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 2122
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Chrysanthemum tea.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chrysanthemum_tea.JPG",
+      "author": "Taman Renyah",
+      "credit": "Own work",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
+  "drink:chuhai": {
+    "slug": "chuhai",
+    "kind": "drink",
+    "alt": "A glass of chuhai, a pale fizzy citrus highball, packed with ice cubes on a wooden table",
+    "renditions": {
+      "hero": {
+        "file": "/images/drinks/chuhai-hero.webp",
+        "width": 1600,
+        "height": 2000,
+        "bytes": 148382
+      },
+      "card": {
+        "file": "/images/drinks/chuhai-card.webp",
+        "width": 800,
+        "height": 1000,
+        "bytes": 43754
+      },
+      "thumb": {
+        "file": "/images/drinks/chuhai-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 1290
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Chūhai - 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ch%C5%ABhai_-_01.jpg",
+      "author": "Quercus acuta",
       "credit": "Own work",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -1359,6 +2128,41 @@
       "credit": "Own work",
       "license": "CC0",
       "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
+  "drink:cold-brew-tea": {
+    "slug": "cold-brew-tea",
+    "kind": "drink",
+    "alt": "A glass bottle of tea leaves steeping in cold water beside a glass of the pale gold cold brew tea, on a cork coaster outdoors",
+    "renditions": {
+      "hero": {
+        "file": "/images/drinks/cold-brew-tea-hero.webp",
+        "width": 1600,
+        "height": 2000,
+        "bytes": 163648
+      },
+      "card": {
+        "file": "/images/drinks/cold-brew-tea-card.webp",
+        "width": 800,
+        "height": 1000,
+        "bytes": 50162
+      },
+      "thumb": {
+        "file": "/images/drinks/cold-brew-tea-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 1622
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:冷泡茶 - Cold Brew Tea (27043674170).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E5%86%B7%E6%B3%A1%E8%8C%B6_-_Cold_Brew_Tea_(27043674170).jpg",
+      "author": "ありわかだ．．． from Taichung,Taiwan, Taiwan,R.O.C",
+      "credit": "冷泡茶 - Cold Brew Tea",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
@@ -1571,6 +2375,41 @@
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
+  "drink:dalgona-coffee": {
+    "slug": "dalgona-coffee",
+    "kind": "drink",
+    "alt": "A glass of dalgona coffee, a thick swirl of whipped tan coffee foam piled over milk",
+    "renditions": {
+      "hero": {
+        "file": "/images/drinks/dalgona-coffee-hero.webp",
+        "width": 1600,
+        "height": 2000,
+        "bytes": 63958
+      },
+      "card": {
+        "file": "/images/drinks/dalgona-coffee-card.webp",
+        "width": 800,
+        "height": 1000,
+        "bytes": 24886
+      },
+      "thumb": {
+        "file": "/images/drinks/dalgona-coffee-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 1520
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Dalgona coffee.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dalgona_coffee.jpg",
+      "author": "Kguirnela",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
   "drink:dark-and-stormy": {
     "slug": "dark-and-stormy",
     "kind": "drink",
@@ -1603,6 +2442,41 @@
       "credit": "Own work",
       "license": "GFDL 1.2",
       "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
+  "drink:doodh-pati-chai": {
+    "slug": "doodh-pati-chai",
+    "kind": "drink",
+    "alt": "A black patterned cup of milky golden doodh patti chai on a saucer with three round biscuits, on a purple cloth",
+    "renditions": {
+      "hero": {
+        "file": "/images/drinks/doodh-pati-chai-hero.webp",
+        "width": 1600,
+        "height": 2000,
+        "bytes": 370436
+      },
+      "card": {
+        "file": "/images/drinks/doodh-pati-chai-card.webp",
+        "width": 800,
+        "height": 1000,
+        "bytes": 97402
+      },
+      "thumb": {
+        "file": "/images/drinks/doodh-pati-chai-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 2546
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Doodh Patti Chai.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Doodh_Patti_Chai.JPG",
+      "author": "Miansari66",
+      "credit": "Own work",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
@@ -1710,6 +2584,41 @@
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
+  "drink:es-teler": {
+    "slug": "es-teler",
+    "kind": "drink",
+    "alt": "Es teler in a footed glass dish: coconut milk with avocado, jackfruit and coconut flesh, with shaved ice",
+    "renditions": {
+      "hero": {
+        "file": "/images/drinks/es-teler-hero.webp",
+        "width": 1600,
+        "height": 2000,
+        "bytes": 134132
+      },
+      "card": {
+        "file": "/images/drinks/es-teler-card.webp",
+        "width": 800,
+        "height": 1000,
+        "bytes": 37368
+      },
+      "thumb": {
+        "file": "/images/drinks/es-teler-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 1342
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Es Teller 77.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Es_Teller_77.jpg",
+      "author": "Gunawan Kartapranata",
+      "credit": "Own work",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
   "drink:espresso": {
     "slug": "espresso",
     "kind": "drink",
@@ -1741,6 +2650,76 @@
       "author": "Berthold Werner",
       "credit": "Own work",
       "license": "Public domain",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
+  "drink:espresso-corretto": {
+    "slug": "espresso-corretto",
+    "kind": "drink",
+    "alt": "A white espresso cup of caffè corretto on a saucer with a spoon, a small glass of clear spirit and a sambuca bottle behind, on a wooden bar",
+    "renditions": {
+      "hero": {
+        "file": "/images/drinks/espresso-corretto-hero.webp",
+        "width": 1600,
+        "height": 2000,
+        "bytes": 127540
+      },
+      "card": {
+        "file": "/images/drinks/espresso-corretto-card.webp",
+        "width": 800,
+        "height": 1000,
+        "bytes": 47048
+      },
+      "thumb": {
+        "file": "/images/drinks/espresso-corretto-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 2288
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Caffè corretto.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Caff%C3%A8_corretto.jpg",
+      "author": "Takumi Yoshida Turin, Italy",
+      "credit": "caffè corretto",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
+  "drink:espresso-macchiato": {
+    "slug": "espresso-macchiato",
+    "kind": "drink",
+    "alt": "An espresso macchiato in a small glass on a purple saucer, black coffee with a spot of white milk foam on top, with a spoon",
+    "renditions": {
+      "hero": {
+        "file": "/images/drinks/espresso-macchiato-hero.webp",
+        "width": 1600,
+        "height": 2000,
+        "bytes": 155430
+      },
+      "card": {
+        "file": "/images/drinks/espresso-macchiato-card.webp",
+        "width": 800,
+        "height": 1000,
+        "bytes": 63612
+      },
+      "thumb": {
+        "file": "/images/drinks/espresso-macchiato-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 2850
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Caffè Espresso Macchiato Schiumato.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Caff%C3%A8_Espresso_Macchiato_Schiumato.jpg",
+      "author": "Marcingietorigie",
+      "credit": "Own work",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
@@ -1986,6 +2965,76 @@
       "credit": "Own work",
       "license": "CC BY 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
+  "drink:garibaldi": {
+    "slug": "garibaldi",
+    "kind": "drink",
+    "alt": "A Garibaldi in a tall glass, red Campari and orange juice with an orange wedge and black straw, on a napkin at a bar with an ice display behind",
+    "renditions": {
+      "hero": {
+        "file": "/images/drinks/garibaldi-hero.webp",
+        "width": 1600,
+        "height": 2000,
+        "bytes": 80280
+      },
+      "card": {
+        "file": "/images/drinks/garibaldi-card.webp",
+        "width": 800,
+        "height": 1000,
+        "bytes": 29280
+      },
+      "thumb": {
+        "file": "/images/drinks/garibaldi-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 1238
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Garibaldi cocktail.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Garibaldi_cocktail.jpg",
+      "author": "BanjoZebra",
+      "credit": "Own work",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
+  "drink:gibson": {
+    "slug": "gibson",
+    "kind": "drink",
+    "alt": "A Gibson in a martini glass, clear and cold, garnished with a cocktail onion on a pick, on a speckled bar top",
+    "renditions": {
+      "hero": {
+        "file": "/images/drinks/gibson-hero.webp",
+        "width": 1600,
+        "height": 2000,
+        "bytes": 192396
+      },
+      "card": {
+        "file": "/images/drinks/gibson-card.webp",
+        "width": 800,
+        "height": 1000,
+        "bytes": 65486
+      },
+      "thumb": {
+        "file": "/images/drinks/gibson-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 2192
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Gibson cocktail.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gibson_cocktail.jpg",
+      "author": "SteveR-",
+      "credit": "https://secure.flickr.com/photos/git/4733118633/in/photostream/",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
@@ -2339,6 +3388,41 @@
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
+  "drink:gongfu-sencha": {
+    "slug": "gongfu-sencha",
+    "kind": "drink",
+    "alt": "A white ceramic cup seen from above, filled with bright yellow-green sencha from a second infusion, on a dark wooden table",
+    "renditions": {
+      "hero": {
+        "file": "/images/drinks/gongfu-sencha-hero.webp",
+        "width": 1600,
+        "height": 2000,
+        "bytes": 42516
+      },
+      "card": {
+        "file": "/images/drinks/gongfu-sencha-card.webp",
+        "width": 800,
+        "height": 1000,
+        "bytes": 15720
+      },
+      "thumb": {
+        "file": "/images/drinks/gongfu-sencha-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 1060
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:2017 Kagoshima sencha - second infusion.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2017_Kagoshima_sencha_-_second_infusion.jpg",
+      "author": "Difference engine",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
   "drink:greek-frappe": {
     "slug": "greek-frappe",
     "kind": "drink",
@@ -2440,6 +3524,41 @@
       "credit": "Own work",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
+  "drink:haldi-doodh": {
+    "slug": "haldi-doodh",
+    "kind": "drink",
+    "alt": "A white cup of hot turmeric milk dusted with orange turmeric powder, seen from above on a saucer, resting on a printed café menu",
+    "renditions": {
+      "hero": {
+        "file": "/images/drinks/haldi-doodh-hero.webp",
+        "width": 1600,
+        "height": 2000,
+        "bytes": 107314
+      },
+      "card": {
+        "file": "/images/drinks/haldi-doodh-card.webp",
+        "width": 800,
+        "height": 1000,
+        "bytes": 41696
+      },
+      "thumb": {
+        "file": "/images/drinks/haldi-doodh-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 1944
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Turmeric Latte (43134398655).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Turmeric_Latte_(43134398655).jpg",
+      "author": "Ella Olsson from Stockholm, Sweden",
+      "credit": "Turmeric Latte",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
@@ -2687,6 +3806,111 @@
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
+  "drink:hugo-spritz": {
+    "slug": "hugo-spritz",
+    "kind": "drink",
+    "alt": "A Hugo spritz in a large stemmed wine glass, pale golden with ice and a sprig of fresh mint, against a grey background",
+    "renditions": {
+      "hero": {
+        "file": "/images/drinks/hugo-spritz-hero.webp",
+        "width": 1600,
+        "height": 2000,
+        "bytes": 90600
+      },
+      "card": {
+        "file": "/images/drinks/hugo-spritz-card.webp",
+        "width": 800,
+        "height": 1000,
+        "bytes": 28668
+      },
+      "thumb": {
+        "file": "/images/drinks/hugo-spritz-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 702
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:15-09-26-RalfR-WLC-0059.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:15-09-26-RalfR-WLC-0059.jpg",
+      "author": "Ralf Roletschek",
+      "credit": "Own work",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
+  "drink:hwachae": {
+    "slug": "hwachae",
+    "kind": "drink",
+    "alt": "A cut-glass punch bowl of hwachae, pink-red fruit punch with floating pear and pine nuts, beside a lacquer tray of flower rice cakes",
+    "renditions": {
+      "hero": {
+        "file": "/images/drinks/hwachae-hero.webp",
+        "width": 1600,
+        "height": 2000,
+        "bytes": 223338
+      },
+      "card": {
+        "file": "/images/drinks/hwachae-card.webp",
+        "width": 800,
+        "height": 1000,
+        "bytes": 58972
+      },
+      "thumb": {
+        "file": "/images/drinks/hwachae-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 2388
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Hwachae and hwajeon.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hwachae_and_hwajeon.jpg",
+      "author": "wizdata",
+      "credit": "www.freeqration.com/image/Food-Dessert-Dessert-Topping-Indoors-Korean-photos-1964339",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
+  "drink:iced-latte": {
+    "slug": "iced-latte",
+    "kind": "drink",
+    "alt": "An iced latte in a ribbed glass tumbler with a green and white paper straw, milk and espresso in loose layers, on a wooden table outdoors",
+    "renditions": {
+      "hero": {
+        "file": "/images/drinks/iced-latte-hero.webp",
+        "width": 1600,
+        "height": 2000,
+        "bytes": 162022
+      },
+      "card": {
+        "file": "/images/drinks/iced-latte-card.webp",
+        "width": 800,
+        "height": 1000,
+        "bytes": 58680
+      },
+      "thumb": {
+        "file": "/images/drinks/iced-latte-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 2468
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Iced latte - Trading Post Coffee Roasters 2024-06-21.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iced_latte_-_Trading_Post_Coffee_Roasters_2024-06-21.jpg",
+      "author": "Andy Li",
+      "credit": "Own work",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
   "drink:iced-tea": {
     "slug": "iced-tea",
     "kind": "drink",
@@ -2757,6 +3981,41 @@
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
+  "drink:jal-jeera": {
+    "slug": "jal-jeera",
+    "kind": "drink",
+    "alt": "A short glass of dark green jal jeera with a mint sprig and a lemon slice on the rim, on a floral tablecloth",
+    "renditions": {
+      "hero": {
+        "file": "/images/drinks/jal-jeera-hero.webp",
+        "width": 1600,
+        "height": 2000,
+        "bytes": 83242
+      },
+      "card": {
+        "file": "/images/drinks/jal-jeera-card.webp",
+        "width": 800,
+        "height": 1000,
+        "bytes": 24436
+      },
+      "thumb": {
+        "file": "/images/drinks/jal-jeera-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 1048
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Jal Jeera.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jal_Jeera.JPG",
+      "author": "Miansari66",
+      "credit": "Own work",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
   "drink:jallab": {
     "slug": "jallab",
     "kind": "drink",
@@ -2789,6 +4048,41 @@
       "credit": "Flickr: Jallab",
       "license": "CC BY 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
+  "drink:john-collins": {
+    "slug": "john-collins",
+    "kind": "drink",
+    "alt": "A John Collins seen from above in a tall glass over ice, with a lemon slice and a red maraschino cherry floating on top",
+    "renditions": {
+      "hero": {
+        "file": "/images/drinks/john-collins-hero.webp",
+        "width": 1600,
+        "height": 2000,
+        "bytes": 135956
+      },
+      "card": {
+        "file": "/images/drinks/john-collins-card.webp",
+        "width": 800,
+        "height": 1000,
+        "bytes": 46962
+      },
+      "thumb": {
+        "file": "/images/drinks/john-collins-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 1716
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:IBA Cocktail John Collins (29221732881).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:IBA_Cocktail_John_Collins_(29221732881).jpg",
+      "author": "Michael Styne from Averill Park, NY, USA",
+      "credit": "IBA Cocktail John Collins",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
@@ -2966,6 +4260,41 @@
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
+  "drink:kir": {
+    "slug": "kir",
+    "kind": "drink",
+    "alt": "Two stemmed glasses of deep ruby kir on a white tablecloth, with a plate of golden cheese gougères in front",
+    "renditions": {
+      "hero": {
+        "file": "/images/drinks/kir-hero.webp",
+        "width": 1600,
+        "height": 2000,
+        "bytes": 91060
+      },
+      "card": {
+        "file": "/images/drinks/kir-card.webp",
+        "width": 800,
+        "height": 1000,
+        "bytes": 33910
+      },
+      "thumb": {
+        "file": "/images/drinks/kir-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 1522
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Kir et gougères.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kir_et_goug%C3%A8res.JPG",
+      "author": "Arnaud 25",
+      "credit": "Own work",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
   "drink:kombucha": {
     "slug": "kombucha",
     "kind": "drink",
@@ -2997,6 +4326,76 @@
       "author": "Romarin",
       "credit": "Own work",
       "license": "Public domain",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
+  "drink:kopi-susu": {
+    "slug": "kopi-susu",
+    "kind": "drink",
+    "alt": "A small enamel mug with a green marbled pattern and a black rim, holding milky kopi susu with a metal spoon, on a polished wooden table",
+    "renditions": {
+      "hero": {
+        "file": "/images/drinks/kopi-susu-hero.webp",
+        "width": 1600,
+        "height": 2000,
+        "bytes": 220296
+      },
+      "card": {
+        "file": "/images/drinks/kopi-susu-card.webp",
+        "width": 800,
+        "height": 1000,
+        "bytes": 72678
+      },
+      "thumb": {
+        "file": "/images/drinks/kopi-susu-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 1582
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Kopi susu .jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kopi_susu_.jpg",
+      "author": "Adhmi",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
+  "drink:kopi-tubruk": {
+    "slug": "kopi-tubruk",
+    "kind": "drink",
+    "alt": "A cup of black kopi tubruk with fine grounds at the rim, on a blue-green saucer with a spoon and a packet of cane sugar",
+    "renditions": {
+      "hero": {
+        "file": "/images/drinks/kopi-tubruk-hero.webp",
+        "width": 1600,
+        "height": 2000,
+        "bytes": 120830
+      },
+      "card": {
+        "file": "/images/drinks/kopi-tubruk-card.webp",
+        "width": 800,
+        "height": 1000,
+        "bytes": 40434
+      },
+      "thumb": {
+        "file": "/images/drinks/kopi-tubruk-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 1450
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Javanese Kopi Tubruk.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Javanese_Kopi_Tubruk.jpg",
+      "author": "Gunawan Kartapranata",
+      "credit": "Own work",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
@@ -3105,6 +4504,76 @@
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
+  "drink:latte-macchiato": {
+    "slug": "latte-macchiato",
+    "kind": "drink",
+    "alt": "A tall glass of latte macchiato in clear layers, white milk below, coffee in the middle and a cap of milk foam, with a long spoon and a few coffee beans on a white surface",
+    "renditions": {
+      "hero": {
+        "file": "/images/drinks/latte-macchiato-hero.webp",
+        "width": 1600,
+        "height": 2000,
+        "bytes": 19294
+      },
+      "card": {
+        "file": "/images/drinks/latte-macchiato-card.webp",
+        "width": 800,
+        "height": 1000,
+        "bytes": 7004
+      },
+      "thumb": {
+        "file": "/images/drinks/latte-macchiato-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 368
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Latte macchiato with coffee beans.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Latte_macchiato_with_coffee_beans.jpg",
+      "author": "א (Aleph)",
+      "credit": "Own work",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
+  "drink:lemon-drop": {
+    "slug": "lemon-drop",
+    "kind": "drink",
+    "alt": "A Lemon Drop in a martini glass, pale yellow with a sugared rim, on a polished wooden bar",
+    "renditions": {
+      "hero": {
+        "file": "/images/drinks/lemon-drop-hero.webp",
+        "width": 1600,
+        "height": 2000,
+        "bytes": 47548
+      },
+      "card": {
+        "file": "/images/drinks/lemon-drop-card.webp",
+        "width": 800,
+        "height": 1000,
+        "bytes": 16702
+      },
+      "thumb": {
+        "file": "/images/drinks/lemon-drop-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 814
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:A Lemon Drop cocktail.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Lemon_Drop_cocktail.jpg",
+      "author": "MissMessie",
+      "credit": "deliciousness",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
   "drink:lemonade": {
     "slug": "lemonade",
     "kind": "drink",
@@ -3207,6 +4676,41 @@
       "credit": "Long Island Iced Tea",
       "license": "CC BY 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
+  "drink:lungo": {
+    "slug": "lungo",
+    "kind": "drink",
+    "alt": "A red flowered mug of caffè lungo with a thin tan crema, on a wooden table",
+    "renditions": {
+      "hero": {
+        "file": "/images/drinks/lungo-hero.webp",
+        "width": 1600,
+        "height": 2000,
+        "bytes": 102962
+      },
+      "card": {
+        "file": "/images/drinks/lungo-card.webp",
+        "width": 800,
+        "height": 1000,
+        "bytes": 35290
+      },
+      "thumb": {
+        "file": "/images/drinks/lungo-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 1562
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Caffè lungo.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Caff%C3%A8_lungo.JPG",
+      "author": "Weetjesman",
+      "credit": "Own work",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
@@ -3417,6 +4921,41 @@
       "credit": "originally posted to Flickr as Bright-Field Lighting",
       "license": "CC BY 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
+  "drink:mary-pickford": {
+    "slug": "mary-pickford",
+    "kind": "drink",
+    "alt": "A Mary Pickford in a coupe, bright red under a thin pale foam, with three dark cherries on a pick across the rim",
+    "renditions": {
+      "hero": {
+        "file": "/images/drinks/mary-pickford-hero.webp",
+        "width": 1600,
+        "height": 2000,
+        "bytes": 91812
+      },
+      "card": {
+        "file": "/images/drinks/mary-pickford-card.webp",
+        "width": 800,
+        "height": 1000,
+        "bytes": 28014
+      },
+      "thumb": {
+        "file": "/images/drinks/mary-pickford-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 1522
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Mary Pickford Cocktail.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mary_Pickford_Cocktail.jpg",
+      "author": "Will Shenton",
+      "credit": "https://bevvy.co/cocktail/mary-pickford-cocktail/eyp",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
@@ -3839,6 +5378,41 @@
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
+  "drink:mugicha": {
+    "slug": "mugicha",
+    "kind": "drink",
+    "alt": "A cut-glass tumbler of amber mugicha, Japanese roasted barley tea, against a white background",
+    "renditions": {
+      "hero": {
+        "file": "/images/drinks/mugicha-hero.webp",
+        "width": 1600,
+        "height": 2000,
+        "bytes": 54848
+      },
+      "card": {
+        "file": "/images/drinks/mugicha-card.webp",
+        "width": 800,
+        "height": 1000,
+        "bytes": 18590
+      },
+      "thumb": {
+        "file": "/images/drinks/mugicha-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 1094
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Mugicha by CR 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mugicha_by_CR_01.jpg",
+      "author": "Corpse Reviver",
+      "credit": "Own work",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
   "drink:mulled-wine": {
     "slug": "mulled-wine",
     "kind": "drink",
@@ -3871,6 +5445,41 @@
       "credit": "Own work",
       "license": "CC0",
       "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
+  "drink:naked-and-famous": {
+    "slug": "naked-and-famous",
+    "kind": "drink",
+    "alt": "A Naked and Famous in a coupe, pale amber-orange with a fine foam edge, on a black coaster at a bar with bottles behind",
+    "renditions": {
+      "hero": {
+        "file": "/images/drinks/naked-and-famous-hero.webp",
+        "width": 1600,
+        "height": 2000,
+        "bytes": 73784
+      },
+      "card": {
+        "file": "/images/drinks/naked-and-famous-card.webp",
+        "width": 800,
+        "height": 1000,
+        "bytes": 29394
+      },
+      "thumb": {
+        "file": "/images/drinks/naked-and-famous-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 1646
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Naked and Famous cocktail.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Naked_and_Famous_cocktail.jpg",
+      "author": "Rascalisimo",
+      "credit": "Own work",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
@@ -3909,6 +5518,76 @@
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
+  "drink:negroni-sbagliato": {
+    "slug": "negroni-sbagliato",
+    "kind": "drink",
+    "alt": "Sparkling wine poured from a dark bottle into a cut-crystal rocks glass of red Negroni sbagliato with a large ice cube, in a dim bar",
+    "renditions": {
+      "hero": {
+        "file": "/images/drinks/negroni-sbagliato-hero.webp",
+        "width": 1600,
+        "height": 2000,
+        "bytes": 152870
+      },
+      "card": {
+        "file": "/images/drinks/negroni-sbagliato-card.webp",
+        "width": 800,
+        "height": 1000,
+        "bytes": 46140
+      },
+      "thumb": {
+        "file": "/images/drinks/negroni-sbagliato-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 1228
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Negroni sbagliato.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Negroni_sbagliato.jpg",
+      "author": "Wine Dharma",
+      "credit": "https://www.flickr.com/photos/31027007@N08/27312974229",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
+  "drink:new-york-sour": {
+    "slug": "new-york-sour",
+    "kind": "drink",
+    "alt": "A New York Sour in a pineapple-cut rocks glass: pale yellow sour below a layer of red wine, with a lemon wheel on the rim",
+    "renditions": {
+      "hero": {
+        "file": "/images/drinks/new-york-sour-hero.webp",
+        "width": 1600,
+        "height": 2000,
+        "bytes": 84442
+      },
+      "card": {
+        "file": "/images/drinks/new-york-sour-card.webp",
+        "width": 800,
+        "height": 1000,
+        "bytes": 30174
+      },
+      "thumb": {
+        "file": "/images/drinks/new-york-sour-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 1336
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:New York Sour 02.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:New_York_Sour_02.jpg",
+      "author": "Arnaud 25",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
   "drink:nimbu-pani": {
     "slug": "nimbu-pani",
     "kind": "drink",
@@ -3938,6 +5617,41 @@
       "file": "File:Neemboo-Paani (Lime Water).JPG",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Neemboo-Paani_(Lime_Water).JPG",
       "author": "HARIOM.AWASTHI",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
+  "drink:nitro-cold-brew": {
+    "slug": "nitro-cold-brew",
+    "kind": "drink",
+    "alt": "Nitro cold brew in a black plastic cup, nearly black coffee under a thick creamy tan foam head, on a white counter",
+    "renditions": {
+      "hero": {
+        "file": "/images/drinks/nitro-cold-brew-hero.webp",
+        "width": 1600,
+        "height": 2000,
+        "bytes": 134382
+      },
+      "card": {
+        "file": "/images/drinks/nitro-cold-brew-card.webp",
+        "width": 800,
+        "height": 1000,
+        "bytes": 26780
+      },
+      "thumb": {
+        "file": "/images/drinks/nitro-cold-brew-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 714
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Nitro Cold Brew.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nitro_Cold_Brew.jpg",
+      "author": "Ems1960",
       "credit": "Own work",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -4114,6 +5828,41 @@
       "credit": "Own work",
       "license": "CC BY 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
+  "drink:pegu-club": {
+    "slug": "pegu-club",
+    "kind": "drink",
+    "alt": "A Pegu Club in a coupe, pale peach-gold, with a thin lime peel floating on top, on a speckled counter against white tile",
+    "renditions": {
+      "hero": {
+        "file": "/images/drinks/pegu-club-hero.webp",
+        "width": 1600,
+        "height": 2000,
+        "bytes": 210810
+      },
+      "card": {
+        "file": "/images/drinks/pegu-club-card.webp",
+        "width": 800,
+        "height": 1000,
+        "bytes": 78638
+      },
+      "thumb": {
+        "file": "/images/drinks/pegu-club-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 1950
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Pegu Club cocktail.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pegu_Club_cocktail.jpg",
+      "author": "Paxsimius",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
@@ -4327,6 +6076,75 @@
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
+  "drink:pomegranate-juice": {
+    "slug": "pomegranate-juice",
+    "kind": "drink",
+    "alt": "A tall glass of deep ruby pomegranate juice with a light froth on top, standing on a patterned saucer",
+    "renditions": {
+      "hero": {
+        "file": "/images/drinks/pomegranate-juice-hero.webp",
+        "width": 1600,
+        "height": 2000,
+        "bytes": 101808
+      },
+      "card": {
+        "file": "/images/drinks/pomegranate-juice-card.webp",
+        "width": 800,
+        "height": 1000,
+        "bytes": 35462
+      },
+      "thumb": {
+        "file": "/images/drinks/pomegranate-juice-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 1436
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Pomegranate Juice Fresh.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pomegranate_Juice_Fresh.JPG",
+      "author": "Miansari66",
+      "credit": "Own work",
+      "license": "Public domain",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
+  "drink:ponche-navideno": {
+    "slug": "ponche-navideno",
+    "kind": "drink",
+    "alt": "An orange clay mug of ponche navideño seen from above, dark spiced fruit punch with a tejocote and a cinnamon stick in it",
+    "renditions": {
+      "hero": {
+        "file": "/images/drinks/ponche-navideno-hero.webp",
+        "width": 1600,
+        "height": 2000,
+        "bytes": 74520
+      },
+      "card": {
+        "file": "/images/drinks/ponche-navideno-card.webp",
+        "width": 800,
+        "height": 1000,
+        "bytes": 29682
+      },
+      "thumb": {
+        "file": "/images/drinks/ponche-navideno-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 1804
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Ponche en jarro.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ponche_en_jarro.jpg",
+      "author": "Wotancito",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
   "drink:pour-over-coffee": {
     "slug": "pour-over-coffee",
     "kind": "drink",
@@ -4429,6 +6247,76 @@
       "credit": "Own work",
       "license": "CC BY 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
+  "drink:rob-roy": {
+    "slug": "rob-roy",
+    "kind": "drink",
+    "alt": "A cocktail being strained through a Hawthorne strainer into a coupe against a black background, amber, with a fine froth at the surface",
+    "renditions": {
+      "hero": {
+        "file": "/images/drinks/rob-roy-hero.webp",
+        "width": 1600,
+        "height": 2000,
+        "bytes": 111332
+      },
+      "card": {
+        "file": "/images/drinks/rob-roy-card.webp",
+        "width": 800,
+        "height": 1000,
+        "bytes": 25312
+      },
+      "thumb": {
+        "file": "/images/drinks/rob-roy-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 920
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Rob Roy (26-366) (24361900490).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rob_Roy_(26-366)_(24361900490).jpg",
+      "author": "Tim Sackton from Somerville, MA",
+      "credit": "Rob Roy [26/366]",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
+  "drink:rooh-afza": {
+    "slug": "rooh-afza",
+    "kind": "drink",
+    "alt": "Two tall cut-glass tumblers of bright red Rooh Afza sharbat against a white background",
+    "renditions": {
+      "hero": {
+        "file": "/images/drinks/rooh-afza-hero.webp",
+        "width": 1600,
+        "height": 2000,
+        "bytes": 113910
+      },
+      "card": {
+        "file": "/images/drinks/rooh-afza-card.webp",
+        "width": 800,
+        "height": 1000,
+        "bytes": 42712
+      },
+      "thumb": {
+        "file": "/images/drinks/rooh-afza-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 1338
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Afza Syrup (Lal sharbat).JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Afza_Syrup_(Lal_sharbat).JPG",
+      "author": "Miansari66",
+      "credit": "Own work",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
@@ -4571,6 +6459,41 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
     }
   },
+  "drink:rum-swizzle": {
+    "slug": "rum-swizzle",
+    "kind": "drink",
+    "alt": "A tall glass of orange-red rum swizzle with ice, a maraschino cherry and a green paper umbrella, on a floral tablecloth",
+    "renditions": {
+      "hero": {
+        "file": "/images/drinks/rum-swizzle-hero.webp",
+        "width": 1600,
+        "height": 2000,
+        "bytes": 302044
+      },
+      "card": {
+        "file": "/images/drinks/rum-swizzle-card.webp",
+        "width": 800,
+        "height": 1000,
+        "bytes": 105246
+      },
+      "thumb": {
+        "file": "/images/drinks/rum-swizzle-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 2396
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Rum Swizzle.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rum_Swizzle.jpg",
+      "author": "xrayspx",
+      "credit": "https://www.flickr.com/photos/xrayspx/6845326242/",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
   "drink:salep": {
     "slug": "salep",
     "kind": "drink",
@@ -4673,6 +6596,76 @@
       "credit": "https://bevvy.co/cocktail/sazerac/tzo",
       "license": "CC BY-SA 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
+  "drink:screwdriver": {
+    "slug": "screwdriver",
+    "kind": "drink",
+    "alt": "A tall glass of Screwdriver, orange juice and vodka over ice with a black straw, on a bar table",
+    "renditions": {
+      "hero": {
+        "file": "/images/drinks/screwdriver-hero.webp",
+        "width": 1600,
+        "height": 2000,
+        "bytes": 139854
+      },
+      "card": {
+        "file": "/images/drinks/screwdriver-card.webp",
+        "width": 800,
+        "height": 1000,
+        "bytes": 52226
+      },
+      "thumb": {
+        "file": "/images/drinks/screwdriver-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 2196
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Screw Driver Cocktail.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Screw_Driver_Cocktail.jpg",
+      "author": "Lillottama",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
+  "drink:sea-breeze": {
+    "slug": "sea-breeze",
+    "kind": "drink",
+    "alt": "A tall glass of pink-red Sea Breeze over ice with a lime wedge and a straw, on a table with a harbour view behind",
+    "renditions": {
+      "hero": {
+        "file": "/images/drinks/sea-breeze-hero.webp",
+        "width": 1600,
+        "height": 2000,
+        "bytes": 71274
+      },
+      "card": {
+        "file": "/images/drinks/sea-breeze-card.webp",
+        "width": 800,
+        "height": 1000,
+        "bytes": 27590
+      },
+      "thumb": {
+        "file": "/images/drinks/sea-breeze-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 1378
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Cocktail with vodka.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cocktail_with_vodka.jpg",
+      "author": "Wendy from Minneapolis, MN",
+      "credit": "The Seabreeze that kicked my ass.",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
@@ -4851,6 +6844,75 @@
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
+  "drink:sinh-to-bo": {
+    "slug": "sinh-to-bo",
+    "kind": "drink",
+    "alt": "A white mug of pale green sinh tố bơ, thick avocado smoothie, with a spoon, on a wooden table",
+    "renditions": {
+      "hero": {
+        "file": "/images/drinks/sinh-to-bo-hero.webp",
+        "width": 1600,
+        "height": 2000,
+        "bytes": 55242
+      },
+      "card": {
+        "file": "/images/drinks/sinh-to-bo-card.webp",
+        "width": 800,
+        "height": 1000,
+        "bytes": 19062
+      },
+      "thumb": {
+        "file": "/images/drinks/sinh-to-bo-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 1102
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Sinh tố bơ.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sinh_t%E1%BB%91_b%C6%A1.jpg",
+      "author": "Hoangkid (thảo luận)",
+      "credit": "Own work",
+      "license": "Public domain",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
+  "drink:smoothie-bowl": {
+    "slug": "smoothie-bowl",
+    "kind": "drink",
+    "alt": "A white bowl of pale chocolate-pink smoothie topped with coconut flakes, cacao nibs, buckwheat and white chocolate pieces, with a spoon, on a wooden board",
+    "renditions": {
+      "hero": {
+        "file": "/images/drinks/smoothie-bowl-hero.webp",
+        "width": 1600,
+        "height": 2000,
+        "bytes": 165650
+      },
+      "card": {
+        "file": "/images/drinks/smoothie-bowl-card.webp",
+        "width": 800,
+        "height": 1000,
+        "bytes": 59012
+      },
+      "thumb": {
+        "file": "/images/drinks/smoothie-bowl-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 1776
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Smoothie bowlin (Unsplash).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Smoothie_bowlin_(Unsplash).jpg",
+      "author": "Ben Neale ben_neale",
+      "credit": "https://unsplash.com/photos/cARNiGpmf70 archive copy at the Wayback Machine",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
   "drink:soy-milk-drink": {
     "slug": "soy-milk-drink",
     "kind": "drink",
@@ -4883,6 +6945,41 @@
       "credit": "Own work",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
+  "drink:spritz-veneziano": {
+    "slug": "spritz-veneziano",
+    "kind": "drink",
+    "alt": "A short tumbler of orange-red spritz over ice with an orange slice on the rim and half an orange beside it, on a paper napkin",
+    "renditions": {
+      "hero": {
+        "file": "/images/drinks/spritz-veneziano-hero.webp",
+        "width": 1600,
+        "height": 2000,
+        "bytes": 92322
+      },
+      "card": {
+        "file": "/images/drinks/spritz-veneziano-card.webp",
+        "width": 800,
+        "height": 1000,
+        "bytes": 30834
+      },
+      "thumb": {
+        "file": "/images/drinks/spritz-veneziano-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 1438
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Spritz.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spritz.JPG",
+      "author": "s.Fischer",
+      "credit": "Own work",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
@@ -5026,6 +7123,41 @@
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
+  "drink:tamarind-juice": {
+    "slug": "tamarind-juice",
+    "kind": "drink",
+    "alt": "A tall glass of Javanese tamarind juice in layers, brown syrup at the bottom under amber juice, with a musical-note glass stirrer, on a restaurant table",
+    "renditions": {
+      "hero": {
+        "file": "/images/drinks/tamarind-juice-hero.webp",
+        "width": 1600,
+        "height": 2000,
+        "bytes": 152022
+      },
+      "card": {
+        "file": "/images/drinks/tamarind-juice-card.webp",
+        "width": 800,
+        "height": 1000,
+        "bytes": 48384
+      },
+      "thumb": {
+        "file": "/images/drinks/tamarind-juice-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 2154
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Es Asem Jawa (Javanese Tamarind Juice).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Es_Asem_Jawa_(Javanese_Tamarind_Juice).jpg",
+      "author": "Gunawan Kartapranata",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
   "drink:teh-tarik": {
     "slug": "teh-tarik",
     "kind": "drink",
@@ -5096,6 +7228,41 @@
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
+  "drink:terere": {
+    "slug": "terere",
+    "kind": "drink",
+    "alt": "A blue leather-covered guampa cup with a black metal bombilla straw beside its matching insulated thermos carrier, the equipment for drinking tereré",
+    "renditions": {
+      "hero": {
+        "file": "/images/drinks/terere-hero.webp",
+        "width": 1600,
+        "height": 2000,
+        "bytes": 165716
+      },
+      "card": {
+        "file": "/images/drinks/terere-card.webp",
+        "width": 800,
+        "height": 1000,
+        "bytes": 75670
+      },
+      "thumb": {
+        "file": "/images/drinks/terere-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 2654
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Tereré equipo.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Terer%C3%A9_equipo.jpg",
+      "author": "Overkill53",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
   "drink:thai-iced-tea": {
     "slug": "thai-iced-tea",
     "kind": "drink",
@@ -5128,6 +7295,76 @@
       "credit": "Own work",
       "license": "CC0",
       "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
+  "drink:thandai": {
+    "slug": "thandai",
+    "kind": "drink",
+    "alt": "Three terracotta cups of pale thandai topped with chopped pistachios and saffron threads, on a red cloth with rose petals",
+    "renditions": {
+      "hero": {
+        "file": "/images/drinks/thandai-hero.webp",
+        "width": 1600,
+        "height": 2000,
+        "bytes": 136654
+      },
+      "card": {
+        "file": "/images/drinks/thandai-card.webp",
+        "width": 800,
+        "height": 1000,
+        "bytes": 49562
+      },
+      "thumb": {
+        "file": "/images/drinks/thandai-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 2110
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Thandai (Spiced Indian Milk Drink).JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thandai_(Spiced_Indian_Milk_Drink).JPG",
+      "author": "Aparna Balasubramanian",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
+  "drink:three-dots-and-a-dash": {
+    "slug": "three-dots-and-a-dash",
+    "kind": "drink",
+    "alt": "A barrel-shaped tiki mug of Three Dots and a Dash, garnished with fresh mint, a pink orchid and a long straw, on an orange coaster",
+    "renditions": {
+      "hero": {
+        "file": "/images/drinks/three-dots-and-a-dash-hero.webp",
+        "width": 1600,
+        "height": 2000,
+        "bytes": 300480
+      },
+      "card": {
+        "file": "/images/drinks/three-dots-and-a-dash-card.webp",
+        "width": 800,
+        "height": 1000,
+        "bytes": 39700
+      },
+      "thumb": {
+        "file": "/images/drinks/three-dots-and-a-dash-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 1690
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Cocktail at Three Dots and a Dash.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cocktail_at_Three_Dots_and_a_Dash.jpg",
+      "author": "Edsel Little",
+      "credit": "https://www.flickr.com/photos/edsel_/16153312235/",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
@@ -5373,6 +7610,41 @@
       "credit": "Own work",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
+  "drink:vodka-martini": {
+    "slug": "vodka-martini",
+    "kind": "drink",
+    "alt": "A vodka martini in a conical martini glass with three green olives on a pick, on a monogrammed napkin on a granite bar",
+    "renditions": {
+      "hero": {
+        "file": "/images/drinks/vodka-martini-hero.webp",
+        "width": 1600,
+        "height": 2000,
+        "bytes": 117580
+      },
+      "card": {
+        "file": "/images/drinks/vodka-martini-card.webp",
+        "width": 800,
+        "height": 1000,
+        "bytes": 40212
+      },
+      "thumb": {
+        "file": "/images/drinks/vodka-martini-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 1838
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Vodka Martini at Hotel Monteleone.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vodka_Martini_at_Hotel_Monteleone.jpg",
+      "author": "vxla",
+      "credit": "https://www.flickr.com/photos/vxla/5097345461/",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
@@ -6158,6 +8430,35 @@
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
+  "ingredient:amaretto": {
+    "slug": "amaretto",
+    "kind": "ingredient",
+    "alt": "A square bottle of Disaronno Originale amaretto, amber liqueur with a gold label and black stopper, on a pale background",
+    "renditions": {
+      "card": {
+        "file": "/images/ingredients/amaretto-card.webp",
+        "width": 800,
+        "height": 800,
+        "bytes": 46208
+      },
+      "thumb": {
+        "file": "/images/ingredients/amaretto-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 1424
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Disaronno bottle.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Disaronno_bottle.jpg",
+      "author": "Sebastian Koppehel",
+      "credit": "Own work",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
   "ingredient:amaro-nonino": {
     "slug": "amaro-nonino",
     "kind": "ingredient",
@@ -6184,6 +8485,35 @@
       "license": "CC BY 2.0",
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir.",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  },
+  "ingredient:amer-picon": {
+    "slug": "amer-picon",
+    "kind": "ingredient",
+    "alt": "A bottle of Picon Bière, the modern 18% Picon, dark green glass with a red cap and an orange label showing a horseman, against a black background",
+    "renditions": {
+      "card": {
+        "file": "/images/ingredients/amer-picon-card.webp",
+        "width": 800,
+        "height": 800,
+        "bytes": 26038
+      },
+      "thumb": {
+        "file": "/images/ingredients/amer-picon-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 1044
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Bouteille de Picon.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bouteille_de_Picon.jpg",
+      "author": "Lowendal 20",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
   "ingredient:angostura-bitters": {
@@ -6243,6 +8573,35 @@
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
+  "ingredient:apple": {
+    "slug": "apple",
+    "kind": "ingredient",
+    "alt": "A single glossy red-and-yellow apple against a white background",
+    "renditions": {
+      "card": {
+        "file": "/images/ingredients/apple-card.webp",
+        "width": 800,
+        "height": 800,
+        "bytes": 40500
+      },
+      "thumb": {
+        "file": "/images/ingredients/apple-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 1392
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Red Apple.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Red_Apple.jpg",
+      "author": "Abhijit Tembhekar from Mumbai, India",
+      "credit": "Nikon D80 Apple",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
   "ingredient:aquavit": {
     "slug": "aquavit",
     "kind": "ingredient",
@@ -6266,6 +8625,64 @@
       "file": "File:Snaps at a sittning.jpg",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Snaps_at_a_sittning.jpg",
       "author": "JIP",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
+  "ingredient:averna": {
+    "slug": "averna",
+    "kind": "ingredient",
+    "alt": "Bottles of Averna Amaro Siciliano on a shop shelf, dark glass with yellow labels and gold caps, against a red Averna display",
+    "renditions": {
+      "card": {
+        "file": "/images/ingredients/averna-card.webp",
+        "width": 800,
+        "height": 800,
+        "bytes": 65904
+      },
+      "thumb": {
+        "file": "/images/ingredients/averna-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 2636
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Amaro averna.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amaro_averna.jpg",
+      "author": "Dedda71",
+      "credit": "Own work",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
+  "ingredient:avocado": {
+    "slug": "avocado",
+    "kind": "ingredient",
+    "alt": "A whole dark pebbly Hass avocado beside a halved one showing pale green flesh and a brown stone, on a pale grey background",
+    "renditions": {
+      "card": {
+        "file": "/images/ingredients/avocado-card.webp",
+        "width": 800,
+        "height": 800,
+        "bytes": 46368
+      },
+      "thumb": {
+        "file": "/images/ingredients/avocado-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 1218
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Avocado Hass - single and halved.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Avocado_Hass_-_single_and_halved.jpg",
+      "author": "Ivar Leidus",
       "credit": "Own work",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -6298,6 +8715,35 @@
       "credit": "Own work",
       "license": "CC0",
       "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
+  "ingredient:barley": {
+    "slug": "barley",
+    "kind": "ingredient",
+    "alt": "Two piles of barley grain on white, golden hulled grains on one side and pale pearled grains on the other",
+    "renditions": {
+      "card": {
+        "file": "/images/ingredients/barley-card.webp",
+        "width": 800,
+        "height": 800,
+        "bytes": 59772
+      },
+      "thumb": {
+        "file": "/images/ingredients/barley-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 2010
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Barley Seeds.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Barley_Seeds.jpg",
+      "author": "Sanjay Acharya",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
@@ -6560,6 +9006,35 @@
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
+  "ingredient:blueberry": {
+    "slug": "blueberry",
+    "kind": "ingredient",
+    "alt": "A turquoise pulp-board punnet filled with fresh blueberries, on a white background",
+    "renditions": {
+      "card": {
+        "file": "/images/ingredients/blueberry-card.webp",
+        "width": 800,
+        "height": 800,
+        "bytes": 82056
+      },
+      "thumb": {
+        "file": "/images/ingredients/blueberry-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 2042
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Blueberries-In-Pack.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blueberries-In-Pack.jpg",
+      "author": "Evan-Amos",
+      "credit": "Own work",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
   "ingredient:bourbon": {
     "slug": "bourbon",
     "kind": "ingredient",
@@ -6673,6 +9148,35 @@
       "credit": "Own work",
       "license": "CC0",
       "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
+  "ingredient:carrot": {
+    "slug": "carrot",
+    "kind": "ingredient",
+    "alt": "A heap of orange carrots, some with fine root hairs and leafy tops, on a market stall",
+    "renditions": {
+      "card": {
+        "file": "/images/ingredients/carrot-card.webp",
+        "width": 800,
+        "height": 800,
+        "bytes": 47388
+      },
+      "thumb": {
+        "file": "/images/ingredients/carrot-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 2450
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Carrots at Ljubljana Central Market.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carrots_at_Ljubljana_Central_Market.JPG",
+      "author": "domdomegg",
+      "credit": "Own work",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
@@ -6818,6 +9322,35 @@
       "credit": "https://www.flickr.com/photos/scriptingnews/5047530922/",
       "license": "CC BY-SA 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
+  "ingredient:chrysanthemum": {
+    "slug": "chrysanthemum",
+    "kind": "ingredient",
+    "alt": "A close view of dried chrysanthemum flower buds for tea, small tight yellow-grey heads packed together",
+    "renditions": {
+      "card": {
+        "file": "/images/ingredients/chrysanthemum-card.webp",
+        "width": 800,
+        "height": 800,
+        "bytes": 193574
+      },
+      "thumb": {
+        "file": "/images/ingredients/chrysanthemum-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 3770
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Chrysanthemum tea (20240131).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chrysanthemum_tea_(20240131).jpg",
+      "author": "Fumikas Sagisavas",
+      "credit": "Own work",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
@@ -7282,6 +9815,64 @@
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
+  "ingredient:creme-de-cassis": {
+    "slug": "creme-de-cassis",
+    "kind": "ingredient",
+    "alt": "A bottle of crème de cassis, deep dark red blackcurrant liqueur with a red cap and cream label, on a white background",
+    "renditions": {
+      "card": {
+        "file": "/images/ingredients/creme-de-cassis-card.webp",
+        "width": 800,
+        "height": 800,
+        "bytes": 8570
+      },
+      "thumb": {
+        "file": "/images/ingredients/creme-de-cassis-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 472
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Creme de cassis.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Creme_de_cassis.jpg",
+      "author": "Arman M.",
+      "credit": "Own work",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
+  "ingredient:creme-de-menthe": {
+    "slug": "creme-de-menthe",
+    "kind": "ingredient",
+    "alt": "A bottle of Giffard Menthe-Pastille, a clear white crème de menthe with a teal and white label",
+    "renditions": {
+      "card": {
+        "file": "/images/ingredients/creme-de-menthe-card.webp",
+        "width": 800,
+        "height": 800,
+        "bytes": 12610
+      },
+      "thumb": {
+        "file": "/images/ingredients/creme-de-menthe-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 506
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Menthe pastille Giffard.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Menthe_pastille_Giffard.jpg",
+      "author": "Marie-Lan Nguyen",
+      "credit": "Own work",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
   "ingredient:creme-de-mure": {
     "slug": "creme-de-mure",
     "kind": "ingredient",
@@ -7482,6 +10073,35 @@
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
+  "ingredient:drambuie": {
+    "slug": "drambuie",
+    "kind": "ingredient",
+    "alt": "A bottle of Drambuie, the Isle of Skye whisky liqueur, dark glass with a red seal and a tan label, on a pale shelf",
+    "renditions": {
+      "card": {
+        "file": "/images/ingredients/drambuie-card.webp",
+        "width": 800,
+        "height": 800,
+        "bytes": 18184
+      },
+      "thumb": {
+        "file": "/images/ingredients/drambuie-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 750
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Drambuie bottle.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Drambuie_bottle.jpg",
+      "author": "MaskedSinger",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
   "ingredient:dried-persimmon": {
     "slug": "dried-persimmon",
     "kind": "ingredient",
@@ -7596,6 +10216,64 @@
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
+  "ingredient:elderflower": {
+    "slug": "elderflower",
+    "kind": "ingredient",
+    "alt": "A bottle of St-Germain elderflower liqueur, a tall faceted bottle of pale gold liqueur with a dark blue label, on a wooden table",
+    "renditions": {
+      "card": {
+        "file": "/images/ingredients/elderflower-card.webp",
+        "width": 800,
+        "height": 800,
+        "bytes": 40082
+      },
+      "thumb": {
+        "file": "/images/ingredients/elderflower-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 1002
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:St Germain Elderflower Liqueur 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:St_Germain_Elderflower_Liqueur_01.jpg",
+      "author": "Indrajit Das",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
+  "ingredient:fennel-seed": {
+    "slug": "fennel-seed",
+    "kind": "ingredient",
+    "alt": "A heap of ridged olive-green fennel seeds spilling from a glass jar onto a white surface",
+    "renditions": {
+      "card": {
+        "file": "/images/ingredients/fennel-seed-card.webp",
+        "width": 800,
+        "height": 800,
+        "bytes": 46530
+      },
+      "thumb": {
+        "file": "/images/ingredients/fennel-seed-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 1912
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Fennel seed.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fennel_seed.jpg",
+      "author": "Holly Cheng",
+      "credit": "Own work",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
   "ingredient:fernet-branca": {
     "slug": "fernet-branca",
     "kind": "ingredient",
@@ -7619,6 +10297,35 @@
       "file": "File:Fernetbranca.jpg",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fernetbranca.jpg",
       "author": "Didier Descouens",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
+  "ingredient:galliano": {
+    "slug": "galliano",
+    "kind": "ingredient",
+    "alt": "Two tall slim bottles of Galliano, L'Autentico on the left and Galliano Vanilla on the right, filled with yellow liqueur",
+    "renditions": {
+      "card": {
+        "file": "/images/ingredients/galliano-card.webp",
+        "width": 800,
+        "height": 800,
+        "bytes": 21216
+      },
+      "thumb": {
+        "file": "/images/ingredients/galliano-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 846
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Galliano- Vanilla and LAutentico.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Galliano-_Vanilla_and_LAutentico.jpg",
+      "author": "Corvus",
       "credit": "Own work",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -7827,6 +10534,35 @@
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
+  "ingredient:grapefruit": {
+    "slug": "grapefruit",
+    "kind": "ingredient",
+    "alt": "A whole pink grapefruit with a halved fruit and wedges showing red-pink flesh, on a white background",
+    "renditions": {
+      "card": {
+        "file": "/images/ingredients/grapefruit-card.webp",
+        "width": 800,
+        "height": 800,
+        "bytes": 40626
+      },
+      "thumb": {
+        "file": "/images/ingredients/grapefruit-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 1282
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Citrus paradisi (Grapefruit, pink).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Citrus_paradisi_(Grapefruit,_pink).jpg",
+      "author": "א (Aleph)",
+      "credit": "Own work",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
   "ingredient:grapefruit-juice": {
     "slug": "grapefruit-juice",
     "kind": "ingredient",
@@ -7885,6 +10621,35 @@
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
+  "ingredient:grappa": {
+    "slug": "grappa",
+    "kind": "ingredient",
+    "alt": "A clear glass bottle of Nonino Grappa Tradizione, colourless spirit with a white label, on a pale background",
+    "renditions": {
+      "card": {
+        "file": "/images/ingredients/grappa-card.webp",
+        "width": 800,
+        "height": 800,
+        "bytes": 10654
+      },
+      "thumb": {
+        "file": "/images/ingredients/grappa-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 602
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Grappa Tradizione Nonino 41 deg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grappa_Tradizione_Nonino_41_deg.jpg",
+      "author": "Marie-Lan Nguyen",
+      "credit": "Own work",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
   "ingredient:green-chartreuse": {
     "slug": "green-chartreuse",
     "kind": "ingredient",
@@ -7914,6 +10679,35 @@
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
+  "ingredient:green-mango": {
+    "slug": "green-mango",
+    "kind": "ingredient",
+    "alt": "Peeled wedges of unripe green mango arranged on a floral porcelain plate",
+    "renditions": {
+      "card": {
+        "file": "/images/ingredients/green-mango-card.webp",
+        "width": 800,
+        "height": 800,
+        "bytes": 33366
+      },
+      "thumb": {
+        "file": "/images/ingredients/green-mango-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 2116
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Green mango 2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Green_mango_2.jpg",
+      "author": "GTSPACE",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
   "ingredient:green-tea": {
     "slug": "green-tea",
     "kind": "ingredient",
@@ -7940,6 +10734,35 @@
       "credit": "Tea leaves",
       "license": "CC BY-SA 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
+  "ingredient:guava": {
+    "slug": "guava",
+    "kind": "ingredient",
+    "alt": "A basket heaped with green-yellow guavas, several cut open to show pink flesh and small seeds",
+    "renditions": {
+      "card": {
+        "file": "/images/ingredients/guava-card.webp",
+        "width": 800,
+        "height": 800,
+        "bytes": 73784
+      },
+      "thumb": {
+        "file": "/images/ingredients/guava-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 2548
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Guava ID.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Guava_ID.jpg",
+      "author": "Sakurai Midori",
+      "credit": "Own work",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
@@ -8145,6 +10968,35 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
     }
   },
+  "ingredient:jackfruit": {
+    "slug": "jackfruit",
+    "kind": "ingredient",
+    "alt": "Golden-orange segments of ripe jackfruit flesh arranged on a dark banana leaf",
+    "renditions": {
+      "card": {
+        "file": "/images/ingredients/jackfruit-card.webp",
+        "width": 800,
+        "height": 800,
+        "bytes": 43002
+      },
+      "thumb": {
+        "file": "/images/ingredients/jackfruit-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 2642
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Jackfruit Flesh.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jackfruit_Flesh.jpg",
+      "author": "Mullookkaaran",
+      "credit": "Own work",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
   "ingredient:japanese-whisky": {
     "slug": "japanese-whisky",
     "kind": "ingredient",
@@ -8170,6 +11022,35 @@
       "author": "ウィキ太郎 (Wiki Taro)",
       "credit": "Own work",
       "license": "Public domain",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
+  "ingredient:jora-corn": {
+    "slug": "jora-corn",
+    "kind": "ingredient",
+    "alt": "A heap of dried sprouted maize, jora, with broken kernels and pale rootlets, in a market sack",
+    "renditions": {
+      "card": {
+        "file": "/images/ingredients/jora-corn-card.webp",
+        "width": 800,
+        "height": 800,
+        "bytes": 87802
+      },
+      "thumb": {
+        "file": "/images/ingredients/jora-corn-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 2882
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Jora del mercado de Challwa 02.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jora_del_mercado_de_Challwa_02.jpg",
+      "author": "Carlo Brescia",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
@@ -8260,6 +11141,35 @@
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
+  "ingredient:kumquat": {
+    "slug": "kumquat",
+    "kind": "ingredient",
+    "alt": "Whole orange kumquats and one cut crosswise to show the segmented flesh, on a dark background",
+    "renditions": {
+      "card": {
+        "file": "/images/ingredients/kumquat-card.webp",
+        "width": 800,
+        "height": 800,
+        "bytes": 31166
+      },
+      "thumb": {
+        "file": "/images/ingredients/kumquat-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 1096
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Kumquat from Spain.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kumquat_from_Spain.jpg",
+      "author": "Ivar Leidus",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
   "ingredient:lemon": {
     "slug": "lemon",
     "kind": "ingredient",
@@ -8344,6 +11254,35 @@
       "credit": "Own work",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
+  "ingredient:lemon-sorbet": {
+    "slug": "lemon-sorbet",
+    "kind": "ingredient",
+    "alt": "A dome of pale lemon sorbet topped with fine lemon zest, on a white square plate with a lemon slice and syrup",
+    "renditions": {
+      "card": {
+        "file": "/images/ingredients/lemon-sorbet-card.webp",
+        "width": 800,
+        "height": 800,
+        "bytes": 10918
+      },
+      "thumb": {
+        "file": "/images/ingredients/lemon-sorbet-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 830
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Lemon sorbet (4173840081).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lemon_sorbet_(4173840081).jpg",
+      "author": "Rex Roof from Ann Arbor, MI, USA",
+      "credit": "Lemon Sorbet",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
@@ -8549,6 +11488,35 @@
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
+  "ingredient:marmalade": {
+    "slug": "marmalade",
+    "kind": "ingredient",
+    "alt": "A glass preserving jar of bright orange marmalade with pieces of peel suspended in the set jelly",
+    "renditions": {
+      "card": {
+        "file": "/images/ingredients/marmalade-card.webp",
+        "width": 800,
+        "height": 800,
+        "bytes": 27834
+      },
+      "thumb": {
+        "file": "/images/ingredients/marmalade-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 1406
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Potted........ (Marmalade making - jar up close).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Potted........_(Marmalade_making_-_jar_up_close).jpg",
+      "author": "amandabhslater",
+      "credit": "https://www.flickr.com/photos/15181848@N02/50858947078/",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
   "ingredient:masa": {
     "slug": "masa",
     "kind": "ingredient",
@@ -8601,6 +11569,35 @@
       "file": "File:Matcha Scoop.jpg",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Matcha_Scoop.jpg",
       "author": "Evanhoever",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
+  "ingredient:melon-seed": {
+    "slug": "melon-seed",
+    "kind": "ingredient",
+    "alt": "Hands holding a heap of dried, shelled melon seeds, flat cream-coloured kernels, over a larger pile",
+    "renditions": {
+      "card": {
+        "file": "/images/ingredients/melon-seed-card.webp",
+        "width": 800,
+        "height": 800,
+        "bytes": 81490
+      },
+      "thumb": {
+        "file": "/images/ingredients/melon-seed-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 3238
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Melon seeds.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Melon_seeds.jpg",
+      "author": "Ei'eke",
       "credit": "Own work",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -9038,6 +12035,35 @@
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
+  "ingredient:ouzo": {
+    "slug": "ouzo",
+    "kind": "ingredient",
+    "alt": "A bottle of KEO Ouzo Extra Fine from Cyprus, clear spirit with a white label showing a sailing ship and a blue cap",
+    "renditions": {
+      "card": {
+        "file": "/images/ingredients/ouzo-card.webp",
+        "width": 800,
+        "height": 800,
+        "bytes": 97606
+      },
+      "thumb": {
+        "file": "/images/ingredients/ouzo-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 684
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:KEO Ouzo from Cyprus.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:KEO_Ouzo_from_Cyprus.jpg",
+      "author": "Maor X",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
   "ingredient:palm-sugar": {
     "slug": "palm-sugar",
     "kind": "ingredient",
@@ -9151,6 +12177,35 @@
       "credit": "Turkey (Istanbul) Fresh peach",
       "license": "CC BY 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
+  "ingredient:pear": {
+    "slug": "pear",
+    "kind": "ingredient",
+    "alt": "A whole green pear beside a pear cut in half showing white flesh and core, on a white background",
+    "renditions": {
+      "card": {
+        "file": "/images/ingredients/pear-card.webp",
+        "width": 800,
+        "height": 800,
+        "bytes": 30108
+      },
+      "thumb": {
+        "file": "/images/ingredients/pear-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 1166
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Pear DS.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pear_DS.jpg",
+      "author": "Augustus Binu : flickr",
+      "credit": "Own work",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
@@ -9443,6 +12498,122 @@
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
+  "ingredient:poppy-seed": {
+    "slug": "poppy-seed",
+    "kind": "ingredient",
+    "alt": "A close heap of small dark blue-grey kidney-shaped poppy seeds on a white background",
+    "renditions": {
+      "card": {
+        "file": "/images/ingredients/poppy-seed-card.webp",
+        "width": 800,
+        "height": 800,
+        "bytes": 46272
+      },
+      "thumb": {
+        "file": "/images/ingredients/poppy-seed-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 2702
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Poppy seeds 1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Poppy_seeds_1.jpg",
+      "author": "Thomas Bresson",
+      "credit": "Own work",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
+  "ingredient:prosecco": {
+    "slug": "prosecco",
+    "kind": "ingredient",
+    "alt": "A bottle of Carpene Malvolti Prosecco Extra Dry beside a flute of the pale sparkling wine, on a white background",
+    "renditions": {
+      "card": {
+        "file": "/images/ingredients/prosecco-card.webp",
+        "width": 800,
+        "height": 800,
+        "bytes": 14662
+      },
+      "thumb": {
+        "file": "/images/ingredients/prosecco-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 816
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Prosecco di Conegliano bottle and glass.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prosecco_di_Conegliano_bottle_and_glass.jpg",
+      "author": "Sandstein",
+      "credit": "Own work",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
+  "ingredient:pu-erh": {
+    "slug": "pu-erh",
+    "kind": "ingredient",
+    "alt": "A compressed cake of raw pu-erh tea, dark green-brown whole leaves pressed into a disc, opened out of its white wrapping paper",
+    "renditions": {
+      "card": {
+        "file": "/images/ingredients/pu-erh-card.webp",
+        "width": 800,
+        "height": 800,
+        "bytes": 27222
+      },
+      "thumb": {
+        "file": "/images/ingredients/pu-erh-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 1230
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Yunnan Sourcing \"Golden Pig\" Raw Pu-erh Tea Cake - opened - WikiTea 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yunnan_Sourcing_%22Golden_Pig%22_Raw_Pu-erh_Tea_Cake_-_opened_-_WikiTea_01.jpg",
+      "author": "Ash Crow",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
+  "ingredient:punt-e-mes": {
+    "slug": "punt-e-mes",
+    "kind": "ingredient",
+    "alt": "A bottle of Punt e Mes vermouth, dark glass with a red and cream label and red cap, held against a blurred green background",
+    "renditions": {
+      "card": {
+        "file": "/images/ingredients/punt-e-mes-card.webp",
+        "width": 800,
+        "height": 800,
+        "bytes": 34648
+      },
+      "thumb": {
+        "file": "/images/ingredients/punt-e-mes-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 1328
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Bottle of Punt E Mes vermouth.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bottle_of_Punt_E_Mes_vermouth.jpg",
+      "author": "Kenneth C. Zirkel",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
   "ingredient:purple-corn": {
     "slug": "purple-corn",
     "kind": "ingredient",
@@ -9642,6 +12813,63 @@
       "credit": "Own work",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
+  "ingredient:rock-sugar": {
+    "slug": "rock-sugar",
+    "kind": "ingredient",
+    "alt": "A close view of large irregular pale-yellow and clear rock sugar crystals",
+    "renditions": {
+      "card": {
+        "file": "/images/ingredients/rock-sugar-card.webp",
+        "width": 800,
+        "height": 800,
+        "bytes": 108232
+      },
+      "thumb": {
+        "file": "/images/ingredients/rock-sugar-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 2168
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Guangxi old rock candy.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Guangxi_old_rock_candy.jpg",
+      "author": "Fumikas Sagisavas",
+      "credit": "Own work",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
+  "ingredient:rooh-afza": {
+    "slug": "rooh-afza",
+    "kind": "ingredient",
+    "alt": "A bottle of Rooh Afza, deep red rose sharbat concentrate with a red and gold label and gold cap, standing on a wooden surface",
+    "renditions": {
+      "card": {
+        "file": "/images/ingredients/rooh-afza-card.webp",
+        "width": 800,
+        "height": 800,
+        "bytes": 31236
+      },
+      "thumb": {
+        "file": "/images/ingredients/rooh-afza-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 970
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Eine Flasche Rooh Afza.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eine_Flasche_Rooh_Afza.JPG",
+      "author": "Muffingg. Original uploader was Muffingg at de.wikipedia",
+      "credit": "Self-photographed",
+      "license": "Public domain",
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
@@ -9905,6 +13133,35 @@
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
+  "ingredient:seedlip": {
+    "slug": "seedlip",
+    "kind": "ingredient",
+    "alt": "A bottle of Seedlip Grove 42, non-alcoholic spirit with an orange squirrel label, on a bar between jars of dried citrus slices",
+    "renditions": {
+      "card": {
+        "file": "/images/ingredients/seedlip-card.webp",
+        "width": 800,
+        "height": 800,
+        "bytes": 74270
+      },
+      "thumb": {
+        "file": "/images/ingredients/seedlip-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 2756
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Seedlip Bottle.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Seedlip_Bottle.jpg",
+      "author": "HealthyHarold",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
   "ingredient:sherry": {
     "slug": "sherry",
     "kind": "ingredient",
@@ -9934,6 +13191,35 @@
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
+  "ingredient:shochu": {
+    "slug": "shochu",
+    "kind": "ingredient",
+    "alt": "A row of tall dark glass bottles of Satsuma Shiranami shochu with kanji labels, on a counter",
+    "renditions": {
+      "card": {
+        "file": "/images/ingredients/shochu-card.webp",
+        "width": 800,
+        "height": 800,
+        "bytes": 61946
+      },
+      "thumb": {
+        "file": "/images/ingredients/shochu-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 2424
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Satsuma Shuzo's Shochu bottles.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Satsuma_Shuzo%27s_Shochu_bottles.JPG",
+      "author": "Sakaori (talk)",
+      "credit": "Own work",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
   "ingredient:smoked-plum": {
     "slug": "smoked-plum",
     "kind": "ingredient",
@@ -9958,6 +13244,35 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E7%A2%B3%E7%87%BB%E7%83%8F%E6%A2%85.jpg",
       "author": "Mx. Granger",
       "credit": "Own work",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
+  "ingredient:soju": {
+    "slug": "soju",
+    "kind": "ingredient",
+    "alt": "A green glass bottle of Chum Churum soju beside a small shot glass of clear spirit, on a restaurant table",
+    "renditions": {
+      "card": {
+        "file": "/images/ingredients/soju-card.webp",
+        "width": 800,
+        "height": 800,
+        "bytes": 35106
+      },
+      "thumb": {
+        "file": "/images/ingredients/soju-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 1744
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Bottle soju.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bottle_soju.jpg",
+      "author": "https://pixabay.com/es/users/gteddy-6775613/",
+      "credit": "https://pixabay.com/es/photos/botella-beber-vidrio-alcohol-bar-2877005/",
       "license": "CC0",
       "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
@@ -10222,6 +13537,35 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
     }
   },
+  "ingredient:tejocote": {
+    "slug": "tejocote",
+    "kind": "ingredient",
+    "alt": "A scattering of ripe yellow-orange tejocotes, small speckled crabapple-like fruits, on a grey surface",
+    "renditions": {
+      "card": {
+        "file": "/images/ingredients/tejocote-card.webp",
+        "width": 800,
+        "height": 800,
+        "bytes": 58504
+      },
+      "thumb": {
+        "file": "/images/ingredients/tejocote-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 2520
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Tejocotes2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tejocotes2.jpg",
+      "author": "Daniel Manrique (roadmr@entropia.com.mx)",
+      "credit": "Own work",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
   "ingredient:tequila": {
     "slug": "tequila",
     "kind": "ingredient",
@@ -10335,6 +13679,64 @@
       "credit": "Own work",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
+  "ingredient:turmeric": {
+    "slug": "turmeric",
+    "kind": "ingredient",
+    "alt": "Dried turmeric fingers heaped on white, with a small drift of orange-yellow turmeric powder beside them",
+    "renditions": {
+      "card": {
+        "file": "/images/ingredients/turmeric-card.webp",
+        "width": 800,
+        "height": 800,
+        "bytes": 28696
+      },
+      "thumb": {
+        "file": "/images/ingredients/turmeric-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 1460
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Turmeric Root and Turmeric Powder.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Turmeric_Root_and_Turmeric_Powder.jpg",
+      "author": "formulatehealth",
+      "credit": "https://www.flickr.com/photos/189590028@N07/50396528903/",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
+  "ingredient:umeshu": {
+    "slug": "umeshu",
+    "kind": "ingredient",
+    "alt": "A close view of a green bottle of Choya umeshu, Japanese plum liqueur, with whole ume plums visible inside behind the label",
+    "renditions": {
+      "card": {
+        "file": "/images/ingredients/umeshu-card.webp",
+        "width": 800,
+        "height": 800,
+        "bytes": 25796
+      },
+      "thumb": {
+        "file": "/images/ingredients/umeshu-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 1590
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Umeshu (6290326929).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Umeshu_(6290326929).jpg",
+      "author": "cyclonebill from Copenhagen, Denmark",
+      "credit": "Umeshu Uploaded by FAEP",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
@@ -10483,6 +13885,64 @@
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
+  "ingredient:watermelon": {
+    "slug": "watermelon",
+    "kind": "ingredient",
+    "alt": "A large wedge of ripe red watermelon with brown seeds and a pale green rind, on a white plate",
+    "renditions": {
+      "card": {
+        "file": "/images/ingredients/watermelon-card.webp",
+        "width": 800,
+        "height": 800,
+        "bytes": 64068
+      },
+      "thumb": {
+        "file": "/images/ingredients/watermelon-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 1776
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Watermelon slice, May 2024.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Watermelon_slice,_May_2024.jpg",
+      "author": "Ralff Nestor Nacor",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
+  "ingredient:white-port": {
+    "slug": "white-port",
+    "kind": "ingredient",
+    "alt": "A bottle of Dow's Fine White Port, with a cream label, dark glass and foil capsule",
+    "renditions": {
+      "card": {
+        "file": "/images/ingredients/white-port-card.webp",
+        "width": 800,
+        "height": 800,
+        "bytes": 20950
+      },
+      "thumb": {
+        "file": "/images/ingredients/white-port-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 1104
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:15-07-2017 Portuguese fine white port, James R Dow.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:15-07-2017_Portuguese_fine_white_port,_James_R_Dow.JPG",
+      "author": "Kolforn (Kolforn) I'd appreciate if you could mail me (Kolforn@gmail.com) if you want to use this picture out of the Wikimedia project scope. This file is licensed under the Creative Commons Attribution-Share Alike 4.0 International license. You are free: to share – to copy, distribute and transmit the work to remix – to adapt the work Under the following conditions: attribution – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use. share alike – If you remix, transform, or build upon the material, you must distribute your contributions under the same or compatible license as the original.https://creativecommons.org/licenses/by-sa/4.0CC BY-SA 4.0 Creative Commons Attribution-Share Alike 4.0 truetrue",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
   "ingredient:white-rum": {
     "slug": "white-rum",
     "kind": "ingredient",
@@ -10598,6 +14058,35 @@
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },
+  "ingredient:yellow-chartreuse": {
+    "slug": "yellow-chartreuse",
+    "kind": "ingredient",
+    "alt": "A bottle of yellow Chartreuse, bright golden-yellow liqueur with a black and green label, against a white background",
+    "renditions": {
+      "card": {
+        "file": "/images/ingredients/yellow-chartreuse-card.webp",
+        "width": 800,
+        "height": 800,
+        "bytes": 20410
+      },
+      "thumb": {
+        "file": "/images/ingredients/yellow-chartreuse-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 876
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Yellow Chartreuse.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yellow_Chartreuse.jpg",
+      "author": "Ɱ",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
   "ingredient:yerba-mate": {
     "slug": "yerba-mate",
     "kind": "ingredient",
@@ -10653,6 +14142,35 @@
       "credit": "https://www.flickr.com/photos/61022450@N00/2441500",
       "license": "CC BY 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
+    }
+  },
+  "ingredient:yuja-preserve": {
+    "slug": "yuja-preserve",
+    "kind": "ingredient",
+    "alt": "An open jar of yuja cheong, citron preserve of golden peel strips in thick syrup, with a wooden spoon, on a white background",
+    "renditions": {
+      "card": {
+        "file": "/images/ingredients/yuja-preserve-card.webp",
+        "width": 800,
+        "height": 800,
+        "bytes": 47248
+      },
+      "thumb": {
+        "file": "/images/ingredients/yuja-preserve-thumb.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 2042
+      }
+    },
+    "attribution": {
+      "source": "Wikimedia Commons",
+      "file": "File:Korean tea-Yujacha-05.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Korean_tea-Yujacha-05.jpg",
+      "author": "FotoosVanRobin",
+      "credit": "originally posted to Flickr as Making Yuzu Tea",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
       "modified": "Cropped, white-balanced, graded and re-encoded to WebP by eXir."
     }
   },

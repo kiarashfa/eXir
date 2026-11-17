@@ -1,0 +1,68 @@
+---
+id: classic
+label: Classic
+name: Old Pal
+subtitle: Rye, dry vermouth and Campari in equal parts, stirred and strained up.
+defaultDrinks: 1
+method: stirred
+dilutionClass: stirred
+glasswareRef: coupe
+iceStyle: none
+servedOverIce: false
+bitterness: high
+batchable: full
+difficulty: Easy
+family: old-fashioned
+familyRole: descendant
+derivedFrom: boulevardier
+tags:
+  category: [cocktail]
+  origin: [france]
+  method: [stirred]
+ingredients:
+  - id: rye
+    ingredientRef: rye
+    formRef: standard
+    amount: 30
+    unit: ml
+  - id: vermouth
+    ingredientRef: dry-vermouth
+    formRef: standard
+    amount: 30
+    unit: ml
+  - id: campari
+    ingredientRef: campari
+    formRef: standard
+    amount: 30
+    unit: ml
+steps:
+  - { id: chill, durationSec: 30, type: active, phase: prep }
+  - { id: combine, durationSec: 20, type: active, phase: make }
+  - { id: stir, durationSec: 25, type: active, phase: make }
+  - { id: strain, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: stir
+    text: >-
+      Everything in the glass is spirit, wine or bitter aperitif, and nothing is cloudy, so the drink is stirred. The Campari carries the colour and the bitterness, and a shake would only aerate what is meant to stay clear.
+  - kind: pitfall
+    text: >-
+      The dry vermouth is the part of this drink that spoils. An opened bottle left warm turns the drink flat and dull, and the bitterness of the Campari then looks harsher than it is, which is usually blamed on the bottle of Campari.
+---
+
+<Step id="chill">
+  Chill a coupe.
+</Step>
+
+<Step id="combine">
+  Combine the <Qty ref="rye"/>, the <Qty ref="vermouth"/> and the
+  <Qty ref="campari"/> in a mixing glass filled with cubed ice.
+</Step>
+
+<Step id="stir">
+  Stir for <Dur step="stir"/>, until the outside of the glass is frosted.
+</Step>
+
+<Step id="strain">
+  Strain into the chilled coupe and serve straight up, with nothing added.
+</Step>

@@ -1,0 +1,82 @@
+---
+id: classic
+label: Classic
+name: Amasi
+subtitle: Whole milk soured with a spoon of yoghurt and left to thicken, served cold and sour.
+defaultDrinks: 2
+method: fermented
+dilutionClass: none
+glasswareRef: collins
+iceStyle: none
+servedOverIce: false
+bitterness: none
+batchable: none
+batchNote: >-
+  Each batch is its own ferment: the milk sours in one vessel for about two days and cannot be split across portions that each start their own culture.
+zeroProof: true
+difficulty: Medium
+names:
+  alsoKnownAs:
+    - name: Maas
+      region: South Africa
+  notToBeConfusedWith:
+    - name: Yoghurt
+      note: A set milk made with a bacterial culture in a controlled pot. Amasi is a looser, sharper soured milk that thickens as it ferments and is poured out, not spooned.
+    - name: Milk Kefir
+      note: A milk drink cultured with kefir grains, a different culture entirely, and a lighter, fizzier drink. Amasi is soured with a bacterial starter and has no grains.
+ferment:
+  stages:
+    - { id: f1, label: Primary, days: 2, tempC: [25, 30], sealed: false }
+  developsAlcohol: false
+  safetyNote: >-
+    Keep the vessel covered loosely. A batch that smells putrid, or shows pink, orange or fuzzy growth, has gone wrong and should be thrown away rather than tasted.
+tags:
+  category: [kitchen-ferment]
+  origin: [southern-africa]
+  method: [fermented]
+ingredients:
+  - id: milk
+    ingredientRef: milk
+    formRef: whole
+    amount: 500
+    unit: ml
+  - id: starter
+    ingredientRef: yoghurt
+    formRef: standard
+    amount: 20
+    unit: g
+    note: Spooned in as the starter, standing in for the natural culture of the calabash
+steps:
+  - { id: build, durationSec: 60, type: active, phase: prep }
+  - { id: ferment, durationSec: 172800, type: passive, phase: rest }
+  - { id: chill, durationSec: 3600, type: passive, phase: rest }
+  - { id: serve, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: ferment
+    text: >-
+      The milk is left warm and undisturbed, so the culture sours it and the curd thickens. Stirring during the ferment breaks the curd and leaves a thin, watery drink.
+  - kind: pitfall
+    text: >-
+      Unpasteurised milk gives the traditional flavour but is the less predictable base. Start with the pasteurised whole milk here and keep the starter spoon clean.
+makeAhead:
+  aheadInstructions: >-
+    The soured milk keeps chilled for several days and thickens further as it stands.
+  freezable: false
+---
+
+<Step id="build">
+  Stir the <Qty ref="starter"/> into the <Qty ref="milk"/> in a clean jar until the starter is evenly distributed.
+</Step>
+
+<Step id="ferment">
+  Cover loosely and leave the jar undisturbed for <Dur step="ferment"/>, until the milk has soured and thickened.
+</Step>
+
+<Step id="chill">
+  Refrigerate for <Dur step="chill"/> to cool the curd before it is poured.
+</Step>
+
+<Step id="serve">
+  Pour the soured milk into a chilled glass and serve cold.
+</Step>

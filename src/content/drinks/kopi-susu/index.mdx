@@ -1,0 +1,88 @@
+---
+id: classic
+label: Classic
+name: Kopi Susu
+subtitle: Strong coffee sweetened and whitened with condensed milk, poured hot into a small glass.
+defaultDrinks: 1
+method: pour-over
+dilutionClass: none
+glasswareRef: teacup
+iceStyle: none
+servedOverIce: false
+bitterness: medium
+batchable: none
+batchNote: >-
+  The coffee is brewed and sweetened as one cup. The condensed milk is stirred in while
+  the coffee is hot, so each glass is made to order.
+zeroProof: true
+difficulty: Easy
+tags:
+  category: [coffee]
+  origin: [southeast-asia]
+  method: [brewed]
+names:
+  notToBeConfusedWith:
+    - name: Kopi tubruk
+      note: Coffee steeped in the glass with the grounds left in and no milk; kopi susu is filtered and sweetened with condensed milk.
+brew:
+  method: pour-over
+  doseRef: coffee
+  waterRef: water
+  waterTempC: 93
+  grind: fine
+  contactSec: 150
+  yieldMl: 130
+ingredients:
+  - id: coffee
+    ingredientRef: coffee-beans
+    formRef: roasted
+    amount: 15
+    unit: g
+    consumedFraction: 0.2
+    consumedFractionNote: >-
+      About a fifth of the dose dissolves into the cup and the rest stays in the filter,
+      the middle of the Specialty Coffee Association's published extraction band.
+  - id: water
+    ingredientRef: water
+    formRef: standard
+    amount: 150
+    unit: ml
+  - id: condensed
+    ingredientRef: condensed-milk
+    formRef: standard
+    amount: 30
+    unit: ml
+steps:
+  - { id: grind, durationSec: 45, type: active, phase: prep }
+  - { id: brew, durationSec: 150, type: passive, phase: make }
+  - { id: sweeten, durationSec: 20, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: sweeten
+    text: >-
+      The condensed milk goes into the cup before the coffee and is stirred into the hot
+      brew, so it dissolves into the coffee rather than sinking as a sweet layer. The
+      sweetness is part of the balance, and it is why the cup needs no other sugar.
+  - kind: pitfall
+    text: >-
+      Pouring the coffee over the condensed milk without stirring leaves a sticky sweet
+      base at the bottom of the cup, and the first mouthful is all sugar.
+makeAhead:
+  aheadInstructions: >-
+    Nothing is made ahead. The coffee is brewed and sweetened as each cup is served.
+  freezable: false
+---
+
+<Step id="grind">
+  Grind the <Qty ref="coffee"/> fine, close to a filter grind.
+</Step>
+
+<Step id="brew">
+  Pour the <Qty ref="water"/> at <Temp c={93}/> over the grounds in a cloth or paper
+  filter and let it drip through for <Dur step="brew"/>.
+</Step>
+
+<Step id="sweeten">
+  Stir the <Qty ref="condensed"/> into the hot coffee in the cup for <Dur step="sweeten"/>
+  until it is fully dissolved.
+</Step>

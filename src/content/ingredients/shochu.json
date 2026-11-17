@@ -1,0 +1,31 @@
+{
+  "id": "shochu",
+  "name": "Shochu",
+  "kind": "ingredient",
+  "category": "shochu",
+  "countryOfOrigin": "Japan",
+  "names": {
+    "notToBeConfusedWith": [
+      {
+        "name": "Sake",
+        "note": "A brewed rice wine, not a distilled spirit. Shochu is distilled, so the two are different drinks made by different processes."
+      }
+    ]
+  },
+  "forms": [
+    {
+      "id": "standard",
+      "label": "Standard",
+      "proseName": "shochu",
+      "abvPercent": 25,
+      "densityGPerMl": 0.95,
+      "densitySource": "estimated",
+      "animalOrigin": "none",
+      "allergenTags": [],
+      "containsCaffeine": false,
+      "sourceDataset": "Wikipedia (Shochu)",
+      "sourceId": "https://en.wikipedia.org/wiki/Shochu",
+      "sourceNote": "The article states that shochu typically contains 25% alcohol by volume, with a range of 25 to 35% in its infobox. The Form uses the typical figure; a stronger bottle moves every figure it touches. Shochu is distilled from rice, barley, sweet potato, buckwheat or brown sugar, and the base changes flavour but not this strength figure. No sugar is present in a plain shochu. Density is the nearest class, the spirit near 40%; a 25% spirit is somewhat denser than that reference, so this figure is an estimate that runs light."
+    }
+  ]
+}

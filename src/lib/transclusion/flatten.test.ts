@@ -118,6 +118,22 @@ test('the same ingredient in a different form does not merge', () => {
   assert.equal(result.lines.length, 2);
 });
 
+// A brew's water and the cold top-up after it are two lines on purpose. Merged,
+// the brew block read the sum as its water and the top-up left the final volume.
+test("a drink's own two lines of one ingredient stay apart", () => {
+  const result = flatten(
+    {
+      lines: [line('water', 'water', 50), line('top', 'water', 120, { addedAfterDilution: true })],
+      slots: [],
+    },
+    new Map(),
+  );
+
+  assert.equal(result.lines.length, 2);
+  assert.deepEqual(result.lines.map((l) => [l.id, l.amount]), [['water', 50], ['top', 120]]);
+  assert.equal(result.lines[1]?.addedAfterDilution, true);
+});
+
 test('a component multiplier applies before the merge, not after', () => {
   // The reader's live drink count applies at render. Applying them the other
   // way round would scale the multiplier by the drink count.

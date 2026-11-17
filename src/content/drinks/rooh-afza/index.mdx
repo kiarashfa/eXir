@@ -1,0 +1,63 @@
+---
+id: classic
+label: Classic
+name: Rooh Afza Sharbat
+subtitle: The Hamdard concentrate diluted with cold water and poured over ice, a sweet herbal sharbat from South Asia.
+defaultDrinks: 1
+method: built
+dilutionClass: none
+glasswareRef: collins
+iceStyle: cubed
+servedOverIce: true
+bitterness: none
+batchable: full
+zeroProof: true
+difficulty: Easy
+names:
+  alsoKnownAs:
+    - name: Rooh Afza
+      region: India
+  notToBeConfusedWith:
+    - name: Sherbat-i-Azam
+      note: A similar herbal concentrate from Dabur, a different product from a different company. Rooh Afza is the Hamdard syrup.
+tags:
+  category: [soft-traditional]
+  origin: [south-asia]
+  method: [built]
+ingredients:
+  - id: syrup
+    ingredientRef: rooh-afza
+    formRef: standard
+    amount: 30
+    unit: ml
+  - id: water
+    ingredientRef: water
+    formRef: standard
+    amount: 120
+    unit: ml
+steps:
+  - { id: stir, durationSec: 20, type: active, phase: make }
+  - { id: pour, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: stir
+    text: >-
+      The concentrate is stirred into the cold water before the ice goes in, because it is dense and sinks to the bottom if it is poured over ice on its own.
+  - kind: pitfall
+    text: >-
+      Warm water loosens the herbal character and turns the drink flat. Cold water keeps it bright.
+makeAhead:
+  aheadInstructions: >-
+    The concentrate keeps indefinitely at room temperature once opened, and the diluted drink is best made to order.
+  batchKeepDays: 1
+  batchStorage: refrigerated and sealed
+  freezable: false
+---
+
+<Step id="stir">
+  Stir the <Qty ref="syrup"/> into the <Qty ref="water"/> until it is evenly coloured.
+</Step>
+
+<Step id="pour">
+  Pour over cubed ice in the glass and serve at once.
+</Step>

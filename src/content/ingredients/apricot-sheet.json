@@ -1,0 +1,28 @@
+{
+  "id": "apricot-sheet",
+  "name": "Apricot Sheet",
+  "kind": "ingredient",
+  "category": "fruit",
+  "names": {
+    "alsoKnownAs": [{ "name": "Qamar al-Din", "lang": "ar-Latn", "note": "The Arabic name for the sheet" }],
+    "searchOnly": ["amardine", "apricot leather"]
+  },
+  "forms": [
+    {
+      "id": "sheet",
+      "label": "Dried sheet",
+      "proseName": "apricot sheet",
+      "abvPercent": 0,
+      "densityGPerMl": 1,
+      "densitySource": "estimated",
+      "sugarGPer100": 49.16,
+      "nutritionPer100g": { "kcal": 371, "carbohydrateG": 85.8, "sugarsG": 49.16, "proteinG": 0.1, "fatG": 3, "fibreG": 0, "sodiumMg": 317 },
+      "animalOrigin": "none",
+      "allergenTags": [],
+      "containsCaffeine": false,
+      "sourceDataset": "USDA FoodData Central (SR Legacy)",
+      "sourceId": "167541",
+      "sourceNote": "Snacks, fruit leather, rolls. Public domain. This is a generic fruit leather, not an apricot-specific record, and no apricot leather record was loaded, so the sugar and energy are a stand-in for the sheet and read as approximate. The sheet is dissolved in water in the drink, so the water-like class stands in for its density, marked estimated."
+    }
+  ]
+}

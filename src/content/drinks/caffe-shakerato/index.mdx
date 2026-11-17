@@ -1,0 +1,96 @@
+---
+id: classic
+label: Classic
+name: Caffè Shakerato
+subtitle: Hot espresso shaken hard with ice and a little sugar, then strained into a chilled glass to foam.
+defaultDrinks: 1
+method: shaken
+dilutionClass: shaken
+glasswareRef: martini
+iceStyle: none
+servedOverIce: false
+bitterness: low
+batchable: none
+batchNote: >-
+  Shaken to order, because the foam is what the drink is for and it breaks down
+  within a few minutes of straining.
+zeroProof: true
+difficulty: Easy
+tags:
+  category: [coffee]
+  origin: [italy]
+  method: [shaken]
+names:
+  notToBeConfusedWith:
+    - name: Iced espresso
+      note: A shot poured over ice and left to dilute; the shakerato is shaken until it is chilled and foamy, and strained so that no ice reaches the glass.
+brew:
+  method: espresso
+  doseRef: coffee
+  waterRef: water
+  waterTempC: 93
+  grind: fine
+  contactSec: 28
+  yieldMl: 36
+ingredients:
+  - id: coffee
+    ingredientRef: coffee-beans
+    formRef: roasted
+    amount: 18
+    unit: g
+    consumedFraction: 0.2
+    consumedFractionNote: >-
+      About a fifth of the dose dissolves into the shot and the rest stays in the
+      puck, the middle of the Specialty Coffee Association's published extraction
+      band.
+  - id: water
+    ingredientRef: water
+    formRef: standard
+    amount: 50
+    unit: ml
+  - id: syrup
+    ingredientRef: simple-syrup
+    formRef: standard
+    amount: 10
+    unit: ml
+steps:
+  - { id: grind, durationSec: 45, type: active, phase: prep }
+  - { id: extract, durationSec: 28, type: active, phase: make }
+  - { id: shake, durationSec: 12, type: active, phase: make }
+  - { id: strain, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: shake
+    text: >-
+      Hot espresso goes into the shaker with the sugar and the ice, and the shake
+      chills it almost at once while beating air into it. That air is what holds
+      the foam, and a stir would chill it without making any.
+  - kind: pitfall
+    text: >-
+      Full cubes keep the melt down; crushed ice in the shaker dilutes the cup
+      well past the shot's own strength, and the foam goes thin.
+makeAhead:
+  aheadInstructions: >-
+    Nothing is made ahead. The espresso is pulled, shaken and strained as the glass
+    is filled.
+  freezable: false
+---
+
+<Step id="grind">
+  Grind the <Qty ref="coffee"/> fine for the espresso machine.
+</Step>
+
+<Step id="extract">
+  Pull the <Qty ref="water"/> through the grounds at <Temp c={93}/> for
+  <Dur step="extract"/> straight into the shaker, with the <Qty ref="syrup"/>
+  already in it.
+</Step>
+
+<Step id="shake">
+  Add the ice, close the shaker and shake hard for <Dur step="shake"/>.
+</Step>
+
+<Step id="strain">
+  Strain into a chilled martini glass, leaving the ice behind, and serve at once
+  while the foam still sits on top.
+</Step>

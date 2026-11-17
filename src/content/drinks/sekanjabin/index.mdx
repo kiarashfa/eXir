@@ -1,0 +1,86 @@
+---
+id: classic
+label: Classic
+name: Sekanjabin
+subtitle: Sugar boiled with vinegar and mint into a syrup, then let down with cold water and poured over ice.
+defaultDrinks: 8
+method: built
+dilutionClass: none
+glasswareRef: collins
+iceStyle: cubed
+servedOverIce: true
+bitterness: none
+batchable: full
+zeroProof: true
+difficulty: Medium
+names:
+  notToBeConfusedWith:
+    - name: Rooh Afza Sharbat
+      note: A sweet herbal concentrate from India, diluted the same way but made from a bottled syrup. Sekanjabin is made at home from sugar, vinegar and mint and is sour as well as sweet.
+tags:
+  category: [soft-traditional]
+  origin: [persia-central-asia]
+  method: [built]
+ingredients:
+  - id: sugar
+    ingredientRef: granulated-sugar
+    formRef: standard
+    amount: 200
+    unit: g
+  - id: vinegar
+    ingredientRef: cider-vinegar
+    formRef: standard
+    amount: 150
+    unit: ml
+  - id: mint
+    ingredientRef: mint
+    formRef: fresh
+    amount: 10
+    unit: g
+    consumedFraction: 0
+    consumedFractionNote: >-
+      Boiled into the syrup for its flavour and strained out before the syrup is bottled. It is not an input to the drink.
+  - id: water
+    ingredientRef: water
+    formRef: standard
+    amount: 900
+    unit: ml
+    portions:
+      - { id: water-syrup, amount: 300, note: "boiled with the sugar, vinegar and mint" }
+      - { id: water-serve, amount: 600, note: added to the syrup to serve }
+steps:
+  - { id: boil, durationSec: 900, type: active, phase: prep }
+  - { id: cool, durationSec: 1800, type: passive, phase: rest }
+  - { id: strain, durationSec: 60, type: active, phase: make }
+  - { id: serve, durationSec: 20, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: boil
+    text: >-
+      The sugar is reduced in the water with the vinegar and mint until the syrup smells of the mint, because the vinegar has to cook into the sweetness rather than sit on top of it.
+  - kind: pitfall
+    text: >-
+      A syrup poured straight into the cold water separates into a sour layer and a sweet one. Stir it in slowly and let the water take it up gradually.
+makeAhead:
+  aheadInstructions: >-
+    The syrup keeps sealed and refrigerated; it is traditionally made in spring, bottled and drawn on through the summer, and it is diluted only at the point of serving.
+  batchKeepDays: 30
+  batchStorage: bottled, sealed and refrigerated
+  freezable: false
+---
+
+<Step id="boil">
+  Boil the <Qty ref="sugar"/>, the <Qty ref="vinegar"/>, the <Qty ref="mint"/> and the <Qty ref="water-syrup"/> for <Dur step="boil"/>, until the syrup is reduced and fragrant.
+</Step>
+
+<Step id="cool">
+  Leave the syrup to cool with the mint still in it.
+</Step>
+
+<Step id="strain">
+  Strain out the mint and bottle the syrup.
+</Step>
+
+<Step id="serve">
+  Stir a measure of the syrup into the <Qty ref="water-serve"/>, pour over cubed ice and serve.
+</Step>

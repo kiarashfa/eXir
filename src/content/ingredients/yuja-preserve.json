@@ -1,0 +1,25 @@
+{
+  "id": "yuja-preserve",
+  "name": "Yuja Preserve",
+  "kind": "ingredient",
+  "category": "fruit",
+  "names": {
+    "alsoKnownAs": [{ "name": "Yuja cheong", "lang": "ko-Latn", "note": "The Korean name for the preserve" }],
+    "searchOnly": ["yuzu preserve", "yuzu marmalade", "citron preserve"]
+  },
+  "forms": [
+    {
+      "id": "cheong",
+      "label": "Honey and sugar preserve",
+      "proseName": "yuja preserve",
+      "abvPercent": 0,
+      "densityGPerMl": 1.26,
+      "densitySource": "estimated",
+      "animalOrigin": "honey",
+      "animalOriginNote": "Made with honey as well as sugar in the sources, so it is not vegan.",
+      "allergenTags": [],
+      "containsCaffeine": false,
+      "sourceNote": "Yuja cheong is sliced yuzu mixed with honey and sugar and matured for months, per the Wikipedia article on yuja-cha. No loaded source gives the fruit-to-sugar ratio, so no sugar or energy figure is stated, and a drink using it is understated in sugar by that omission. The density is the syrup-like class, marked estimated."
+    }
+  ]
+}

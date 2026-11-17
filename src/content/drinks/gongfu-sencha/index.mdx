@@ -1,0 +1,87 @@
+---
+id: classic
+label: Gongfu
+name: Gongfu Sencha
+subtitle: Japanese sencha leaf in a small vessel, poured off in short, cooler infusions one after another.
+defaultDrinks: 1
+method: steeped
+dilutionClass: none
+glasswareRef: gaiwan
+servedOverIce: false
+iceStyle: none
+bitterness: low
+batchable: none
+batchNote: >-
+  Poured one short infusion at a time from the same leaf, so it is made to order
+  and nothing is kept for later.
+zeroProof: true
+difficulty: Medium
+family: steeped-infusion
+tags:
+  category: [tea]
+  method: [gongfu]
+names:
+  notToBeConfusedWith:
+    - name: Sencha
+      note: The same leaf steeped once in a teapot for about a minute at a higher dose, not a set of short pours from one measure of leaf.
+brew:
+  method: gongfu
+  doseRef: tea
+  waterRef: water
+  waterTempC: 75
+  yieldMl: 90
+  infusions:
+    - { n: 1, contactSec: 20 }
+    - { n: 2, contactSec: 30 }
+    - { n: 3, contactSec: 40 }
+    - { n: 4, contactSec: 60 }
+ingredients:
+  - id: tea
+    ingredientRef: green-tea
+    formRef: standard
+    amount: 5
+    unit: g
+    consumedFraction: 0
+    consumedFractionNote: >-
+      The same leaf is infused four times over and stays in the gaiwan until the
+      session is over; what it gives up each round is dissolved rather than
+      weighable.
+  - id: water
+    ingredientRef: water
+    formRef: standard
+    amount: 100
+    unit: ml
+steps:
+  - { id: rinse, durationSec: 10, type: active, phase: prep }
+  - { id: infuse, durationSec: 150, type: passive, phase: make }
+  - { id: pour, durationSec: 20, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: infuse
+    text: >-
+      Sencha is brewed cooler than most green teas in this method, because the
+      leaf is whole and fragile and a hot first pour takes the astringency out of
+      it before the sweetness has come. Each round is a little longer than the
+      one before, as the leaf gives up less on every pass.
+  - kind: pitfall
+    text: >-
+      Hot water on the first round makes the cup sharp and grassy, and the later
+      rounds then have nothing left to give. The gaiwan should be cooler than a
+      boil, and the first pour should be short.
+---
+
+<Step id="rinse">
+  Pour a little of the <Qty ref="water"/> over the <Qty ref="tea"/> in the gaiwan
+  and pour it straight off, to wake the leaf without drinking it.
+</Step>
+
+<Step id="infuse">
+  Pour the <Qty ref="water"/> at <Temp c={75}/> over the leaf four times in
+  succession, refilling the gaiwan each round and lengthening the contact a little
+  each time, for <Dur step="infuse"/> across the four rounds.
+</Step>
+
+<Step id="pour">
+  Pour each round off into the cup as soon as its time is up, so the leaf does not
+  keep extracting in the vessel and the next round comes out even.
+</Step>

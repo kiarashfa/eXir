@@ -1,0 +1,92 @@
+---
+id: classic
+label: Gongfu
+name: Gongfu Pu-erh
+subtitle: A rinsed pu-erh leaf poured off in short, lengthening infusions from a small vessel.
+defaultDrinks: 1
+method: steeped
+dilutionClass: none
+glasswareRef: gaiwan
+servedOverIce: false
+iceStyle: none
+bitterness: medium
+batchable: none
+batchNote: >-
+  Poured one short infusion at a time from the same leaf, so it is made to order.
+  A pu-erh left standing in its vessel keeps extracting and turns dark and bitter.
+zeroProof: true
+difficulty: Medium
+family: steeped-infusion
+tags:
+  category: [tea]
+  origin: [china]
+  method: [gongfu]
+names:
+  notToBeConfusedWith:
+    - name: Gongfu Oolong
+      note: The same method with an oolong leaf, which is brewed cooler and sits in the vessel for shorter times than a pu-erh.
+brew:
+  method: gongfu
+  doseRef: tea
+  waterRef: water
+  waterTempC: 95
+  yieldMl: 90
+  infusions:
+    - { n: 1, contactSec: 15 }
+    - { n: 2, contactSec: 20 }
+    - { n: 3, contactSec: 25 }
+    - { n: 4, contactSec: 35 }
+    - { n: 5, contactSec: 45 }
+ingredients:
+  - id: tea
+    ingredientRef: pu-erh
+    formRef: standard
+    amount: 7
+    unit: g
+    consumedFraction: 0
+    consumedFractionNote: >-
+      The leaf is infused five times over and stays in the gaiwan until the
+      session is finished; what it gives up each round is dissolved rather than
+      weighable.
+  - id: water
+    ingredientRef: water
+    formRef: standard
+    amount: 100
+    unit: ml
+steps:
+  - { id: rinse, durationSec: 5, type: active, phase: prep }
+  - { id: infuse, durationSec: 140, type: passive, phase: make }
+  - { id: pour, durationSec: 25, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: rinse
+    text: >-
+      The first rinse is poured away at once. Pu-erh leaf is compressed or aged
+      and closed up, and the rinse opens it and washes off the dust of storage, so
+      the first infusion tastes clean rather than dusty.
+  - kind: pitfall
+    text: >-
+      Keeping the leaf in the vessel for a long time after the stated contact is
+      the usual way a pu-erh session goes wrong. The tea darkens and turns bitter,
+      and the sweet late rounds that a pu-erh is valued for never arrive.
+makeAhead:
+  aheadInstructions: >-
+    Nothing is made ahead. The leaf is kept dry between sessions, and the rounds
+    are poured as they are drunk.
+  freezable: false
+---
+
+<Step id="rinse">
+  Pour the <Qty ref="water"/> over the <Qty ref="tea"/> in the gaiwan, then pour
+  it straight off again, taking <Dur step="rinse"/> at most.
+</Step>
+
+<Step id="infuse">
+  Refill the gaiwan with fresh water at <Temp c={95}/> and infuse the leaf five
+  times over, lengthening each round, for <Dur step="infuse"/> in all.
+</Step>
+
+<Step id="pour">
+  Pour each round off into the cup as soon as it is ready, taking <Dur step="pour"/>
+  across the session so that no round is left standing in the vessel.
+</Step>

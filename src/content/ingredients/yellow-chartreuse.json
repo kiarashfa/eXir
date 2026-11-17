@@ -1,0 +1,44 @@
+{
+  "id": "yellow-chartreuse",
+  "name": "Yellow Chartreuse",
+  "kind": "ingredient",
+  "category": "herbal-liqueur",
+  "proprietary": true,
+  "producer": "Chartreuse Diffusion",
+  "countryOfOrigin": "France",
+  "names": {
+    "notToBeConfusedWith": [
+      {
+        "name": "Green Chartreuse",
+        "note": "The stronger, drier bottling from the same monastery; a recipe that names the yellow one is not satisfied by the green, which is a much stronger and more herbal drink."
+      }
+    ]
+  },
+  "forms": [
+    {
+      "id": "standard",
+      "label": "Standard",
+      "proseName": "Yellow Chartreuse",
+      "per100Basis": "ml",
+      "abvPercent": 43,
+      "densityGPerMl": 1.09,
+      "densitySource": "estimated",
+      "sugarGPer100": 32,
+      "acidPercent": 0,
+      "nutritionPer100g": {
+        "kcal": 361,
+        "carbohydrateG": 32,
+        "sugarsG": 32,
+        "proteinG": 0,
+        "fatG": 0
+      },
+      "animalOrigin": "none",
+      "animalOriginNote": "The producer lists its ingredients as alcohol, sugar, water and plant substances, with no animal-derived ingredient declared; the producer makes no statement on animal origin on the page checked.",
+      "allergenTags": [],
+      "containsCaffeine": false,
+      "sourceDataset": "Producer published figures",
+      "sourceId": "chartreuse.fr, Yellow Chartreuse product page",
+      "sourceNote": "The producer's own page states 43% alc./vol. and, per 100 ml, 361 kcal, 32 g of carbohydrate and 32 g of sugars, which are used as printed with the per-100-ml basis. Some retailers list the bottling at 40%; the producer's 43% is the reference used here, and a 40% bottle would lower the strength of any drink that names it slightly. The page gives no density, so the figure is taken from density-classes.json's 'liqueur-sweet' class, the nearest fit for a sweetened liqueur of this strength, marked estimated."
+    }
+  ]
+}

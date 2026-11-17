@@ -1,0 +1,82 @@
+---
+id: index
+label: Classic
+name: Agua de Sandía
+subtitle: Watermelon blended with water, lime and sugar and left unstrained, served cold over ice.
+defaultDrinks: 12
+method: blended
+dilutionClass: none
+glasswareRef: mason-jar
+iceStyle: cubed
+servedOverIce: true
+bitterness: none
+batchable: full
+zeroProof: true
+difficulty: Easy
+names:
+  alsoKnownAs:
+    - name: Watermelon Agua Fresca
+  notToBeConfusedWith:
+    - name: Watermelon Juice
+      note: Pressed or strained fruit juice sold in cartons. This drink is the flesh blended with water and lime, left unstrained, so it keeps a fine body of fruit in suspension.
+tags:
+  category: [juice-agua-fresca]
+  origin: [mexico-central-america]
+  method: [blended]
+ingredients:
+  - id: watermelon
+    ingredientRef: watermelon
+    formRef: raw
+    amount: 1360
+    unit: g
+  - id: water
+    ingredientRef: water
+    formRef: standard
+    amount: 1300
+    unit: ml
+  - id: lime
+    ingredientRef: lime-juice
+    formRef: fresh
+    amount: 80
+    unit: ml
+  - id: sugar
+    ingredientRef: granulated-sugar
+    formRef: standard
+    amount: 200
+    unit: g
+steps:
+  - { id: cut, durationSec: 120, type: active, phase: prep }
+  - { id: blend, durationSec: 90, type: active, phase: make }
+  - { id: sweeten, durationSec: 60, type: active, phase: make }
+  - { id: pour, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: blend
+    text: >-
+      The flesh is blended with a little of the water first and the rest added after, so the blender works the fruit rather than sloshing it, and the drink stays unstrained with its pulp in suspension.
+  - kind: pitfall
+    text: >-
+      Sugar stirred in cold, without a minute to dissolve, sits at the bottom of the jug. Add it to the blended fruit and taste before the lime goes in, because watermelon varies in sweetness.
+makeAhead:
+  aheadInstructions: >-
+    Blended and sweetened, it keeps chilled for a day; the pulp settles, so stir it before serving.
+  batchKeepDays: 1
+  batchStorage: refrigerated and sealed
+  freezable: false
+---
+
+<Step id="cut">
+  Cut the <Qty ref="watermelon"/> into pieces, discarding the rind.
+</Step>
+
+<Step id="blend">
+  Blend the fruit with the <Qty ref="water"/> for <Dur step="blend"/>, in batches if the jug is small, until smooth.
+</Step>
+
+<Step id="sweeten">
+  Add the <Qty ref="lime"/> and the <Qty ref="sugar"/>, stirring for <Dur step="sweeten"/> until the sugar has dissolved, then taste.
+</Step>
+
+<Step id="pour">
+  Pour over cubed ice in the jar and serve at once.
+</Step>

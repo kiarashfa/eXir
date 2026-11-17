@@ -1,0 +1,62 @@
+---
+id: classic
+label: Classic
+name: Stinger
+subtitle: Cognac and white crème de menthe in three parts to one, shaken and strained up.
+defaultDrinks: 1
+method: shaken
+dilutionClass: shaken
+glasswareRef: coupe
+iceStyle: none
+servedOverIce: false
+bitterness: none
+batchable: full
+difficulty: Easy
+family: old-fashioned
+tags:
+  category: [cocktail]
+  origin: [united-states]
+  method: [shaken]
+ingredients:
+  - id: cognac
+    ingredientRef: cognac
+    formRef: standard
+    amount: 60
+    unit: ml
+  - id: creme-de-menthe
+    ingredientRef: creme-de-menthe
+    formRef: white
+    amount: 20
+    unit: ml
+steps:
+  - { id: chill, durationSec: 30, type: active, phase: prep }
+  - { id: build, durationSec: 20, type: active, phase: make }
+  - { id: shake, durationSec: 12, type: active, phase: make }
+  - { id: strain, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: shake
+    text: >-
+      The earliest versions were stirred, but the modern drink is shaken hard with ice, which chills it and brings the dilution that a drink of two spirits needs. The shake is the method this page specifies.
+  - kind: pitfall
+    text: >-
+      The white crème de menthe is a different bottle from the green, and the colour is the only thing that tells them apart. A green bottle makes a green drink, which is a different drink to the one this page describes.
+---
+
+<Step id="chill">
+  Chill a coupe.
+</Step>
+
+<Step id="build">
+  Build the <Qty ref="cognac"/> and the <Qty ref="creme-de-menthe"/> in a
+  shaker filled with cubed ice.
+</Step>
+
+<Step id="shake">
+  Shake for <Dur step="shake"/>, hard enough that the outside of the shaker is
+  very cold.
+</Step>
+
+<Step id="strain">
+  Strain into the chilled coupe, leaving the ice behind.
+</Step>

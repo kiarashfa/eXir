@@ -1,0 +1,89 @@
+---
+id: classic
+label: Classic
+name: Ristretto
+subtitle: The same dose as an espresso, pulled with about half the water for a shorter, denser shot.
+defaultDrinks: 1
+method: brewed
+dilutionClass: none
+glasswareRef: espresso-cup
+servedOverIce: false
+iceStyle: none
+bitterness: medium
+batchable: none
+batchNote: >-
+  Pulled to order, like any espresso. The short shot cools fast and the crema
+  collapses within a minute or two, so nothing here is made ahead.
+zeroProof: true
+difficulty: Medium
+tags:
+  category: [coffee]
+  origin: [italy]
+  method: [brewed]
+names:
+  notToBeConfusedWith:
+    - name: Espresso
+      note: The standard shot on this site, with about twice the water for the same dose and a longer yield.
+    - name: Lungo
+      note: The same dose with more than twice the water, pulled to a longer cup rather than a shorter one.
+brew:
+  method: espresso
+  doseRef: coffee
+  waterRef: water
+  waterTempC: 93
+  grind: fine
+  contactSec: 20
+  yieldMl: 18
+ingredients:
+  - id: coffee
+    ingredientRef: coffee-beans
+    formRef: roasted
+    amount: 18
+    unit: g
+    consumedFraction: 0.2
+    consumedFractionNote: >-
+      About a fifth of the dose dissolves into the shot and the rest stays in the
+      puck, the middle of the Specialty Coffee Association's published extraction
+      band. A shorter pull dissolves a little less of the dose, which the figure
+      does not adjust for.
+  - id: water
+    ingredientRef: water
+    formRef: standard
+    amount: 25
+    unit: ml
+steps:
+  - { id: grind, durationSec: 45, type: active, phase: prep }
+  - { id: tamp, durationSec: 20, type: active, phase: prep }
+  - { id: extract, durationSec: 20, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: grind
+    text: >-
+      The grind is finer than a standard shot, because a shot that has to finish
+      in less water needs more resistance from the puck to take the same flavour
+      out of the grounds.
+  - kind: pitfall
+    text: >-
+      A ristretto left running to the usual yield of a standard shot is simply a
+      long pull of the same coffee, and it tastes of the bitter end of the
+      extraction rather than of concentrated sweetness.
+makeAhead:
+  aheadInstructions: >-
+    Nothing is made ahead. The shot is pulled into the cup it is served in.
+  freezable: false
+---
+
+<Step id="grind">
+  Grind the <Qty ref="coffee"/> fine, finer than for a standard shot.
+</Step>
+
+<Step id="tamp">
+  Distribute the grounds evenly in the basket and tamp them level for
+  <Dur step="tamp"/>.
+</Step>
+
+<Step id="extract">
+  Lock in the portafilter and pull the <Qty ref="water"/> through the puck at
+  <Temp c={93}/> for <Dur step="extract"/>, stopping when the cup holds a short,
+  dense pour.
+</Step>

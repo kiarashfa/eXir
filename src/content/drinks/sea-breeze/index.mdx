@@ -1,0 +1,81 @@
+---
+id: classic
+label: Classic
+name: Sea Breeze
+subtitle: Vodka, cranberry and grapefruit juice built over ice in a tall glass, with a lime wedge.
+defaultDrinks: 1
+method: built
+dilutionClass: built-over-ice
+glasswareRef: hurricane
+iceStyle: cubed
+servedOverIce: true
+bitterness: low
+batchable: none
+zeroProof: false
+family: highball
+familyRole: riff
+difficulty: Easy
+tags:
+  category: [cocktail]
+  origin: [united-states]
+  method: [built]
+names:
+  notToBeConfusedWith:
+    - name: Greyhound
+      note: >-
+        Vodka and grapefruit juice without the cranberry. A Sea Breeze adds the
+        cranberry and is a different, pinker drink.
+ingredients:
+  - id: vodka
+    ingredientRef: vodka
+    formRef: standard
+    amount: 40
+    unit: ml
+  - id: cranberry
+    ingredientRef: cranberry-juice
+    formRef: bottled
+    amount: 120
+    unit: ml
+  - id: grapefruit
+    ingredientRef: grapefruit-juice
+    formRef: fresh
+    amount: 30
+    unit: ml
+  - id: lime-wedge
+    ingredientRef: lime
+    formRef: standard
+    amount: 20
+    unit: g
+    garnish: true
+    consumedFraction: 0
+    consumedFractionNote: >-
+      A wedge set on the rim. The juice is not counted, and the rest of the
+      fruit is still bought.
+steps:
+  - { id: build, durationSec: 20, type: active, phase: make }
+  - { id: lift, durationSec: 5, type: active, phase: make }
+  - { id: garnish, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: build
+    text: >-
+      Built over ice rather than shaken. The juice and the spirit mix on the lift,
+      and the ice keeps the drink cold without a shake that would lighten the colour.
+  - kind: pitfall
+    text: >-
+      Bottled cranberry juice varies in sweetness from one brand to another. Taste
+      the bottle before the spirit goes in, since the balance is set by the juice.
+---
+
+<Step id="build">
+  Pour the <Qty ref="vodka"/>, the <Qty ref="cranberry"/> and the
+  <Qty ref="grapefruit"/> over cubed ice in a hurricane glass.
+</Step>
+
+<Step id="lift">
+  Lift once with a bar spoon.
+</Step>
+
+<Step id="garnish">
+  Set the <Qty ref="lime-wedge"/> on the rim.
+</Step>

@@ -1,0 +1,92 @@
+---
+id: classic
+label: Classic
+name: AeroPress Coffee
+subtitle: Ground coffee steeped briefly in hot water, then pressed through a paper filter with a plunger.
+defaultDrinks: 1
+method: brewed
+dilutionClass: none
+glasswareRef: mug
+iceStyle: none
+servedOverIce: false
+bitterness: medium
+batchable: none
+batchNote: >-
+  Brewed one cup at a time in the chamber, pressed straight into the cup. The
+  press is the brew, so a second cup is a second brew.
+zeroProof: true
+difficulty: Easy
+tags:
+  category: [coffee]
+  origin: [united-states]
+  method: [brewed]
+names:
+  notToBeConfusedWith:
+    - name: French press
+      note: A steep through a metal mesh with no pressure; the AeroPress forces the water through paper with a plunger, which gives a shorter, cleaner cup.
+brew:
+  method: immersion
+  doseRef: coffee
+  waterRef: water
+  waterTempC: 85
+  grind: medium-fine
+  contactSec: 45
+  yieldMl: 200
+ingredients:
+  - id: coffee
+    ingredientRef: coffee-beans
+    formRef: roasted
+    amount: 16
+    unit: g
+    consumedFraction: 0.2
+    consumedFractionNote: >-
+      About a fifth of the dose dissolves into the cup and the rest stays in the
+      grounds and the filter, the middle of the Specialty Coffee Association's
+      published extraction band.
+  - id: water
+    ingredientRef: water
+    formRef: standard
+    amount: 230
+    unit: ml
+steps:
+  - { id: grind, durationSec: 45, type: active, phase: prep }
+  - { id: steep, durationSec: 45, type: passive, phase: make }
+  - { id: stir, durationSec: 10, type: active, phase: make }
+  - { id: press, durationSec: 30, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: steep
+    text: >-
+      The coffee sits in the water for a short time before the plunger goes down,
+      which is what makes it an immersion brew. The pressure at the end is what
+      pushes the cup past the thin, flat taste a short steep alone would give.
+  - kind: pitfall
+    text: >-
+      Leaving the chamber to steep for much longer before pressing turns the cup
+      bitter and woody, and a press that is pushed too hard lets fine grounds
+      through into the cup.
+makeAhead:
+  aheadInstructions: >-
+    Nothing here is made ahead. The grounds are wet and pressed as the cup is
+    made, and the brew is best drunk as it is poured.
+  freezable: false
+---
+
+<Step id="grind">
+  Grind the <Qty ref="coffee"/> to a medium-fine grind, a little coarser than a
+  shot of espresso.
+</Step>
+
+<Step id="steep">
+  Put the grounds into the chamber, pour the <Qty ref="water"/> over them at
+  <Temp c={85}/>, and let them steep for <Dur step="steep"/>.
+</Step>
+
+<Step id="stir">
+  Stir the mixture for <Dur step="stir"/> to wet all the grounds evenly.
+</Step>
+
+<Step id="press">
+  Fit the filter cap and press the plunger slowly down for <Dur step="press"/>,
+  so the coffee passes through the paper and into the cup.
+</Step>

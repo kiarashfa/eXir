@@ -1,0 +1,85 @@
+---
+id: classic
+label: Classic
+name: Badam Milk
+subtitle: A paste of ground almonds stirred into warm milk with sugar, cardamom and saffron, served sweet and gently spiced.
+defaultDrinks: 2
+method: blended
+dilutionClass: none
+glasswareRef: lassi-glass
+iceStyle: none
+servedOverIce: false
+bitterness: none
+batchable: full
+zeroProof: true
+difficulty: Easy
+names:
+  notToBeConfusedWith:
+    - name: Almond milk
+      note: A thin drink made by blending ground almonds with water and straining. Badam milk is whole milk with the almond paste stirred through it, so it is richer and is not strained.
+tags:
+  category: [soft-traditional]
+  origin: [south-asia]
+  method: [blended]
+ingredients:
+  - id: almonds
+    ingredientRef: almonds
+    formRef: blanched
+    amount: 25
+    unit: g
+  - id: milk
+    ingredientRef: milk
+    formRef: whole
+    amount: 500
+    unit: ml
+  - id: sugar
+    ingredientRef: granulated-sugar
+    formRef: standard
+    amount: 30
+    unit: g
+  - id: cardamom
+    ingredientRef: cardamom
+    formRef: standard
+    amount: 1
+    unit: g
+  - id: saffron
+    ingredientRef: saffron
+    formRef: threads
+    amount: 0.1
+    unit: g
+steps:
+  - { id: grind, durationSec: 90, type: active, phase: prep }
+  - { id: warm, durationSec: 240, type: active, phase: prep }
+  - { id: stir, durationSec: 30, type: active, phase: make }
+  - { id: chill, durationSec: 1800, type: passive, phase: rest }
+notes:
+  - kind: technique
+    stepRef: grind
+    text: >-
+      The almonds are ground to a paste with a little of the milk rather than left whole, so the paste stirs through the drink and gives the body the drink is known for without any gritty texture.
+  - kind: pitfall
+    text: >-
+      Saffron added to boiling milk loses its colour and some of its scent. Steeping it in the warm milk first keeps both.
+makeAhead:
+  aheadInstructions: >-
+    The milk keeps refrigerated and the almond paste separates on standing, so stir it back in before serving.
+  batchKeepDays: 2
+  batchStorage: refrigerated and sealed
+  freezable: false
+---
+
+<Step id="grind">
+  Grind the <Qty ref="almonds"/> to a paste with a spoonful of the <Qty ref="milk"/>.
+</Step>
+
+<Step id="warm">
+  Warm the rest of the milk with the <Qty ref="sugar"/>, the <Qty ref="cardamom"/> and the <Qty ref="saffron"/> for <Dur step="warm"/>, without letting it boil.
+</Step>
+
+<Step id="stir">
+  Stir the almond paste into the warm milk for <Dur step="stir"/>, until smooth and evenly coloured.
+</Step>
+
+<Step id="chill">
+  Rest the drink until it is cool enough to drink, or serve it warm as the drink is commonly made.
+</Step>

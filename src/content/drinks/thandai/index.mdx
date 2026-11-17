@@ -1,0 +1,119 @@
+---
+id: classic
+label: Classic
+name: Thandai
+subtitle: Milk sweetened with sugar and spiced with almond, fennel, poppy seed and melon seed, chilled and strained.
+defaultDrinks: 2
+method: blended
+dilutionClass: none
+glasswareRef: lassi-glass
+iceStyle: none
+servedOverIce: false
+bitterness: none
+batchable: full
+zeroProof: true
+difficulty: Medium
+names:
+  notToBeConfusedWith:
+    - name: Badam Milk
+      note: A sweet almond and saffron milk on this site, with the almond paste stirred through and not strained. Thandai adds fennel, poppy and melon seed and is chilled overnight and strained.
+    - name: Lassi
+      note: The yoghurt drink of the same region. Thandai is a spiced milk with no yoghurt in it.
+tags:
+  category: [soft-traditional]
+  origin: [south-asia]
+  method: [blended]
+ingredients:
+  - id: milk
+    ingredientRef: milk
+    formRef: whole
+    amount: 500
+    unit: ml
+  - id: almonds
+    ingredientRef: almonds
+    formRef: blanched
+    amount: 40
+    unit: g
+    consumedFraction: 0.5
+    consumedFractionNote: >-
+      Ground into the milk and strained through muslin. The strained solids are discarded, but a share of their oils and flavour stays in the drink; the half is an estimate.
+  - id: fennel
+    ingredientRef: fennel-seed
+    formRef: whole
+    amount: 4
+    unit: g
+    consumedFraction: 0.5
+    consumedFractionNote: >-
+      Ground with the nut paste and strained out again. Part of the flavour stays in the milk; the half is an estimate.
+  - id: poppy
+    ingredientRef: poppy-seed
+    formRef: whole
+    amount: 4
+    unit: g
+    consumedFraction: 0.5
+    consumedFractionNote: >-
+      Ground with the nut paste and strained out again. Part of the flavour stays in the milk; the half is an estimate.
+  - id: melon
+    ingredientRef: melon-seed
+    formRef: dried
+    amount: 6
+    unit: g
+    consumedFraction: 0.5
+    consumedFractionNote: >-
+      Ground with the nut paste and strained out again. Part of the flavour stays in the milk; the half is an estimate.
+  - id: cardamom
+    ingredientRef: cardamom
+    formRef: standard
+    amount: 1
+    unit: g
+  - id: saffron
+    ingredientRef: saffron
+    formRef: threads
+    amount: 0.1
+    unit: g
+  - id: rosewater
+    ingredientRef: rosewater
+    formRef: standard
+    amount: 5
+    unit: ml
+  - id: sugar
+    ingredientRef: granulated-sugar
+    formRef: standard
+    amount: 40
+    unit: g
+steps:
+  - { id: grind, durationSec: 120, type: active, phase: prep }
+  - { id: chill, durationSec: 28800, type: passive, phase: rest }
+  - { id: strain, durationSec: 60, type: active, phase: make }
+  - { id: pour, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: chill
+    text: >-
+      The nut and seed paste is left in the cold milk overnight so the flavours draw out slowly, which is why the drink is strained before it is served rather than blended smooth.
+  - kind: pitfall
+    text: >-
+      Strained once is rarely enough. A fine cloth held over the jug catches the paste that a sieve lets through, and the drink reads gritty without it.
+makeAhead:
+  aheadInstructions: >-
+    The milk, paste and spices steep together overnight; strain and rest it refrigerated, and it is best poured the day it is made.
+  batchKeepDays: 1
+  batchStorage: refrigerated and sealed
+  freezable: false
+---
+
+<Step id="grind">
+  Grind the <Qty ref="almonds"/>, <Qty ref="fennel"/>, <Qty ref="poppy"/> and <Qty ref="melon"/> to a paste with a little of the <Qty ref="milk"/>.
+</Step>
+
+<Step id="chill">
+  Stir the paste into the rest of the milk with the <Qty ref="cardamom"/>, <Qty ref="saffron"/>, <Qty ref="rosewater"/> and <Qty ref="sugar"/>, then leave it cold for <Dur step="chill"/>.
+</Step>
+
+<Step id="strain">
+  Strain the milk through muslin twice, pressing the paste to get the flavour through and discarding the solids.
+</Step>
+
+<Step id="pour">
+  Pour into a chilled glass and serve cold.
+</Step>

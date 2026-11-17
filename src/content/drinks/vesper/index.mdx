@@ -1,0 +1,81 @@
+---
+id: classic
+label: Classic
+name: Vesper
+subtitle: Gin, vodka and Lillet Blanc, shaken until ice-cold and served up with a thin strip of lemon peel.
+defaultDrinks: 1
+method: shaken
+dilutionClass: shaken
+glasswareRef: coupe
+iceStyle: none
+servedOverIce: false
+bitterness: low
+batchable: full
+difficulty: Easy
+tags:
+  category: [cocktail]
+  origin: [british-isles]
+  method: [shaken]
+  occasion: [aperitivo]
+names:
+  alsoKnownAs:
+    - name: Vesper Martini
+      note: Common usage; the name is the same drink.
+  notToBeConfusedWith:
+    - name: Kina Lillet
+      note: The quinine-flavoured aperitif the recipe was written for; it was reformulated and renamed Lillet Blanc, which this page uses.
+ingredients:
+  - id: gin
+    ingredientRef: gin
+    formRef: london-dry
+    amount: 60
+    unit: ml
+  - id: vodka
+    ingredientRef: vodka
+    formRef: standard
+    amount: 20
+    unit: ml
+  - id: lillet
+    ingredientRef: lillet-blanc
+    formRef: standard
+    amount: 10
+    unit: ml
+  - id: peel
+    ingredientRef: lemon
+    formRef: standard
+    amount: 20
+    unit: g
+    garnish: true
+    consumedFraction: 0
+    consumedFractionNote: >-
+      A large thin slice of peel is pared from the fruit, rubbed over the rim or dropped in, and the rest of the lemon is not part of the drink. The peel's oils are the whole contribution, and they are not measured here.
+steps:
+  - { id: peel, durationSec: 20, type: active, phase: prep }
+  - { id: build, durationSec: 20, type: active, phase: make }
+  - { id: shake, durationSec: 12, type: active, phase: make }
+  - { id: strain, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: shake
+    text: >-
+      Gin, vodka and a fortified wine are all clear and all spirituous, so the drink is shaken hard to cold and then strained up. Fleming's instruction is to shake it "very well until it's ice-cold", and a shake gives the chill and a little dilution that a stir would not.
+  - kind: pitfall
+    text: >-
+      Lillet Blanc is wine, and an open bottle kept on the back bar oxidises within weeks. A dull, flat Vesper is usually an old bottle of Lillet rather than a problem with the gin.
+---
+
+<Step id="peel">
+  Pare a large thin slice of peel from a lemon, keeping the white pith off it.
+</Step>
+
+<Step id="build">
+  Combine the <Qty ref="gin"/>, the <Qty ref="vodka"/> and the <Qty ref="lillet"/> in a shaker with cubed ice.
+</Step>
+
+<Step id="shake">
+  Shake hard for <Dur step="shake"/>, until the tin is painfully cold to hold.
+</Step>
+
+<Step id="strain">
+  Strain into a chilled coupe and lay the peel on the surface, or drop it in, so its oil reaches the drinker's nose first.
+</Step>

@@ -1,0 +1,60 @@
+---
+id: classic
+label: Classic
+name: Sgroppino
+subtitle: Lemon sorbet worked with vodka and Prosecco into a cold slush, served in a small chilled coupe.
+defaultDrinks: 1
+method: whisked
+dilutionClass: none
+glasswareRef: coupe
+iceStyle: none
+servedOverIce: false
+bitterness: none
+batchable: none
+difficulty: Easy
+tags:
+  category: [cocktail]
+  origin: [italy]
+  method: [whisked]
+  occasion: [dessert]
+ingredients:
+  - id: sorbet
+    ingredientRef: lemon-sorbet
+    formRef: standard
+    amount: 100
+    unit: g
+  - id: vodka
+    ingredientRef: vodka
+    formRef: standard
+    amount: 25
+    unit: ml
+  - id: prosecco
+    ingredientRef: prosecco
+    formRef: extra-dry
+    amount: 25
+    unit: ml
+steps:
+  - { id: chill, durationSec: 30, type: active, phase: prep }
+  - { id: whisk, durationSec: 30, type: active, phase: make }
+  - { id: pour, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: whisk
+    text: >-
+      The sorbet is loosened with the spirit and the wine rather than blended to a smooth purée, so the result is a slush with small lumps still in it. Mixing swiftly and gently keeps the bubbles in the Prosecco from being driven off.
+  - kind: pitfall
+    text: >-
+      Sorbet that has been left out soft and then refrozen comes out grainy and does not loosen. Take it from the freezer just before it is needed.
+---
+
+<Step id="chill">
+  Chill the <Qty ref="prosecco"/> and the <Qty ref="vodka"/>, and chill a coupe in the freezer.
+</Step>
+
+<Step id="whisk">
+  Put the <Qty ref="sorbet"/> into a small jug, add the <Qty ref="vodka"/>, then the <Qty ref="prosecco"/>. Mix for <Dur step="whisk"/> with a couple of forks until smooth and free of lumps.
+</Step>
+
+<Step id="pour">
+  Pour into the chilled coupe and serve at once, before it melts.
+</Step>

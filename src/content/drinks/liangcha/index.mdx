@@ -1,0 +1,91 @@
+---
+id: classic
+label: Classic
+name: Liangcha
+subtitle: A boiled Cantonese herbal cooling tea, served at room temperature rather than hot or iced.
+defaultDrinks: 4
+method: boiled
+dilutionClass: none
+glasswareRef: teacup
+iceStyle: none
+servedOverIce: false
+bitterness: low
+batchable: none
+batchNote: >-
+  The herbs are boiled as one pot for the table and the pot is kept at room
+  temperature. It keeps a day, and is poured into cups as it is wanted.
+zeroProof: true
+difficulty: Medium
+tags:
+  category: [tea]
+  origin: [china]
+  method: [boiled]
+names:
+  searchOnly:
+    - leung cha
+    - cooling tea
+  notToBeConfusedWith:
+    - name: Iced tea
+      note: A cold brewed or iced tea of the leaf; liangcha is a boiled herbal decoction, drunk at room temperature and not chilled.
+brew:
+  method: steep
+  doseRef: herbs
+  waterRef: water
+  waterTempC: 100
+  contactSec: 900
+  yieldMl: 800
+ingredients:
+  - id: herbs
+    ingredientRef: liangcha-herbs
+    formRef: dried-blend
+    amount: 30
+    unit: g
+    consumedFraction: 0
+    consumedFractionNote: >-
+      The herbs are boiled and strained out before the pot is poured, so the
+      blend is not drunk; the figure is the dose that went in.
+  - id: water
+    ingredientRef: water
+    formRef: standard
+    amount: 1000
+    unit: ml
+steps:
+  - { id: boil, durationSec: 900, type: active, phase: make }
+  - { id: strain, durationSec: 15, type: active, phase: make }
+  - { id: cool, durationSec: 1200, type: passive, phase: rest }
+notes:
+  - kind: technique
+    stepRef: boil
+    text: >-
+      The herbs go into the water cold and are brought up to the boil with it,
+      then simmered. A decoction of this kind is made by boiling rather than
+      steeping, because the tougher herbs give nothing up in a steep.
+  - kind: pitfall
+    text: >-
+      Serving liangcha chilled or over ice defeats the point of it. The drink is
+      meant to be taken at room temperature, and a cold pour drops the cup out of
+      the tradition it comes from.
+makeAhead:
+  aheadInstructions: >-
+    Boiled and strained, the pot keeps for a day in a sealed jug kept out of
+    direct sun. It is not refrigerated, because the drink is served at room
+    temperature.
+  batchKeepDays: 1
+  batchStorage: strained, sealed and kept at room temperature
+  freezable: false
+---
+
+<Step id="boil">
+  Put the <Qty ref="herbs"/> into the <Qty ref="water"/> in a pot and bring it to
+  the boil, then simmer for <Dur step="boil"/>.
+</Step>
+
+<Step id="strain">
+  Strain the decoction into a jug, discarding the herbs, and take <Dur step="strain"/>
+  over the drain.
+</Step>
+
+<Step id="cool">
+  Leave the jug to stand for <Dur step="cool"/> until it has reached room
+  temperature, then pour it into cups to drink.
+</Step>

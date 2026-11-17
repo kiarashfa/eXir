@@ -1,0 +1,43 @@
+{
+  "id": "marmalade",
+  "name": "Orange Marmalade",
+  "kind": "ingredient",
+  "category": "fruit",
+  "names": {
+    "notToBeConfusedWith": [
+      {
+        "name": "Jam",
+        "note": "A preserve of whole or crushed fruit with no citrus peel; a marmalade is made from citrus, and the peel is what gives it its bitterness and its texture."
+      }
+    ]
+  },
+  "forms": [
+    {
+      "id": "standard",
+      "label": "Standard, orange",
+      "proseName": "orange marmalade",
+      "abvPercent": 0,
+      "densityGPerMl": 1.26,
+      "densitySource": "estimated",
+      "sugarGPer100": 60,
+      "acidPercent": 0,
+      "nutritionPer100g": {
+        "kcal": 246,
+        "carbohydrateG": 66.3,
+        "sugarsG": 60,
+        "proteinG": 0.3,
+        "fatG": 0,
+        "saturatedFatG": 0,
+        "fibreG": 0.7,
+        "sodiumMg": 56
+      },
+      "countUnit": { "singular": "barspoon", "plural": "barspoons", "g": 6, "snap": "whole" },
+      "animalOrigin": "none",
+      "allergenTags": [],
+      "containsCaffeine": false,
+      "sourceDataset": "USDA FoodData Central (SR Legacy)",
+      "sourceId": "168819",
+      "sourceNote": "Marmalade, orange. Public domain. The sugar, carbohydrate, energy and the rest of the nutrition block are the record's own, per 100 g, which is the basis a solid spread is authored in here. USDA reports a cup-derived density candidate of 1.3526 g/ml, but a marmalade is a spread, packed rather than poured, so that candidate is not adopted. Density is taken from density-classes.json's 'syrup-like' class, marked estimated, as the nearest fit for a sugar-dense preserve, which only affects the volume the line displaces. USDA does not report titratable acidity for this food, so the acid is recorded at zero by the house convention for products with no acid figure, not as a measured value. The barspoon unit is an estimate: a barspoon is taken as about 5 ml of the marmalade at the density above, which is roughly 6 g. No source gives a weight for a barspoon of marmalade, so the unit is marked here as an estimate and should be read as approximate."
+    }
+  ]
+}

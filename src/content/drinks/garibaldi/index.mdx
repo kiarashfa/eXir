@@ -1,0 +1,87 @@
+---
+id: classic
+label: Classic
+name: Garibaldi
+subtitle: Campari over ice, topped with orange juice that has been whipped dry until it is fluffy.
+defaultDrinks: 1
+method: built
+dilutionClass: built-over-ice
+glasswareRef: collins
+iceStyle: cubed
+servedOverIce: true
+bitterness: medium
+batchable: none
+zeroProof: false
+family: highball
+difficulty: Easy
+tags:
+  category: [cocktail]
+  origin: [italy]
+  method: [built]
+  occasion: [aperitivo]
+ingredients:
+  - id: campari
+    ingredientRef: campari
+    formRef: standard
+    amount: 45
+    unit: ml
+  - id: juice
+    ingredientRef: orange-juice
+    formRef: fresh
+    amount: 120
+    unit: ml
+    portions:
+      - { id: juice-base, amount: 60 }
+      - { id: juice-top, amount: 60 }
+  - id: orange-wedge
+    ingredientRef: orange
+    formRef: standard
+    amount: 30
+    unit: g
+    garnish: true
+    consumedFraction: 0
+    consumedFractionNote: >-
+      A wedge rested across the rim. The juice is taken from the fruit in the
+      line above, and the rest of the orange is still bought.
+steps:
+  - { id: juice, durationSec: 45, type: active, phase: prep }
+  - { id: whip, durationSec: 20, type: active, phase: prep }
+  - { id: build, durationSec: 20, type: active, phase: make }
+  - { id: top, durationSec: 15, type: active, phase: make }
+  - { id: garnish, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: whip
+    text: >-
+      The juice is whipped with no ice in the jug. Ice would dilute it as it
+      aerates, and the froth is the thing that separates this drink from a
+      Campari and orange built with plain juice.
+  - kind: pitfall
+    text: >-
+      Juice whipped early loses its froth before it reaches the glass. Whip
+      it straight before the pour, not ahead of the build.
+---
+
+<Step id="juice">
+  Squeeze enough orange for the <Qty ref="juice"/> through a pillar or elbow
+  press, then strain it to take out the flesh.
+</Step>
+
+<Step id="whip">
+  Dry blend the juice at high speed, with no ice, until it is fluffy. Work
+  straight from the blender into the glass.
+</Step>
+
+<Step id="build">
+  Fill a highball with two cubes of ice, pour in the <Qty ref="campari"/> and
+  the <Qty ref="juice-base"/>, then stir.
+</Step>
+
+<Step id="top">
+  Add three more cubes of ice and top with the <Qty ref="juice-top"/> of
+  fluffy juice.
+</Step>
+
+<Step id="garnish">
+  Rest the <Qty ref="orange-wedge"/> across the rim.
+</Step>

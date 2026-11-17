@@ -13,8 +13,10 @@ import type { DrinkSpec } from './spec.ts';
 export interface GlassFit {
   /** Liquid in the glass, per drink, at the moment the fit is tightest. */
   liquidMl: number;
-  /** What the ice takes up, and which style that figure is for. */
+  /** The solid volume of the ice, and which style that figure is for. */
   iceMl: number;
+  /** The part of that ice below the surface once the drink floats it. */
+  submergedIceMl: number;
   iceStyle: string;
   neededMl: number;
   capacityMl: number;
@@ -71,6 +73,22 @@ const liquidToHold = (spec: Pick<DrinkSpec, 'finalVolumeMl' | 'dilution' | 'comp
  */
 export const ICE_TOPPED_MIN_SHARE = 0.2;
 
+/**
+ * The share of a glass of packed ice that the liquid has to make room for.
+ *
+ * Ice floats. A glass filled with ice and then with liquid lifts the whole stack
+ * as the level rises, and floating ice displaces its own weight of liquid, not
+ * its volume: 917 kg per cubic metre against about 1000 for a drink that is
+ * mostly water. The rest rides above the surface, and at the brim it stands
+ * proud of the rim, which is what a packed highball looks like. Charging the
+ * glass for the full solid volume overstated the ice by about a twelfth and put
+ * a sourced Greyhound in a hurricane glass because it "overflowed" a Collins.
+ * Water is the reference because a drink is rarely far from it; a denser juice
+ * drink floats its ice slightly higher still, so this errs towards failing a
+ * tight fit rather than passing a wrong one.
+ */
+export const ICE_SUBMERGED_SHARE = 0.917;
+
 export function glassFit(
   version: DrinkVersion,
   spec: Pick<DrinkSpec, 'finalVolumeMl' | 'dilution' | 'composition'>,
@@ -84,14 +102,17 @@ export function glassFit(
   const iceMl = iceTopped
     ? Math.min(declared, Math.round(glass.capacityMl * ICE_TOPPED_MIN_SHARE))
     : (declared ?? 0);
+  // A topped-in allowance is already a minimum, stated as the room it needs.
+  const submergedIceMl = iceTopped ? iceMl : Math.round(iceMl * ICE_SUBMERGED_SHARE);
 
   return {
     liquidMl,
     iceMl,
+    submergedIceMl,
     iceStyle,
-    neededMl: liquidMl + iceMl,
+    neededMl: liquidMl + submergedIceMl,
     capacityMl: glass.capacityMl,
-    fits: liquidMl + iceMl <= glass.capacityMl,
+    fits: liquidMl + submergedIceMl <= glass.capacityMl,
     unmodelledIce: servedOverIce && declared === undefined,
     iceTopped,
   };

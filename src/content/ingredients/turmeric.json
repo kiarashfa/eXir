@@ -1,0 +1,24 @@
+{
+  "id": "turmeric",
+  "name": "Turmeric",
+  "kind": "ingredient",
+  "category": "spice",
+  "forms": [
+    {
+      "id": "ground",
+      "label": "Ground",
+      "proseName": "ground turmeric",
+      "abvPercent": 0,
+      "densityGPerMl": 1,
+      "densitySource": "estimated",
+      "sugarGPer100": 3.21,
+      "nutritionPer100g": { "kcal": 312, "carbohydrateG": 67.14, "sugarsG": 3.21, "fibreG": 22.7, "sodiumMg": 27 },
+      "animalOrigin": "none",
+      "allergenTags": [],
+      "containsCaffeine": false,
+      "sourceDataset": "USDA FoodData Central (SR Legacy)",
+      "sourceId": "172231",
+      "sourceNote": "Spices, turmeric, ground. Public domain. The record's own bulk figure (0.609 g/ml, from a teaspoon) is a packing density and is not adopted. The powder stays suspended in the milk rather than being strained out, so the water-like class stands in for its density, marked estimated. At the weights used the volume it adds is negligible."
+    }
+  ]
+}

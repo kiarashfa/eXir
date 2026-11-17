@@ -1,0 +1,29 @@
+{
+  "id": "ouzo",
+  "name": "Ouzo",
+  "kind": "ingredient",
+  "category": "anise-spirit",
+  "proprietary": false,
+  "countryOfOrigin": "Greece",
+  "names": {
+    "notToBeConfusedWith": [
+      { "name": "Pastis", "note": "The French anise spirit, usually sweetened with liquorice and sold with more sugar; ouzo is typically drier and is made in Greece under a protected name." }
+    ]
+  },
+  "forms": [
+    {
+      "id": "standard",
+      "label": "Standard, 40%",
+      "proseName": "ouzo",
+      "abvPercent": 40,
+      "densityGPerMl": 0.95,
+      "densitySource": "estimated",
+      "animalOrigin": "none",
+      "allergenTags": [],
+      "containsCaffeine": false,
+      "sourceDataset": "VinePair ouzo guide (stated strength); Wikipedia (Ouzo) for the range",
+      "sourceId": "https://vinepair.com/spirits-101/intro-ouzo-guide/",
+      "sourceNote": "The strength is taken as 40% alc./vol., which the VinePair guide gives as often 40%, within its stated minimum of 37.5%. The Wikipedia article gives a legal minimum of 40.5% and a usual range of 42 to 55%, so the figure is at the lower end of the published range, and a stronger bottle moves every figure it touches. No sugar is carried: ouzo is a dry anise spirit and no producer figure was found, so sugar is omitted rather than estimated. Density is the spirit-40 class from density-classes.json, marked estimated. The distillate is made from anise and other botanicals, with no animal input stated in the sources checked."
+    }
+  ]
+}

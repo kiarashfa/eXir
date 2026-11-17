@@ -1,0 +1,81 @@
+---
+id: classic
+label: Classic
+name: Chocolate a la Taza
+subtitle: Cocoa, sugar and cornflour worked into warm milk and beaten to a thick cup of chocolate, served with churros.
+defaultDrinks: 1
+method: heated
+dilutionClass: none
+glasswareRef: mug
+iceStyle: none
+servedOverIce: false
+bitterness: low
+batchable: full
+zeroProof: true
+difficulty: Easy
+names:
+  notToBeConfusedWith:
+    - name: Mexican Hot Chocolate
+      note: The Mexican drink on this site, made with cinnamon and piloncillo and whisked with a molinillo. Chocolate a la taza is the Spanish cup, thickened with cornflour and sugar and served with churros.
+    - name: Hot Chocolate
+      note: The thinner milk drink made from a powdered mix. Chocolate a la taza is thick enough to hold a churro and is made from cocoa, sugar and cornflour rather than a mix.
+tags:
+  category: [hot-drink]
+  origin: [iberia]
+  method: [heated]
+  occasion: [breakfast]
+ingredients:
+  - id: milk
+    ingredientRef: milk
+    formRef: whole
+    amount: 300
+    unit: ml
+  - id: cocoa
+    ingredientRef: cocoa
+    formRef: unsweetened
+    amount: 15
+    unit: g
+  - id: sugar
+    ingredientRef: granulated-sugar
+    formRef: standard
+    amount: 25
+    unit: g
+  - id: cornflour
+    ingredientRef: cornflour
+    formRef: standard
+    amount: 4
+    unit: g
+steps:
+  - { id: paste, durationSec: 60, type: active, phase: prep }
+  - { id: heat, durationSec: 240, type: active, phase: make }
+  - { id: beat, durationSec: 60, type: active, phase: make }
+  - { id: pour, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: beat
+    text: >-
+      The drink is beaten with a wooden molinillo until a foam forms on top, because in Spain the foam comes from beating rather than pouring from a height. A whisk does the same job if no molinillo is to hand.
+  - kind: pitfall
+    text: >-
+      Cornflour added to milk that is still cold lumps and stays grainy. Mix it to a smooth paste with a little of the milk first, then add it to the warm milk.
+makeAhead:
+  aheadInstructions: >-
+    The chocolate thickens on standing and sets as it cools, so it is made to order and reheated gently.
+  freezable: false
+---
+
+<Step id="paste">
+  Mix the <Qty ref="cocoa"/>, <Qty ref="sugar"/> and <Qty ref="cornflour"/> with a splash of the <Qty ref="milk"/> to a smooth paste.
+</Step>
+
+<Step id="heat">
+  Warm the rest of the milk until it steams, then whisk the paste into it and cook for <Dur step="heat"/>, until it thickens.
+</Step>
+
+<Step id="beat">
+  Beat the chocolate for <Dur step="beat"/> until a foam forms on the surface.
+</Step>
+
+<Step id="pour">
+  Pour into a warm cup and serve while it is thick, with churros if you have them.
+</Step>

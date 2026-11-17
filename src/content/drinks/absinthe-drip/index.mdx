@@ -1,0 +1,61 @@
+---
+id: classic
+label: Classic
+name: Absinthe Drip
+subtitle: Absinthe in a tall glass, with a sugar cube dissolved by iced water dripped over it from a slotted spoon.
+defaultDrinks: 1
+method: built
+dilutionClass: none
+glasswareRef: highball
+iceStyle: none
+servedOverIce: false
+bitterness: medium
+batchable: none
+difficulty: Easy
+tags:
+  category: [cocktail]
+  origin: [france]
+  method: [built]
+  occasion: [aperitivo]
+ingredients:
+  - id: absinthe
+    ingredientRef: absinthe
+    formRef: standard
+    amount: 30
+    unit: ml
+    consumedFraction: 1
+  - id: cube
+    ingredientRef: granulated-sugar
+    formRef: standard
+    amount: 5
+    unit: g
+  - id: water
+    ingredientRef: water
+    formRef: standard
+    amount: 120
+    unit: ml
+steps:
+  - { id: set, durationSec: 20, type: active, phase: prep }
+  - { id: drip, durationSec: 180, type: active, phase: make }
+  - { id: stir, durationSec: 10, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: drip
+    text: >-
+      The water goes over the cube slowly, so it dissolves into the absinthe as it falls. Dripping rather than pouring is the traditional method, and the slowness is part of how it is made.
+  - kind: pitfall
+    text: >-
+      Pouring the water in all at once turns the drink cloudy in a rush and leaves the sugar undissolved on the spoon. The drip is slow for that reason.
+---
+
+<Step id="set">
+  Lay a slotted spoon across a tall glass and set the <Qty ref="cube"/> of sugar on it, then pour the <Qty ref="absinthe"/> into the glass beneath.
+</Step>
+
+<Step id="drip">
+  Drip the <Qty ref="water"/> of iced water over the sugar for <Dur step="drip"/>, until the sugar has gone and the drink has clouded.
+</Step>
+
+<Step id="stir">
+  Stir briefly with the spoon for <Dur step="stir"/>, then serve.
+</Step>

@@ -1,0 +1,29 @@
+{
+  "id": "prosecco",
+  "name": "Prosecco",
+  "kind": "ingredient",
+  "category": "sparkling-wine",
+  "countryOfOrigin": "Italy",
+  "names": {
+    "searchOnly": ["prosecco wine", "glera"]
+  },
+  "forms": [
+    {
+      "id": "extra-dry",
+      "label": "Extra dry",
+      "proseName": "extra dry Prosecco",
+      "per100Basis": "ml",
+      "abvPercent": 11,
+      "densityGPerMl": 0.99,
+      "densitySource": "estimated",
+      "sugarGPer100": 1.45,
+      "animalOrigin": "varies",
+      "animalOriginNote": "Fining agents differ by producer and are not printed on the label. Some producers use animal-derived finings, so the Form cannot be stated as free of them.",
+      "allergenTags": ["sulphites"],
+      "containsCaffeine": false,
+      "sourceDataset": "Wikipedia (Prosecco)",
+      "sourceId": "https://en.wikipedia.org/wiki/Prosecco",
+      "sourceNote": "Made from the Glera grape. The article gives a minimum strength of 10.5 to 11.5% depending on the DOC or DOCG rules; 11% is used as the stated figure, and a bottle can be stronger. For Extra Dry the article gives 12 to 17 grams of residual sugar per litre; 14.5 g/L, the midpoint, is used and expressed per 100 ml, so 1.45 per 100 ml. That is a stated estimate, not a bottle's figure. Density is the still-wine class, marked estimated, because the source publishes none."
+    }
+  ]
+}

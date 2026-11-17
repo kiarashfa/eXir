@@ -1,0 +1,92 @@
+---
+id: classic
+label: Classic
+name: Breakfast Martini
+subtitle: Gin, orange liqueur, lemon and a spoon of orange marmalade, shaken and strained up.
+defaultDrinks: 1
+method: shaken
+dilutionClass: shaken
+glasswareRef: martini
+iceStyle: none
+servedOverIce: false
+bitterness: low
+batchable: full
+difficulty: Easy
+family: sour
+familyRole: riff
+tags:
+  category: [cocktail]
+  origin: [british-isles]
+  method: [shaken]
+ingredients:
+  - id: gin
+    ingredientRef: gin
+    formRef: london-dry
+    amount: 50
+    unit: ml
+  - id: marmalade
+    ingredientRef: marmalade
+    formRef: standard
+    amount: 6
+    unit: g
+  - id: triple-sec
+    ingredientRef: orange-liqueur
+    formRef: standard
+    amount: 15
+    unit: ml
+  - id: lemon
+    ingredientRef: lemon-juice
+    formRef: fresh
+    amount: 15
+    unit: ml
+  - id: orange
+    ingredientRef: orange
+    amount: 140
+    unit: g
+    garnish: true
+    consumedFraction: 0
+    consumedFractionNote: >-
+      A twist of zest is expressed over the drink and then discarded. The rest of the fruit is not part of the drink, but it is still bought.
+steps:
+  - { id: juice, durationSec: 45, type: active, phase: prep }
+  - { id: chill, durationSec: 30, type: active, phase: prep }
+  - { id: dissolve, durationSec: 20, type: active, phase: make }
+  - { id: shake, durationSec: 12, type: active, phase: make }
+  - { id: strain, durationSec: 15, type: active, phase: make }
+  - { id: garnish, durationSec: 20, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: dissolve
+    text: >-
+      The marmalade goes into the gin first and is stirred until it has dissolved. Added straight to the tin with the ice, it would sit in lumps and never reach the rest of the drink.
+  - kind: pitfall
+    text: >-
+      Fine straining is what keeps the drink clear. Without it, the peel and the flecks of marmalade stay in the glass and the drink looks cloudy.
+---
+
+<Step id="juice">
+  Squeeze the lemon.
+</Step>
+
+<Step id="chill">
+  Chill a martini glass.
+</Step>
+
+<Step id="dissolve">
+  Stir the <Qty ref="marmalade"/> into the <Qty ref="gin"/> in a shaker until
+  the marmalade has dissolved.
+</Step>
+
+<Step id="shake">
+  Add the <Qty ref="triple-sec"/> and the <Qty ref="lemon"/>, then shake with
+  cubed ice for <Dur step="shake"/>.
+</Step>
+
+<Step id="strain">
+  Fine strain into the chilled martini glass, so that no peel or marmalade
+  reaches the drink.
+</Step>
+
+<Step id="garnish">
+  Express a twist of zest from the orange over the drink, then discard it.
+</Step>

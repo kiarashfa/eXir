@@ -1,0 +1,59 @@
+---
+id: classic
+label: Classic
+name: Umeshu Soda
+subtitle: Umeshu and soda water poured over cubed ice in a tall glass, with a gentle lift.
+defaultDrinks: 1
+method: built
+dilutionClass: built-over-ice
+glasswareRef: highball
+iceStyle: cubed
+servedOverIce: true
+bitterness: none
+batchable: none
+zeroProof: false
+family: highball
+difficulty: Easy
+tags:
+  category: [cocktail]
+  origin: [japan]
+  method: [built]
+ingredients:
+  - id: umeshu
+    ingredientRef: umeshu
+    formRef: standard
+    amount: 40
+    unit: ml
+  - id: soda
+    ingredientRef: water
+    formRef: soda
+    amount: 60
+    unit: ml
+    addedAfterDilution: true
+steps:
+  - { id: build, durationSec: 20, type: active, phase: make }
+  - { id: top, durationSec: 15, type: active, phase: make }
+  - { id: lift, durationSec: 5, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: top
+    text: >-
+      The soda is poured gently along the glass so it does not knock the ice,
+      then lifted once. The bubbles do the mixing a spoon would spoil.
+  - kind: pitfall
+    text: >-
+      Umeshu is sweet and the soda is what makes it a long drink. Soda that has
+      been open loses its lift, and the drink then reads as a syrup with ice.
+---
+
+<Step id="build">
+  Pour the <Qty ref="umeshu"/> over cubed ice in a tall glass.
+</Step>
+
+<Step id="top">
+  Pour the <Qty ref="soda"/> gently down the side of the glass.
+</Step>
+
+<Step id="lift">
+  Lift once with a bar spoon.
+</Step>

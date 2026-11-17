@@ -74,6 +74,23 @@
       "sourceDataset": "USDA FoodData Central (SR Legacy)",
       "sourceId": "174817",
       "sourceNote": "Alcoholic beverage, distilled, rum, 80 proof. Public domain. 80 US proof is 40% alcohol by volume by definition, which is where the strength here comes from; the record's own measured ethanol content against its measured density works out at 39.8%, which is the cross-check. White rum is bottled at 40% almost universally, occasionally higher for an overproof style."
+    },
+    {
+      "id": "overproof",
+      "label": "Overproof, 63%",
+      "proseName": "overproof white rum",
+      "per100Basis": "ml",
+      "abvPercent": 63,
+      "densityGPerMl": 0.93,
+      "densitySource": "estimated",
+      "sugarGPer100": 0,
+      "acidPercent": 0,
+      "animalOrigin": "none",
+      "allergenTags": [],
+      "containsCaffeine": false,
+      "sourceDataset": "Producer published figures",
+      "sourceId": "Wray & Nephew White Overproof, listing on a spirits reference site",
+      "sourceNote": "The reference bottle is Wray & Nephew White Overproof, stated at 63% alc./vol. (126 proof) on the listing checked and by the other retailers that carry it. The producer is given as Wray & Nephew (Jamaica) Ltd (Appleton), which the listing says is owned by Gruppo Campari. It is an unaged, molasses-based white rum, so the sugar is taken as zero, the same as the standard form. No energy, carbohydrate or sugar figure is stated for this bottle, so the nutrition block is left off rather than derived from the strength. Density has no measured liquid source for a rum this strong and is taken from density-classes.json's 'spirit-high' class, marked estimated. Drinks named for this rum are made with its strength, and a lower-strength white rum in its place changes the strength and the dilution the drink is built on."
     }
   ]
 }

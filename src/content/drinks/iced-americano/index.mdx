@@ -1,0 +1,92 @@
+---
+id: classic
+label: Classic
+name: Iced Americano
+subtitle: A shot of espresso poured over ice and topped with cold water, so the coffee stays bright and the glass is cooled.
+defaultDrinks: 1
+method: built-over-ice
+dilutionClass: built-over-ice
+glasswareRef: collins
+iceStyle: cubed
+servedOverIce: true
+bitterness: low
+batchable: none
+batchNote: >-
+  The shot is pulled fresh onto the ice and the water is added after it. A pitcher of
+  iced americano keeps its strength poorly once the ice has melted into it.
+zeroProof: true
+difficulty: Easy
+tags:
+  category: [coffee]
+  method: [built-over-ice]
+names:
+  notToBeConfusedWith:
+    - name: Iced coffee
+      note: Hot-brewed coffee cooled and poured over ice, usually with milk; the iced americano is an espresso shot topped with cold water.
+    - name: Long black
+      note: The same ingredients in reverse order, with hot water under the espresso; the iced americano is poured cold over ice.
+brew:
+  method: espresso
+  doseRef: coffee
+  waterRef: water
+  waterTempC: 93
+  grind: fine
+  contactSec: 28
+  yieldMl: 36
+ingredients:
+  - id: coffee
+    ingredientRef: coffee-beans
+    formRef: roasted
+    amount: 18
+    unit: g
+    consumedFraction: 0.2
+    consumedFractionNote: >-
+      About a fifth of the dose dissolves into the shot and the rest stays in the
+      puck, the middle of the Specialty Coffee Association's published extraction
+      band.
+  - id: water
+    ingredientRef: water
+    formRef: standard
+    amount: 50
+    unit: ml
+  - id: top
+    ingredientRef: water
+    formRef: standard
+    amount: 120
+    unit: ml
+    note: cold, poured over the ice after the shot
+steps:
+  - { id: grind, durationSec: 45, type: active, phase: prep }
+  - { id: extract, durationSec: 28, type: active, phase: make }
+  - { id: top, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: extract
+    text: >-
+      The shot is pulled straight onto the ice, so the first cold touch sets the
+      coffee and keeps its aroma. Pulling it into a hot cup and icing afterwards
+      loses that edge.
+  - kind: pitfall
+    text: >-
+      Topping with hot water instead of cold turns the cup warm and bitter, and the
+      ice melts into it too fast to bring the drink back.
+makeAhead:
+  aheadInstructions: >-
+    Nothing is made ahead. The shot and the water are added to the glass as it is
+    served.
+  freezable: false
+---
+
+<Step id="grind">
+  Grind the <Qty ref="coffee"/> fine for the espresso machine.
+</Step>
+
+<Step id="extract">
+  Pull the <Qty ref="water"/> through the grounds at <Temp c={93}/> for
+  <Dur step="extract"/>, straight onto the cubed ice in a tall glass.
+</Step>
+
+<Step id="top">
+  Top the glass with the <Qty ref="top"/> from cold, taking <Dur step="top"/> to pour,
+  and stir once before serving.
+</Step>

@@ -1,0 +1,82 @@
+---
+id: classic
+label: Classic
+name: White Negroni
+subtitle: Gin, gentian aperitif and a white aromatised wine in equal parts, stirred and strained over a cube.
+defaultDrinks: 1
+method: stirred
+dilutionClass: stirred
+glasswareRef: rocks
+iceStyle: cubed
+servedOverIce: true
+bitterness: medium
+batchable: full
+difficulty: Easy
+family: old-fashioned
+familyRole: descendant
+derivedFrom: negroni
+tags:
+  category: [cocktail]
+  origin: [france]
+  method: [stirred]
+ingredients:
+  - id: gin
+    ingredientRef: gin
+    formRef: london-dry
+    amount: 30
+    unit: ml
+  - id: suze
+    ingredientRef: suze
+    formRef: standard
+    amount: 30
+    unit: ml
+  - id: lillet
+    ingredientRef: lillet-blanc
+    formRef: standard
+    amount: 30
+    unit: ml
+  - id: grapefruit
+    ingredientRef: grapefruit
+    amount: 100
+    unit: g
+    garnish: true
+    consumedFraction: 0
+    consumedFractionNote: >-
+      A strip of pink grapefruit zest is cut, expressed over the surface and dropped in. The rest of the fruit is not part of the drink, but it is still bought.
+steps:
+  - { id: fill, durationSec: 15, type: active, phase: prep }
+  - { id: combine, durationSec: 20, type: active, phase: make }
+  - { id: stir, durationSec: 25, type: active, phase: make }
+  - { id: strain, durationSec: 15, type: active, phase: make }
+  - { id: garnish, durationSec: 20, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: stir
+    text: >-
+      Everything in the glass is spirit or wine, and the drink should stay clear and pale, so it is stirred rather than shaken. The stir brings the three parts to the same chill before they go over the cube.
+  - kind: pitfall
+    text: >-
+      Lillet Blanc is a wine, and an opened bottle loses its fresh character within weeks. A White Negroni made with a tired aromatised wine tastes thin, and the fault is usually put down to the gin.
+---
+
+<Step id="fill">
+  Fill a rocks glass with a large cube of ice.
+</Step>
+
+<Step id="combine">
+  Combine the <Qty ref="gin"/>, the <Qty ref="suze"/> and the <Qty ref="lillet"/>
+  in a mixing glass filled with cubed ice.
+</Step>
+
+<Step id="stir">
+  Stir for <Dur step="stir"/>, until the outside of the glass is frosted.
+</Step>
+
+<Step id="strain">
+  Strain over the cube in the rocks glass.
+</Step>
+
+<Step id="garnish">
+  Cut a strip of zest from the grapefruit, express it over the drink and drop it
+  in.
+</Step>

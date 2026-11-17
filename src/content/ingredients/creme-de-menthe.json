@@ -1,0 +1,69 @@
+{
+  "id": "creme-de-menthe",
+  "name": "Crème de Menthe",
+  "kind": "ingredient",
+  "category": "liqueur",
+  "proprietary": false,
+  "names": {
+    "notToBeConfusedWith": [
+      {
+        "name": "Green crème de menthe",
+        "note": "The same mint liqueur coloured green; the white bottle is the one the Stinger names, and the two are not swapped for one another in that drink."
+      }
+    ]
+  },
+  "forms": [
+    {
+      "id": "white",
+      "label": "White, 24%",
+      "proseName": "white crème de menthe",
+      "abvPercent": 24,
+      "densityGPerMl": 1.1362,
+      "densitySource": "measured",
+      "sugarGPer100": 41.6,
+      "acidPercent": 0,
+      "nutritionPer100g": {
+        "kcal": 371,
+        "carbohydrateG": 41.6,
+        "sugarsG": 41.6,
+        "proteinG": 0,
+        "fatG": 0.3,
+        "saturatedFatG": 0.014,
+        "fibreG": 0,
+        "sodiumMg": 5
+      },
+      "animalOrigin": "none",
+      "allergenTags": [],
+      "containsCaffeine": false,
+      "sourceDataset": "USDA FoodData Central (SR Legacy)",
+      "sourceId": "173168",
+      "sourceNote": "The composition is USDA's 'Alcoholic beverage, creme de menthe, 72 proof' (173168), which is a stronger record than the white bottle this form describes. The strength is replaced, not the composition: the sugar, energy and density are the record's own, and the 24% alc./vol. is the stated strength of De Kuyper White Crème de Menthe, a Netherlands-produced bottling whose listing gives 24% and no sugar or animal-origin statement. The USDA record's own strength (about 43%) is not used, because it would overstate a white crème de menthe by almost twice. The density of 1.1362 g/ml is the record's measured liquid density, carried over with the strength it came with, and is the one figure here that is not from the white bottle itself. Nothing in the record or the listing is animal-derived, so animal origin is recorded as none."
+    },
+    {
+      "id": "green",
+      "label": "Green, 24%",
+      "proseName": "green crème de menthe",
+      "abvPercent": 24,
+      "densityGPerMl": 1.1362,
+      "densitySource": "measured",
+      "sugarGPer100": 41.6,
+      "acidPercent": 0,
+      "nutritionPer100g": {
+        "kcal": 371,
+        "carbohydrateG": 41.6,
+        "sugarsG": 41.6,
+        "proteinG": 0,
+        "fatG": 0.3,
+        "saturatedFatG": 0.014,
+        "fibreG": 0,
+        "sodiumMg": 5
+      },
+      "animalOrigin": "none",
+      "allergenTags": [],
+      "containsCaffeine": false,
+      "sourceDataset": "USDA FoodData Central (SR Legacy)",
+      "sourceId": "173168",
+      "sourceNote": "Composition carried over from the white Form: the same sugar, energy and density as the USDA record, and the same 24% strength. Green crème de menthe is the white liqueur coloured green, and its own bottles are not measured here, so the figures are the white Form's stated composition rather than a green bottle's own panel. The colouring is not a flavour change at this level of detail."
+    }
+  ]
+}

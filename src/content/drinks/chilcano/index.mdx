@@ -1,0 +1,90 @@
+---
+id: classic
+label: Classic
+name: Chilcano
+subtitle: Pisco, lime and Angostura built over ice in a tall glass and topped with ginger ale.
+defaultDrinks: 1
+method: built
+dilutionClass: built-over-ice
+glasswareRef: collins
+iceStyle: cubed
+servedOverIce: true
+bitterness: low
+batchable: partial
+batchNote: >-
+  The pisco, lime and bitters can be measured into the glass ahead, but the
+  ginger ale is poured at service so it keeps its fizz.
+zeroProof: false
+family: highball
+difficulty: Easy
+tags:
+  category: [cocktail]
+  origin: [south-america]
+  method: [built]
+names:
+  notToBeConfusedWith:
+    - name: Pisco Sour
+      note: >-
+        The other pisco drink most people mean: shaken with lime, syrup and egg
+        white and served up. The chilcano is a long build with ginger ale.
+ingredients:
+  - id: pisco
+    ingredientRef: pisco
+    formRef: standard
+    amount: 60
+    unit: ml
+  - id: lime
+    ingredientRef: lime-juice
+    formRef: fresh
+    amount: 15
+    unit: ml
+  - id: bitters
+    ingredientRef: angostura-bitters
+    formRef: standard
+    amount: 1.8
+    unit: ml
+  - id: ginger
+    ingredientRef: ginger-ale
+    formRef: bottled
+    amount: 90
+    unit: ml
+    addedAfterDilution: true
+  - id: lime-wheel
+    ingredientRef: lime
+    formRef: standard
+    amount: 10
+    unit: g
+    garnish: true
+    consumedFraction: 0
+    consumedFractionNote: >-
+      A wheel set on the rim. Its juice is not counted, because the lime
+      juice line above is the only lime in the drink.
+steps:
+  - { id: build, durationSec: 20, type: active, phase: make }
+  - { id: top, durationSec: 15, type: active, phase: make }
+  - { id: lift, durationSec: 5, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: lift
+    text: >-
+      The ginger ale is stirred only a few turns, because its carbonation is
+      what lifts the drink. A longer stir takes it out in the glass.
+  - kind: pitfall
+    text: >-
+      The ginger ale decides the drink. A bottle left open loses the bite that
+      sets a chilcano apart from pisco over ice.
+---
+
+<Step id="build">
+  Pour the <Qty ref="pisco"/>, the <Qty ref="lime"/> and the
+  <Qty ref="bitters"/> into a highball, then fill the glass with cubed ice.
+</Step>
+
+<Step id="top">
+  Top with the <Qty ref="ginger"/>.
+</Step>
+
+<Step id="lift">
+  Stir no more than a few turns with a bar spoon, then set the
+  <Qty ref="lime-wheel"/> on the rim.
+</Step>

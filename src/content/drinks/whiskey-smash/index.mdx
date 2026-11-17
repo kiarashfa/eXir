@@ -1,0 +1,88 @@
+---
+id: classic
+label: Classic
+name: Whiskey Smash
+subtitle: Bourbon, lemon, rich syrup and fresh mint, shaken and strained over ice in an old-fashioned glass.
+defaultDrinks: 1
+method: shaken
+dilutionClass: shaken
+glasswareRef: rocks
+iceStyle: cubed
+servedOverIce: true
+bitterness: none
+batchable: full
+difficulty: Easy
+family: sour
+familyRole: canonical
+tags:
+  category: [cocktail]
+  origin: [united-states]
+  method: [shaken]
+ingredients:
+  - id: bourbon
+    ingredientRef: bourbon
+    formRef: standard
+    amount: 60
+    unit: ml
+  - id: lemon
+    ingredientRef: lemon-juice
+    formRef: fresh
+    amount: 22.5
+    unit: ml
+  - id: syrup
+    ingredientRef: rich-simple-syrup
+    amount: 15
+    unit: ml
+  - id: mint
+    ingredientRef: mint
+    formRef: fresh
+    amount: 6
+    unit: g
+    consumedFraction: 0
+    consumedFractionNote: >-
+      The leaves are shaken with the rest and then fine strained out, and a sprig is laid on top. Neither is counted as part of the drink, though their flavour is. The weights are estimates for eight leaves and one sprig, not USDA portions.
+    portions:
+      - { id: leaves, amount: 4, note: shaken in and strained out }
+      - { id: sprig, amount: 2, note: laid on top to finish }
+  - id: lemon-wheel
+    ingredientRef: lemon
+    amount: 30
+    unit: g
+    garnish: true
+    consumedFraction: 0
+    consumedFractionNote: >-
+      A slice of the fruit is laid on the glass. The rest of the fruit is not part of the drink, but it is still bought.
+steps:
+  - { id: juice, durationSec: 45, type: active, phase: prep }
+  - { id: build, durationSec: 20, type: active, phase: make }
+  - { id: shake, durationSec: 12, type: active, phase: make }
+  - { id: strain, durationSec: 15, type: active, phase: make }
+  - { id: garnish, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: shake
+    text: >-
+      The mint is shaken with the rest rather than muddled, so the leaves give their oil into the drink without being crushed into it. The drink is then fine strained, so that no leaf reaches the glass.
+---
+
+<Step id="juice">
+  Squeeze the lemon.
+</Step>
+
+<Step id="build">
+  Build the <Qty ref="bourbon"/>, the <Qty ref="lemon"/>, the <Qty ref="syrup"/>
+  and the <Qty ref="leaves"/> in a shaker filled with cubed ice.
+</Step>
+
+<Step id="shake">
+  Shake for <Dur step="shake"/>, until the outside of the shaker is cold.
+</Step>
+
+<Step id="strain">
+  Fine strain into a pre-chilled old-fashioned glass filled with fresh cubed ice.
+</Step>
+
+<Step id="garnish">
+  Lay the <Qty ref="lemon-wheel"/> against the glass and the <Qty ref="sprig"/>
+  on top to finish.
+</Step>

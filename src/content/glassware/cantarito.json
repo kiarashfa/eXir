@@ -1,0 +1,9 @@
+{
+  "id": "cantarito",
+  "name": "Cantarito",
+  "capacityMl": 500,
+  "shapeFamily": "clay",
+  "note": "An unglazed clay cup from Jalisco, wide at the belly and soaked in water before use so the walls stay cool. Roadside stands sell them far larger; this is the single-serving size.",
+  "iceDisplacementMl": { "cubed": 230, "block": 220, "crushed": 246, "none": 0 },
+  "iceDisplacementNote": "No measured figure exists for this shape. Copied from the Collins glass on this site, the closest tall vessel of comparable capacity, and marked as an estimate. Crushed is taken as 7% above cubed: loose crushed ice weighs about 593 to 640 kg per cubic metre against 917 for solid ice, roughly 65% solid, where loose cubes run about 61%."
+}

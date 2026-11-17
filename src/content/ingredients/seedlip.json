@@ -1,0 +1,25 @@
+{
+  "id": "seedlip",
+  "name": "Seedlip",
+  "kind": "ingredient",
+  "category": "zero-proof-spirit",
+  "proprietary": true,
+  "producer": "Seedlip",
+  "countryOfOrigin": "United Kingdom",
+  "forms": [
+    {
+      "id": "spice-94",
+      "label": "Spice 94",
+      "proseName": "Seedlip Spice 94",
+      "abvPercent": 0,
+      "densityGPerMl": 1,
+      "densitySource": "estimated",
+      "animalOrigin": "none",
+      "allergenTags": [],
+      "containsCaffeine": false,
+      "sourceDataset": "Wikipedia (Seedlip) and producer site",
+      "sourceId": "https://en.wikipedia.org/wiki/Seedlip",
+      "sourceNote": "A non-alcoholic distilled botanical spirit, which the company describes as the world's first distilled non-alcoholic spirit; the Wikipedia article records that claim as the company's own. Spice 94 is made from spices, citrus peels and barks. The 15% on the label is a figure for natural botanical distillates and extracts, not alcohol, so ABV is 0. The producer's site describes its range as non-alcoholic and prints no ABV on the page read. No sugar figure is published, so sugar and energy are omitted. Density is set to water, marked estimated, because the producer publishes none."
+    }
+  ]
+}

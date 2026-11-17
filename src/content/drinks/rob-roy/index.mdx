@@ -1,0 +1,78 @@
+---
+id: classic
+label: Classic
+name: Rob Roy
+subtitle: Blended Scotch and sweet vermouth, stirred and strained up with a dash of Angostura.
+defaultDrinks: 1
+method: stirred
+dilutionClass: stirred
+glasswareRef: coupe
+iceStyle: none
+servedOverIce: false
+bitterness: low
+batchable: full
+difficulty: Easy
+family: old-fashioned
+familyRole: descendant
+derivedFrom: manhattan
+tags:
+  category: [cocktail]
+  origin: [united-states]
+  method: [stirred]
+ingredients:
+  - id: scotch
+    ingredientRef: scotch
+    formRef: blended
+    amount: 45
+    unit: ml
+  - id: vermouth
+    ingredientRef: sweet-vermouth
+    formRef: standard
+    amount: 25
+    unit: ml
+  - id: bitters
+    ingredientRef: angostura-bitters
+    formRef: standard
+    amount: 0.9
+    unit: ml
+  - id: olive
+    ingredientRef: olive
+    formRef: green-brined
+    amount: 6
+    unit: g
+    garnish: true
+    consumedFraction: 0
+    consumedFractionNote: >-
+      The olive goes into the glass, but its flesh and brine are not counted as part of the drink, and the reader still has to buy it.
+steps:
+  - { id: chill, durationSec: 30, type: active, phase: prep }
+  - { id: combine, durationSec: 20, type: active, phase: make }
+  - { id: stir, durationSec: 25, type: active, phase: make }
+  - { id: garnish, durationSec: 10, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: stir
+    text: >-
+      Everything in the glass is spirit, vermouth or bitters, and nothing is cloudy, so the drink is stirred as a Manhattan is. Its colour depends on staying clear, and a shaken Rob Roy turns hazy and pale.
+  - kind: pitfall
+    text: >-
+      The Scotch is the part that changes most with the bottle. A smoky islay in place of a blended Scotch makes a different drink, not a stronger version of this one.
+---
+
+<Step id="chill">
+  Chill a coupe.
+</Step>
+
+<Step id="combine">
+  Combine the <Qty ref="scotch"/>, the <Qty ref="vermouth"/> and the
+  <Qty ref="bitters"/> in a mixing glass filled with cubed ice.
+</Step>
+
+<Step id="stir">
+  Stir for <Dur step="stir"/>, until the outside of the glass is frosted, and
+  strain into the chilled coupe.
+</Step>
+
+<Step id="garnish">
+  Drop the <Qty ref="olive"/> into the glass to finish.
+</Step>

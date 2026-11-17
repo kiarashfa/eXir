@@ -1,0 +1,77 @@
+---
+id: classic
+label: Classic
+name: Screwdriver
+subtitle: Vodka and orange juice poured over ice in a highball, with no shake.
+defaultDrinks: 1
+method: built
+dilutionClass: built-over-ice
+glasswareRef: collins
+iceStyle: cubed
+servedOverIce: true
+bitterness: none
+batchable: none
+zeroProof: false
+family: highball
+familyRole: canonical
+difficulty: Easy
+tags:
+  category: [cocktail]
+  origin: [united-states]
+  method: [built]
+  occasion: [brunch]
+names:
+  notToBeConfusedWith:
+    - name: Harvey Wallbanger
+      note: >-
+        A screwdriver with Galliano floated on top. Ordering one gets the liqueur,
+        and the screwdriver does not have it.
+ingredients:
+  - id: vodka
+    ingredientRef: vodka
+    formRef: standard
+    amount: 45
+    unit: ml
+  - id: orange
+    ingredientRef: orange-juice
+    formRef: fresh
+    amount: 90
+    unit: ml
+  - id: orange-slice
+    ingredientRef: orange
+    formRef: standard
+    amount: 40
+    unit: g
+    garnish: true
+    consumedFraction: 0
+    consumedFractionNote: >-
+      A slice set on the rim. The juice is taken from the fruit in the line
+      above, and the rest of the orange is still bought.
+steps:
+  - { id: build, durationSec: 20, type: active, phase: make }
+  - { id: lift, durationSec: 5, type: active, phase: make }
+  - { id: garnish, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: build
+    text: >-
+      Built, not shaken. The ice in the glass does the dilution, and a short
+      pour of ice means a weak drink, however good the juice.
+  - kind: pitfall
+    text: >-
+      Juice that has been left open loses its brightness, and the drink reads
+      as vodka with a flat, sweet finish. Use juice pressed for the day.
+---
+
+<Step id="build">
+  Pour the <Qty ref="vodka"/> and the <Qty ref="orange"/> over cubed ice in a
+  collins glass.
+</Step>
+
+<Step id="lift">
+  Lift once with a bar spoon.
+</Step>
+
+<Step id="garnish">
+  Set the <Qty ref="orange-slice"/> on the rim.
+</Step>

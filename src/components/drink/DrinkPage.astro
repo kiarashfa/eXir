@@ -813,8 +813,9 @@ const factRows = built.map(({ v, spec }) => ({
                     </>
                   ) : fit.iceMl > 0 ? (
                     <>
-                      {Math.round(fit.liquidMl)} ml of liquid plus {fit.iceMl} ml of {fit.iceStyle}
-                      {' '}ice occupies about {Math.round(fit.neededMl)} ml, inside the
+                      {Math.round(fit.liquidMl)} ml of liquid floats {fit.iceMl} ml of {fit.iceStyle}
+                      {' '}ice, about {fit.submergedIceMl} ml of it below the surface: about
+                      {' '}{Math.round(fit.neededMl)} ml to the brim, inside the
                       {' '}{v.glass.capacityMl} ml the glass holds.
                     </>
                   ) : (

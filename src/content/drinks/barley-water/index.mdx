@@ -1,0 +1,101 @@
+---
+id: classic
+label: Classic
+name: Barley Water
+subtitle: Pearl barley boiled and strained, then sharpened with lemon and sweetened, served cold.
+defaultDrinks: 6
+method: boiled
+dilutionClass: none
+glasswareRef: highball
+iceStyle: none
+servedOverIce: false
+bitterness: none
+batchable: none
+batchNote: >-
+  The barley is boiled once and the liquid is finished with lemon and sugar
+  in the same pot, so it is made as a batch. Each glass is one sixth of the
+  jug, and the jug keeps for a few days in the refrigerator.
+zeroProof: true
+difficulty: Easy
+family: steeped-infusion
+tags:
+  category: [soft-traditional]
+  origin: [british-isles]
+  method: [steeped]
+names:
+  searchOnly:
+    - lemon barley water
+  notToBeConfusedWith:
+    - name: Mugicha
+      note: Roasted barley steeped as a plain tea with nothing added; barley water uses unroasted pearl grain and is finished with lemon and sugar.
+ingredients:
+  - id: barley
+    ingredientRef: barley
+    formRef: pearl
+    amount: 50
+    unit: g
+    consumedFraction: 0
+    consumedFractionNote: >-
+      The pearl grain is cooked in the water and strained out at the end, so it
+      gives nothing to the jug and goes with the strainer.
+  - id: water
+    ingredientRef: water
+    formRef: standard
+    amount: 1000
+    unit: ml
+  - id: lemon
+    ingredientRef: lemon-juice
+    formRef: fresh
+    amount: 60
+    unit: ml
+  - id: sugar
+    ingredientRef: granulated-sugar
+    formRef: standard
+    amount: 40
+    unit: g
+steps:
+  - { id: boil, durationSec: 2400, type: active, phase: make }
+  - { id: strain, durationSec: 15, type: active, phase: make }
+  - { id: sweeten, durationSec: 60, type: active, phase: make }
+  - { id: chill, durationSec: 1800, type: passive, phase: rest }
+notes:
+  - kind: technique
+    stepRef: boil
+    text: >-
+      The barley simmers slowly in the water for the whole time rather than
+      being boiled hard, because pearl grain has to soften through and a fierce
+      boil breaks the outside before the inside is cooked. The liquid thickens
+      a little as the starch comes out, which is the body the drink is known for.
+  - kind: pitfall
+    text: >-
+      Adding the lemon while the pot is still hot dulls the citrus and turns the
+      jug cloudy. Let it cool a little before the juice goes in, and then chill it
+      to serve.
+makeAhead:
+  aheadInstructions: >-
+    Strained, sweetened and chilled, the barley water keeps in a sealed jug in
+    the refrigerator for a few days. Stir the jug before pouring because the
+    starch settles.
+  batchKeepDays: 3
+  batchStorage: strained, sweetened and refrigerated, sealed
+  freezable: false
+---
+
+<Step id="boil">
+  Put the <Qty ref="barley"/> into the <Qty ref="water"/> in a pot and simmer
+  gently for <Dur step="boil"/>, until the grain is soft all the way through.
+</Step>
+
+<Step id="strain">
+  Strain the liquid into a clean jug, discarding the grain, and take <Dur step="strain"/>
+  over the drain so the thick liquid runs through.
+</Step>
+
+<Step id="sweeten">
+  Stir in the <Qty ref="sugar"/> until it dissolves, then add the
+  <Qty ref="lemon"/> once the liquid has cooled a little.
+</Step>
+
+<Step id="chill">
+  Chill the jug for <Dur step="chill"/> before pouring it into tall glasses.
+</Step>

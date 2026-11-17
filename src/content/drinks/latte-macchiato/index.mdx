@@ -1,0 +1,97 @@
+---
+id: classic
+label: Classic
+name: Latte Macchiato
+subtitle: Steamed milk in a tall glass with a shot of espresso poured through it, so the coffee sits in the foam.
+defaultDrinks: 1
+method: brewed
+dilutionClass: none
+glasswareRef: latte-glass
+iceStyle: none
+servedOverIce: false
+bitterness: low
+batchable: none
+batchNote: >-
+  The milk is steamed and the shot pulled for each glass. The layers hold for a
+  short time only, so the glass is poured as it is made.
+zeroProof: true
+difficulty: Medium
+tags:
+  category: [coffee]
+  origin: [italy]
+  method: [brewed]
+names:
+  notToBeConfusedWith:
+    - name: Espresso macchiato
+      note: A single shot with a spoonful of foam on top; the latte macchiato is a tall glass of milk with the shot poured into it.
+brew:
+  method: espresso
+  doseRef: coffee
+  waterRef: water
+  waterTempC: 93
+  grind: fine
+  contactSec: 28
+  yieldMl: 36
+ingredients:
+  - id: milk
+    ingredientRef: milk
+    formRef: whole
+    amount: 200
+    unit: ml
+  - id: coffee
+    ingredientRef: coffee-beans
+    formRef: roasted
+    amount: 18
+    unit: g
+    consumedFraction: 0.2
+    consumedFractionNote: >-
+      About a fifth of the dose dissolves into the shot and the rest stays in the
+      puck, the middle of the Specialty Coffee Association's published extraction
+      band.
+  - id: water
+    ingredientRef: water
+    formRef: standard
+    amount: 50
+    unit: ml
+steps:
+  - { id: grind, durationSec: 45, type: active, phase: prep }
+  - { id: steam, durationSec: 40, type: active, phase: make }
+  - { id: extract, durationSec: 28, type: active, phase: make }
+  - { id: pour, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: pour
+    text: >-
+      The shot goes in last and slowly, over the back of a spoon if you have one,
+      so it sinks through the milk and leaves the foam on top. Pouring the milk
+      onto the coffee makes a cappuccino instead.
+  - kind: pitfall
+    text: >-
+      Milk that has been steamed too hot scalds, and the layers blur into one pale
+      cup. A glass of milk warm to the hand, with a thin foam, is the one that
+      keeps the stain on top.
+makeAhead:
+  aheadInstructions: >-
+    Nothing is made ahead. The milk is steamed and the shot pulled as the glass is
+    filled.
+  freezable: false
+---
+
+<Step id="grind">
+  Grind the <Qty ref="coffee"/> fine for the espresso machine.
+</Step>
+
+<Step id="steam">
+  Steam the <Qty ref="milk"/> in the jug until it is warm and has a thin, glossy
+  foam, taking <Dur step="steam"/>.
+</Step>
+
+<Step id="extract">
+  Pull the <Qty ref="water"/> through the grounds at <Temp c={93}/> for
+  <Dur step="extract"/>, so the shot is ready as the milk is poured.
+</Step>
+
+<Step id="pour">
+  Pour the milk into the glass, leave the foam on top, and pour the shot slowly
+  through it, taking <Dur step="pour"/> over the pour.
+</Step>

@@ -1,0 +1,22 @@
+{
+  "id": "liangcha-herbs",
+  "name": "Liangcha herbs",
+  "kind": "ingredient",
+  "category": "tisane",
+  "pantryStaple": false,
+  "names": {
+    "searchOnly": ["liang cha herbs", "cooling herbs", "herbal tea mix"]
+  },
+  "forms": [
+    {
+      "id": "dried-blend",
+      "label": "Dried herbal blend",
+      "proseName": "dried liangcha herbs",
+      "abvPercent": 0,
+      "animalOrigin": "none",
+      "allergenTags": [],
+      "containsCaffeine": false,
+      "sourceNote": "A liangcha blend is a shop or household mixture, and its herbs differ from one maker to the next, so no single dataset describes it and none is loaded here. No composition is claimed. The herbs are boiled and strained out, so the drink gives them a consumed fraction of zero."
+    }
+  ]
+}

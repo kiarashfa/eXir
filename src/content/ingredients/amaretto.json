@@ -1,0 +1,47 @@
+{
+  "id": "amaretto",
+  "name": "Amaretto",
+  "kind": "ingredient",
+  "category": "liqueur",
+  "proprietary": true,
+  "producer": "Illva Saronno S.p.A.",
+  "countryOfOrigin": "Italy",
+  "names": {
+    "alsoKnownAs": [
+      { "name": "Disaronno", "note": "The reference bottle for the category; the sugar and strength figures here are the Disaronno Originale label." }
+    ],
+    "notToBeConfusedWith": [
+      {
+        "name": "Orgeat",
+        "note": "A non-alcoholic almond-and-orange-flower syrup used for its almond character; it is not a liqueur, and the two are not interchangeable in a recipe that names amaretto."
+      }
+    ]
+  },
+  "forms": [
+    {
+      "id": "standard",
+      "label": "Standard, e.g. Disaronno Originale",
+      "proseName": "amaretto",
+      "per100Basis": "ml",
+      "abvPercent": 28,
+      "densityGPerMl": 1.09,
+      "densitySource": "estimated",
+      "sugarGPer100": 30,
+      "acidPercent": 0,
+      "nutritionPer100g": {
+        "kcal": 282,
+        "carbohydrateG": 30,
+        "sugarsG": 30,
+        "proteinG": 0,
+        "fatG": 0
+      },
+      "animalOrigin": "none",
+      "animalOriginNote": "The label lists sugar, alcohol, flavouring, glucose syrup and caramel, with no animal-derived ingredient declared; the producer's fining practice was not checked.",
+      "allergenTags": [],
+      "containsCaffeine": false,
+      "sourceDataset": "Producer published figures",
+      "sourceId": "Disaronno Originale 1 litre, label as reproduced on a retailer's listing",
+      "sourceNote": "The figures are the Disaronno Originale label, reproduced on a retailer listing that gives 28% alc./vol. and, per 100 ml, 1180 kJ or 282 kcal, 30 g of carbohydrate of which 30 g is sugar, and no fat or protein. The manufacturer is given as Illva Saronno S.p.A. The label declares no allergen, and the source of the flavouring is not stated, so no nut flag is recorded rather than one inferred from the name. The density has no measured liquid source and is taken from density-classes.json's 'liqueur-sweet' class, marked estimated, the same class used for the house orange liqueur."
+    }
+  ]
+}

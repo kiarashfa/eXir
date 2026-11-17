@@ -1,0 +1,32 @@
+{
+  "id": "averna",
+  "name": "Averna",
+  "kind": "ingredient",
+  "category": "amaro",
+  "proprietary": true,
+  "producer": "Fratelli Averna S.p.A.",
+  "countryOfOrigin": "Italy",
+  "names": {
+    "alsoKnownAs": [
+      { "name": "Amaro Averna", "lang": "it" }
+    ]
+  },
+  "forms": [
+    {
+      "id": "standard",
+      "label": "Standard",
+      "proseName": "Averna",
+      "abvPercent": 29,
+      "densityGPerMl": 1.09,
+      "densitySource": "estimated",
+      "acidPercent": 0,
+      "animalOrigin": "none",
+      "animalOriginNote": "No animal-derived ingredient is declared for this amaro. The producer's own labelling was not checked for a fining statement, so the field rests on the declared recipe.",
+      "allergenTags": [],
+      "containsCaffeine": false,
+      "sourceDataset": "Producer published figures",
+      "sourceId": "Averna Amaro Siciliano, retailer and distributor listings",
+      "sourceNote": "The strength is 29% alc./vol., stated consistently by the retailer and distributor listings checked. The producer is given as Fratelli Averna S.p.A., of Caltanissetta, Italy, on a German retailer's listing. No sugar or energy figure was found on any producer, retailer or dataset page checked, so both are omitted rather than estimated. Density has no measured source for a sweetened amaro this strength and is taken from density-classes.json's 'liqueur-sweet' class, marked estimated."
+    }
+  ]
+}

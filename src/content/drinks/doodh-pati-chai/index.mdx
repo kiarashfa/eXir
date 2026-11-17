@@ -1,0 +1,95 @@
+---
+id: classic
+label: Classic
+name: Doodh Pati Chai
+subtitle: Black tea boiled straight into milk, with no water, and sweetened while it simmers.
+defaultDrinks: 2
+method: boiled
+dilutionClass: none
+glasswareRef: teacup
+iceStyle: none
+servedOverIce: false
+bitterness: low
+batchable: none
+batchNote: >-
+  The milk is boiled with the leaf as one pot, and the pot is poured while hot.
+  It is made to order, since a pot left standing skins over and darkens.
+zeroProof: true
+difficulty: Easy
+family: steeped-infusion
+tags:
+  category: [tea]
+  origin: [south-asia]
+  method: [boiled]
+names:
+  searchOnly:
+    - milk tea
+    - doodh patti
+  notToBeConfusedWith:
+    - name: Saada chai
+      note: The same tea boiled in water rather than milk; doodh pati is the milk-only version, and costs slightly more.
+brew:
+  method: steep
+  doseRef: tea
+  waterRef: milk
+  waterTempC: 100
+  contactSec: 240
+  yieldMl: 260
+ingredients:
+  - id: tea
+    ingredientRef: black-tea
+    formRef: standard
+    amount: 8
+    unit: g
+    consumedFraction: 0
+    consumedFractionNote: >-
+      The leaf is boiled in the milk and strained out before the cup is poured, so
+      none of it is drunk; the figure is the dose that went in.
+  - id: milk
+    ingredientRef: milk
+    formRef: whole
+    amount: 300
+    unit: ml
+  - id: sugar
+    ingredientRef: granulated-sugar
+    formRef: standard
+    amount: 20
+    unit: g
+steps:
+  - { id: heat, durationSec: 240, type: active, phase: make }
+  - { id: brew, durationSec: 180, type: active, phase: make }
+  - { id: strain, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: heat
+    text: >-
+      The leaf goes into the milk while it is still cold and is brought up with it.
+      Boiling the tea in the milk, rather than in water, is what makes the drink
+      silky, because the milk's proteins take up the tannins that would otherwise
+      read as astringency.
+  - kind: pitfall
+    text: >-
+      Letting the pot boil over, or boiling it hard for too long, scorches the milk
+      on the base of the pan and gives the whole pot a burnt taste. Keep the heat
+      under it and stir it down to a simmer as it rises.
+makeAhead:
+  aheadInstructions: >-
+    Nothing is made ahead. The milk and the leaf are boiled together for each pot
+    and poured straight away.
+  freezable: false
+---
+
+<Step id="heat">
+  Bring the <Qty ref="milk"/> to the boil in a pan with the <Qty ref="tea"/> and
+  let it rise up the sides once, then bring it back down to a simmer.
+</Step>
+
+<Step id="brew">
+  Stir in the <Qty ref="sugar"/> and keep the pot simmering for <Dur step="brew"/>
+  so the tea colours the milk.
+</Step>
+
+<Step id="strain">
+  Strain the milk tea into the cups, leaving the leaf behind, and take
+  <Dur step="strain"/> over the strainer so no leaf goes through.
+</Step>

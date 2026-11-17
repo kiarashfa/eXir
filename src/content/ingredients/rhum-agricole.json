@@ -7,7 +7,10 @@
   "pantryStaple": false,
   "names": {
     "notToBeConfusedWith": [
-      { "name": "White rum", "note": "Rum is usually distilled from molasses; rhum agricole is distilled from fresh-pressed sugarcane juice under Martinique's AOC rules and is bottled higher-proof and more vegetal than most white rum." }
+      {
+        "name": "White rum",
+        "note": "Rum is usually distilled from molasses; rhum agricole is distilled from fresh-pressed sugarcane juice under Martinique's AOC rules and is bottled higher-proof and more vegetal than most white rum."
+      }
     ]
   },
   "generalSubstitutes": [
@@ -40,6 +43,22 @@
       "sourceDataset": "USDA FoodData Central (SR Legacy)",
       "sourceId": "174817",
       "sourceNote": "FoodData Central carries no rhum agricole record. Rhum agricole blanc is typically bottled between 50% and 55% ABV under Martinique's AOC rules; 50% is taken as the representative bottling. Energy is scaled from Alcoholic beverage, distilled, rum, 80 proof (public domain, 231 kcal/100 g at 40% ABV) in proportion to alcohol content, since an unsweetened spirit's energy is a function of its ethanol alone. Density is density-classes.json's spirit-high class (0.93 g/ml), the one for overproof spirits at 50% and above, rather than the 40%-ABV rum record's own."
+    },
+    {
+      "id": "vieux",
+      "label": "Vieux (VO, 3 years)",
+      "proseName": "vieux agricole rum",
+      "abvPercent": 40,
+      "densityGPerMl": 0.95,
+      "densitySource": "estimated",
+      "sugarGPer100": 0,
+      "acidPercent": 0,
+      "animalOrigin": "none",
+      "allergenTags": [],
+      "containsCaffeine": false,
+      "sourceDataset": "Producer-stated strength (retailer listing of the Habitation Clément bottling)",
+      "sourceId": "closdesspiritueux.com, Rhum Clément Vieux 3 ans VO 40%",
+      "sourceNote": "Clément VO, a Martinique rhum agricole aged three years, is taken at its stated 40% alc./vol. from the retailer listing, which names Habitation Clément and the Distillerie du Simon. Density is the spirit-40 class from density-classes.json, marked estimated. Sugar is not carried: no producer figure was found, and the rum is not sweetened, so zero is not claimed and the field is left at zero only as a stated absence of added sugar on the label. The blanc Form is the unaged rum and is unchanged."
     }
   ]
 }

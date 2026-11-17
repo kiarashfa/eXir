@@ -1,0 +1,23 @@
+{
+  "id": "chrysanthemum",
+  "name": "Chrysanthemum",
+  "kind": "ingredient",
+  "category": "tisane",
+  "pantryStaple": false,
+  "names": {
+    "alsoKnownAs": [{ "name": "Chrysanthemum flower", "note": "The dried flower head, not the living plant." }],
+    "searchOnly": ["ju hua", "gongju", "hangju", "chrysanthemum tea flowers"]
+  },
+  "forms": [
+    {
+      "id": "dried-flower",
+      "label": "Dried flower head",
+      "proseName": "dried chrysanthemum flowers",
+      "abvPercent": 0,
+      "animalOrigin": "none",
+      "allergenTags": [],
+      "containsCaffeine": false,
+      "sourceNote": "FoodData Central has no record for dried chrysanthemum flower, brewed or dry, so no composition is claimed. The variety named on the drink's page changes the flavour of the cup but not the figures, which no dataset carries. The flowers are steeped and strained out, so they are given a consumed fraction of zero."
+    }
+  ]
+}

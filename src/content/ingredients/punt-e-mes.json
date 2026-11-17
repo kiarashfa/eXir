@@ -1,0 +1,36 @@
+{
+  "id": "punt-e-mes",
+  "name": "Punt e Mes",
+  "kind": "ingredient",
+  "category": "vermouth",
+  "proprietary": true,
+  "countryOfOrigin": "Italy",
+  "names": {
+    "notToBeConfusedWith": [
+      {
+        "name": "Sweet vermouth",
+        "note": "A plainer red vermouth without this bottle's bitter, amaro-like edge; a recipe that names Punt e Mes changes character if the sweet vermouth is used."
+      }
+    ],
+    "searchOnly": ["punt & mes", "punt e mes vermouth", "punt and mes"]
+  },
+  "forms": [
+    {
+      "id": "standard",
+      "label": "Standard",
+      "proseName": "Punt e Mes",
+      "per100Basis": "ml",
+      "abvPercent": 16,
+      "densityGPerMl": 1.03,
+      "densitySource": "estimated",
+      "acidPercent": 0,
+      "animalOrigin": "varies",
+      "animalOriginNote": "Vermouth is wine-based, and wine may be clarified with isinglass, made from fish, or with gelatine. Neither is a declarable allergen and neither has to appear on a label, so whether a particular bottle is vegan is a question about that producer rather than about vermouth.",
+      "allergenTags": ["sulphites"],
+      "containsCaffeine": false,
+      "sourceDataset": "Retailer-published figures for the producer's product",
+      "sourceId": "Punt e Mes, UK and continental retailer listings",
+      "sourceNote": "The strength is 16% alc./vol., stated on the retailer listings checked. No sugar figure was found for any bottle checked, and a Norwegian retailer's page carries the sugar field as unknown, so sugar is left off rather than estimated. The producer ownership is given inconsistently across sources (the Branca distillery in some, the Campari Group in others), so no producer is named here. The record describes the bottle as sold; the brand is a bittersweet vermouth, which the source describes as a cross between sweet vermouth and amaro. Density has no measured liquid source and is taken from density-classes.json's 'fortified-wine' class, marked estimated."
+    }
+  ]
+}

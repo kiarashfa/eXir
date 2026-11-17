@@ -1,0 +1,96 @@
+---
+id: classic
+label: Classic
+name: Harvey Wallbanger
+subtitle: Vodka and orange juice stirred over ice, with Galliano floated on top.
+defaultDrinks: 1
+method: built
+dilutionClass: built-over-ice
+glasswareRef: collins
+iceStyle: cubed
+servedOverIce: true
+bitterness: none
+batchable: none
+zeroProof: false
+family: highball
+difficulty: Easy
+tags:
+  category: [cocktail]
+  origin: [united-states]
+  method: [built]
+names:
+  notToBeConfusedWith:
+    - name: Screwdriver
+      note: >-
+        The same vodka and orange juice without the liqueur. A Harvey Wallbanger
+        is a screwdriver with the Galliano floated on top.
+ingredients:
+  - id: vodka
+    ingredientRef: vodka
+    formRef: standard
+    amount: 45
+    unit: ml
+  - id: orange
+    ingredientRef: orange-juice
+    formRef: fresh
+    amount: 90
+    unit: ml
+  - id: galliano
+    ingredientRef: galliano
+    formRef: lautentico
+    amount: 15
+    unit: ml
+    addedAfterDilution: true
+  - id: orange-slice
+    ingredientRef: orange
+    formRef: standard
+    amount: 40
+    unit: g
+    garnish: true
+    consumedFraction: 0
+    consumedFractionNote: >-
+      A slice set on the rim. The juice is taken from the fruit in the line
+      above, and the rest of the orange is still bought.
+  - id: cherry
+    ingredientRef: maraschino-cherry
+    formRef: standard
+    amount: 4
+    unit: g
+    garnish: true
+    consumedFraction: 0
+    consumedFractionNote: >-
+      Dropped on top for its look. It stays out of the composition.
+steps:
+  - { id: build, durationSec: 20, type: active, phase: make }
+  - { id: stir, durationSec: 10, type: active, phase: make }
+  - { id: float, durationSec: 15, type: active, phase: make }
+  - { id: garnish, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: float
+    text: >-
+      The Galliano is floated, not stirred in, so the first sip carries its
+      vanilla and anise and the rest of the glass is the vodka and juice.
+  - kind: pitfall
+    text: >-
+      Galliano poured straight into the juice sinks and mixes. Poured over the
+      back of a spoon it sits on top, which is the point of the drink.
+---
+
+<Step id="build">
+  Pour the <Qty ref="vodka"/> and the <Qty ref="orange"/> over cubed ice in a
+  collins glass.
+</Step>
+
+<Step id="stir">
+  Stir for <Dur step="stir"/> until the vodka and juice are one colour.
+</Step>
+
+<Step id="float">
+  Float the <Qty ref="galliano"/> on top, pouring it slowly over the back of a
+  spoon.
+</Step>
+
+<Step id="garnish">
+  Add the <Qty ref="orange-slice"/> and the <Qty ref="cherry"/>.
+</Step>

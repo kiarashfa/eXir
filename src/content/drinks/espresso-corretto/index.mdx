@@ -1,0 +1,94 @@
+---
+id: classic
+label: Classic
+name: Caffè Corretto
+subtitle: A shot of espresso with a measure of grappa, the spirit added to the cup rather than the pot.
+defaultDrinks: 1
+method: brewed
+dilutionClass: none
+glasswareRef: espresso-cup
+iceStyle: none
+servedOverIce: false
+bitterness: medium
+batchable: none
+batchNote: >-
+  Pulled and corrected to order. The grappa is added to the hot shot in the cup,
+  so nothing is premixed.
+zeroProof: false
+difficulty: Easy
+tags:
+  category: [coffee]
+  origin: [italy]
+  method: [brewed]
+names:
+  alsoKnownAs:
+    - name: Espresso corretto
+      note: The same drink under the name most menus give it in English-speaking countries.
+  notToBeConfusedWith:
+    - name: Espresso
+      note: The shot without any spirit; the corretto is the same shot with a measure of grappa, sambuca or brandy added to it.
+brew:
+  method: espresso
+  doseRef: coffee
+  waterRef: water
+  waterTempC: 93
+  grind: fine
+  contactSec: 28
+  yieldMl: 36
+ingredients:
+  - id: coffee
+    ingredientRef: coffee-beans
+    formRef: roasted
+    amount: 18
+    unit: g
+    consumedFraction: 0.2
+    consumedFractionNote: >-
+      About a fifth of the dose dissolves into the shot and the rest stays in the
+      puck, the middle of the Specialty Coffee Association's published extraction
+      band.
+  - id: water
+    ingredientRef: water
+    formRef: standard
+    amount: 50
+    unit: ml
+  - id: grappa
+    ingredientRef: grappa
+    formRef: standard
+    amount: 20
+    unit: ml
+steps:
+  - { id: grind, durationSec: 45, type: active, phase: prep }
+  - { id: extract, durationSec: 28, type: active, phase: make }
+  - { id: add, durationSec: 10, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: add
+    text: >-
+      The spirit goes into the cup after the shot, so the drinker meets the coffee
+      first and the grappa second. Pouring it into the portafilter would mix the
+      two before the crema forms.
+  - kind: pitfall
+    text: >-
+      A corretto poured with too much spirit tastes of the spirit alone, and the
+      coffee disappears. The measure is a small one, and the shot remains the
+      dominant flavour.
+makeAhead:
+  aheadInstructions: >-
+    Nothing is made ahead. The shot is pulled and the grappa added as the cup is
+    served.
+  freezable: false
+---
+
+<Step id="grind">
+  Grind the <Qty ref="coffee"/> fine for the espresso machine.
+</Step>
+
+<Step id="extract">
+  Pull the <Qty ref="water"/> through the grounds at <Temp c={93}/> for
+  <Dur step="extract"/>.
+</Step>
+
+<Step id="add">
+  Pour the <Qty ref="grappa"/> into the cup beside the shot, taking <Dur step="add"/>,
+  and serve it at once so the drinker adds the spirit as they drink.
+</Step>

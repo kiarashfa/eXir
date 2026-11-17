@@ -7,7 +7,10 @@
   "pantryStaple": false,
   "names": {
     "alsoKnownAs": [
-      { "name": "Champagne", "note": "Where the sparkling wine used is specifically from Champagne, France." }
+      {
+        "name": "Champagne",
+        "note": "Where the sparkling wine used is specifically from Champagne, France."
+      }
     ]
   },
   "generalSubstitutes": [],
@@ -33,11 +36,31 @@
       },
       "animalOrigin": "varies",
       "animalOriginNote": "Wine is routinely fined with isinglass, gelatine or casein, and a producer rarely states whether a given bottle was.",
-      "allergenTags": ["sulphites"],
+      "allergenTags": [
+        "sulphites"
+      ],
       "containsCaffeine": false,
       "sourceDataset": "USDA FoodData Central (Survey (FNDDS))",
       "sourceId": "2710687",
       "sourceNote": "Wine, sparkling. Public domain; ABV is not reported directly and is set here at 12%, typical of a dry (brut) Champagne-method wine, so alcohol content is a stated assumption rather than a measured figure. Density has no measured liquid source and is taken from density-classes.json's 'wine' class (0.99 g/ml). acidPercent is left off: no titratable-acidity source was found for sparkling wine specifically."
+    },
+    {
+      "id": "champagne",
+      "label": "Champagne",
+      "proseName": "Champagne",
+      "abvPercent": 12,
+      "densityGPerMl": 0.99,
+      "densitySource": "estimated",
+      "animalOrigin": "varies",
+      "animalOriginNote": "Wine is routinely fined, and a producer rarely states which fining agent a given bottle used.",
+      "allergenTags": [
+        "sulphites"
+      ],
+      "containsCaffeine": false,
+      "sourceDataset": "USDA FoodData Central (Survey (FNDDS)) for the sparkling-wine sugar figure; strength stated",
+      "sourceId": "2710687; stated 12% assumption",
+      "sourceNote": "Strength is set at 12%, the usual figure for Champagne; no bottle or producer sheet was checked, so the strength is a stated assumption rather than a measurement. Sugar is the same USDA sparkling-wine figure the brut Form uses, 1 g per 100 ml. A brut Champagne may legally carry up to 12 g of sugar per litre, so the figure sits at the dry end of the range and a sweeter bottle would read drier than it is. Density is the wine class from density-classes.json, marked estimated. No acid figure is carried.",
+      "sugarGPer100": 1
     }
   ]
 }

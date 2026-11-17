@@ -1,0 +1,26 @@
+{
+  "id": "white-port",
+  "name": "White port",
+  "kind": "ingredient",
+  "category": "port",
+  "names": {
+    "searchOnly": ["white porto", "port white", "vinho do porto branco"]
+  },
+  "forms": [
+    {
+      "id": "white",
+      "label": "White",
+      "proseName": "white port",
+      "abvPercent": 19.5,
+      "densityGPerMl": 1.03,
+      "densitySource": "estimated",
+      "animalOrigin": "varies",
+      "animalOriginNote": "Fining agents differ by producer and are not printed on the label. Some producers use animal-derived finings, so the Form cannot be stated as free of them.",
+      "allergenTags": ["sulphites"],
+      "containsCaffeine": false,
+      "sourceDataset": "Wikipedia (White port)",
+      "sourceId": "https://en.wikipedia.org/wiki/White_port",
+      "sourceNote": "The article gives no white-port-specific strength. Its properties section gives 19 to 20% for port in general, and 19.5 is the midpoint of that range, used as a stated estimate. The reference bottle for the Porto Tonico is Cockburn's White Heights, whose label figure was not reachable, so the bottle's own strength may differ. No sugar figure is published for a white port in the source, so sugar is omitted; the source describes sweetness only by label (dry, sweet, lagrima). Density is the fortified-wine class, marked estimated."
+    }
+  ]
+}

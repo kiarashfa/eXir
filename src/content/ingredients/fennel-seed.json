@@ -1,0 +1,22 @@
+{
+  "id": "fennel-seed",
+  "name": "Fennel Seed",
+  "kind": "ingredient",
+  "category": "spice",
+  "forms": [
+    {
+      "id": "whole",
+      "label": "Whole seed",
+      "proseName": "fennel seed",
+      "abvPercent": 0,
+      "sugarGPer100": 0,
+      "nutritionPer100g": { "kcal": 345, "carbohydrateG": 52.29, "fibreG": 39.8, "sodiumMg": 88 },
+      "animalOrigin": "none",
+      "allergenTags": [],
+      "containsCaffeine": false,
+      "sourceDataset": "USDA FoodData Central (SR Legacy)",
+      "sourceId": "171323",
+      "sourceNote": "Spices, fennel seed. Public domain. No density is given: in the drink that uses it the seed is ground into the milk and strained out again, so it adds no volume to the finished drink. The packed bulk figure is not a true density and is not adopted."
+    }
+  ]
+}

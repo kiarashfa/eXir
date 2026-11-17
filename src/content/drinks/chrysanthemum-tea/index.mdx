@@ -1,0 +1,98 @@
+---
+id: classic
+label: Classic
+name: Chrysanthemum Tea
+subtitle: Dried flower heads steeped in hot water until the cup turns a clear pale gold, sweetened with rock sugar.
+defaultDrinks: 1
+method: steeped
+dilutionClass: none
+glasswareRef: teacup
+iceStyle: none
+servedOverIce: false
+bitterness: none
+batchable: none
+batchNote: >-
+  Steeped one cup at a time from the same flowers. The tea is clearest when
+  it is poured off the flowers straight away, so there is nothing to make ahead.
+zeroProof: true
+difficulty: Easy
+family: steeped-infusion
+tags:
+  category: [tea]
+  origin: [china]
+  method: [steeped]
+names:
+  searchOnly:
+    - ju hua cha
+  notToBeConfusedWith:
+    - name: Chamomile tisane
+      note: A different flower and a different cup; chrysanthemum is steeped in hot water for a few minutes and sweetened with rock sugar, not drunk for its apple note.
+brew:
+  method: steep
+  doseRef: flowers
+  waterRef: water
+  waterTempC: 95
+  contactSec: 150
+  yieldMl: 180
+ingredients:
+  - id: flowers
+    ingredientRef: chrysanthemum
+    formRef: dried-flower
+    amount: 4
+    unit: g
+    consumedFraction: 0
+    consumedFractionNote: >-
+      The flower heads are steeped and strained out, so nothing of them reaches
+      the cup; the figure is the dose that went in.
+  - id: water
+    ingredientRef: water
+    formRef: standard
+    amount: 200
+    unit: ml
+  - id: rock-sugar
+    ingredientRef: rock-sugar
+    formRef: standard
+    amount: 10
+    unit: g
+steps:
+  - { id: rinse, durationSec: 10, type: active, phase: prep }
+  - { id: steep, durationSec: 150, type: passive, phase: make }
+  - { id: strain, durationSec: 15, type: active, phase: make }
+  - { id: sweeten, durationSec: 10, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: steep
+    text: >-
+      The water is taken off the boil before it meets the flowers. Chrysanthemum
+      gives up its colour and its floral sweetness at a lower heat, and a boil
+      draws out the bitterness of the green part of the flower head with it.
+  - kind: pitfall
+    text: >-
+      Steeping the flowers for much longer than the stated time turns the cup
+      from pale gold to a dull green-brown and brings out the bitterness the
+      flowers were chosen to avoid.
+makeAhead:
+  aheadInstructions: >-
+    Nothing is made ahead. The flowers can be steeped again in fresh water for a
+    weaker second cup, but each round is made as it is drunk.
+  freezable: false
+---
+
+<Step id="rinse">
+  Give the <Qty ref="flowers"/> a quick rinse in a little hot water and pour that
+  away, to open the heads.
+</Step>
+
+<Step id="steep">
+  Pour the <Qty ref="water"/> over the flowers in the cup, just off the boil, and
+  let them steep for <Dur step="steep"/> without a lid.
+</Step>
+
+<Step id="strain">
+  Strain the cup into a clean glass, leaving the flowers in the strainer for
+  <Dur step="strain"/>.
+</Step>
+
+<Step id="sweeten">
+  Stir in the <Qty ref="rock-sugar"/> until it dissolves into the pale gold tea.
+</Step>

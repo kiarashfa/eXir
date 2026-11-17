@@ -1,0 +1,36 @@
+{
+  "id": "blueberry",
+  "name": "Blueberry",
+  "kind": "ingredient",
+  "category": "fruit",
+  "names": {
+    "searchOnly": ["blueberries", "bilberry"]
+  },
+  "forms": [
+    {
+      "id": "raw",
+      "label": "Raw",
+      "proseName": "fresh blueberries",
+      "abvPercent": 0,
+      "densityGPerMl": 1,
+      "densitySource": "estimated",
+      "sugarGPer100": 9.96,
+      "nutritionPer100g": {
+        "kcal": 57,
+        "carbohydrateG": 14.49,
+        "sugarsG": 9.96,
+        "proteinG": 0.74,
+        "fatG": 0.33,
+        "saturatedFatG": 0.028,
+        "fibreG": 2.4,
+        "sodiumMg": 1
+      },
+      "animalOrigin": "none",
+      "allergenTags": [],
+      "containsCaffeine": false,
+      "sourceDataset": "USDA FoodData Central (SR Legacy)",
+      "sourceId": "171711",
+      "sourceNote": "Blueberries, raw. Public domain. The record's bulk density of 0.626 g/ml is a packing density, the volume of a cup with air between the berries, and is rejected; the water class is used instead and marked estimated. USDA reports no titratable acidity for blueberries, so acid is omitted."
+    }
+  ]
+}

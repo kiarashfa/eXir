@@ -31,4 +31,5 @@ Adding a check means adding content here that breaks it, and adding its id to
 | `drinks/bad-sources/` | a citation naming nothing, a source nobody cites, an uncited date, an About far too short |
 | `drinks/bad-composition/` | an alcoholic Form authored in grams with no density |
 | `drinks/bad-steps/` | step metadata with no prose, and prose with no metadata |
+| `drinks/bad-balance/` and `ingredients/unsugared-cordial.json` | every balance bar flat because a line carries no sugar figure |
 | `drinks/bad-warnings/` | a partial-use ingredient with no fraction, a dangling parallel anchor, two versions sharing a label, an implausible strength |

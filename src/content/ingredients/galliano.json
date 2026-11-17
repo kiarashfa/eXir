@@ -1,0 +1,27 @@
+{
+  "id": "galliano",
+  "name": "Galliano",
+  "kind": "ingredient",
+  "category": "liqueur",
+  "proprietary": true,
+  "countryOfOrigin": "Italy",
+  "names": {
+    "searchOnly": ["galliano liqueur", "vanilla liqueur"]
+  },
+  "forms": [
+    {
+      "id": "lautentico",
+      "label": "L'Autentico",
+      "proseName": "Galliano L'Autentico",
+      "abvPercent": 42.3,
+      "densityGPerMl": 1.09,
+      "densitySource": "estimated",
+      "animalOrigin": "none",
+      "allergenTags": [],
+      "containsCaffeine": false,
+      "sourceDataset": "Wikipedia (Galliano (liqueur))",
+      "sourceId": "https://en.wikipedia.org/wiki/Galliano_(liqueur)",
+      "sourceNote": "The reference bottle is the original blend, L'Autentico, at 42.3% ABV as the article states it. The article notes that a blend with more prominent vanilla is 30% and that 35% and 40% bottlings were made earlier, so a bottle of another strength changes the figures it touches. The article says only that the liqueur is sweetened with sugar and glucose syrup and gives no figure, so sugar and energy are omitted. Density is the sweetened-liqueur class, marked estimated."
+    }
+  ]
+}

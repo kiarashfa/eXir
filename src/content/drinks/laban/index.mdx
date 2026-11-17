@@ -1,0 +1,81 @@
+---
+id: classic
+label: Classic
+name: Laban
+subtitle: Yoghurt whisked with cold water and salt into a thin, sour drink, with mint scattered over the top.
+defaultDrinks: 1
+method: whisked
+dilutionClass: none
+glasswareRef: rocks
+iceStyle: none
+servedOverIce: false
+bitterness: none
+batchable: full
+zeroProof: true
+difficulty: Easy
+names:
+  notToBeConfusedWith:
+    - name: Ayran
+      note: The Turkish counterpart on this site, built on the same yoghurt, water and salt base. Laban is the Middle Eastern name for the drink and is usually finished with mint.
+    - name: Doogh
+      note: The Persian yoghurt drink on this site, carbonated and seasoned with dried mint. Laban is still and salted, with no soda water.
+tags:
+  category: [soft-traditional]
+  origin: [levant]
+  method: [whisked]
+ingredients:
+  - id: yoghurt
+    ingredientRef: yoghurt
+    formRef: standard
+    amount: 150
+    unit: g
+  - id: water
+    ingredientRef: water
+    formRef: standard
+    amount: 120
+    unit: ml
+  - id: salt
+    ingredientRef: salt
+    formRef: standard
+    amount: 1.5
+    unit: g
+  - id: mint
+    ingredientRef: mint
+    formRef: fresh
+    amount: 2
+    unit: g
+    garnish: true
+    consumedFraction: 0
+    consumedFractionNote: >-
+      Scattered over the surface rather than whisked in, so it seasons the first sip without adding any weighable volume.
+steps:
+  - { id: whisk, durationSec: 30, type: active, phase: make }
+  - { id: scatter, durationSec: 10, type: active, phase: make }
+  - { id: pour, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: whisk
+    text: >-
+      The yoghurt is whisked with the water until it is thin enough to pour and the salt is fully dissolved, so the drink does not separate into a thick layer and a watery one in the glass.
+  - kind: pitfall
+    text: >-
+      Warm water thins yoghurt unevenly and it splits within minutes; cold water and cold yoghurt keep it smooth.
+makeAhead:
+  aheadInstructions: >-
+    Whisks smooth and holds refrigerated; give it a short second whisk before serving if it has separated, and scatter the mint only at the point of serving.
+  batchKeepDays: 2
+  batchStorage: refrigerated and sealed, without the mint
+  freezable: false
+---
+
+<Step id="whisk">
+  Whisk the <Qty ref="yoghurt"/>, <Qty ref="water"/> and <Qty ref="salt"/> together for <Dur step="whisk"/>, until thin and smooth.
+</Step>
+
+<Step id="scatter">
+  Pour into a chilled glass and scatter the <Qty ref="mint"/> over the surface.
+</Step>
+
+<Step id="pour">
+  Serve straight away, while the yoghurt is still cold and the mint is green.
+</Step>

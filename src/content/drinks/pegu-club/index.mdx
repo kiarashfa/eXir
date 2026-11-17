@@ -1,0 +1,91 @@
+---
+id: classic
+label: Classic
+name: Pegu Club
+subtitle: Gin, dry orange curaçao and fresh lime with Angostura and orange bitters, shaken and strained up.
+defaultDrinks: 1
+method: shaken
+dilutionClass: shaken
+glasswareRef: coupe
+iceStyle: none
+servedOverIce: false
+bitterness: medium
+batchable: full
+difficulty: Easy
+family: sour
+familyRole: canonical
+tags:
+  category: [cocktail]
+  origin: [anglo-indian]
+  method: [shaken]
+ingredients:
+  - id: gin
+    ingredientRef: gin
+    formRef: london-dry
+    amount: 60
+    unit: ml
+  - id: curacao
+    ingredientRef: orange-curacao
+    formRef: standard
+    amount: 22.5
+    unit: ml
+  - id: lime
+    ingredientRef: lime-juice
+    formRef: fresh
+    amount: 22.5
+    unit: ml
+  - id: angostura
+    ingredientRef: angostura-bitters
+    formRef: standard
+    amount: 0.9
+    unit: ml
+  - id: orange-bitters
+    ingredientRef: orange-bitters
+    formRef: standard
+    amount: 0.9
+    unit: ml
+  - id: lime-twist
+    ingredientRef: lime
+    amount: 20
+    unit: g
+    garnish: true
+    consumedFraction: 0
+    consumedFractionNote: >-
+      A twist of zest is expressed over the drink and dropped in. The rest of the fruit is not part of the drink, but it is still bought.
+steps:
+  - { id: juice, durationSec: 45, type: active, phase: prep }
+  - { id: build, durationSec: 20, type: active, phase: make }
+  - { id: shake, durationSec: 12, type: active, phase: make }
+  - { id: strain, durationSec: 15, type: active, phase: make }
+  - { id: garnish, durationSec: 20, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: shake
+    text: >-
+      Everything in the glass is spirit, liqueur, bitters or juice, so the drink is shaken with ice and strained up. The two bitters are added in the tin, so they are chilled and diluted with the rest.
+  - kind: pitfall
+    text: >-
+      The lime is the most changeable part of this drink. The original was made with a sweetened preserved lime rather than fresh juice, and juice squeezed some time before use changes the balance more than any other component.
+---
+
+<Step id="juice">
+  Squeeze the lime.
+</Step>
+
+<Step id="build">
+  Build the <Qty ref="gin"/>, the <Qty ref="curacao"/>, the <Qty ref="lime"/>,
+  the <Qty ref="angostura"/> and the <Qty ref="orange-bitters"/> in a shaker
+  filled with cubed ice.
+</Step>
+
+<Step id="shake">
+  Shake for <Dur step="shake"/>, until the outside of the shaker is cold.
+</Step>
+
+<Step id="strain">
+  Fine strain into a chilled coupe.
+</Step>
+
+<Step id="garnish">
+  Express a twist of lime zest over the drink and drop it in.
+</Step>

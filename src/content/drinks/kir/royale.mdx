@@ -1,0 +1,52 @@
+---
+id: royale
+label: Royale
+name: Kir
+subtitle: Crème de cassis topped with Champagne in a flute, the sparkling version of the same drink.
+defaultDrinks: 1
+method: built
+dilutionClass: none
+glasswareRef: flute
+iceStyle: none
+servedOverIce: false
+bitterness: low
+tabReason: >-
+  The Royale is the classic built the same way, with its white wine swapped for Champagne, so it is the same drink under its sparkling name rather than a different one.
+batchable: none
+difficulty: Easy
+tags:
+  category: [cocktail, aperitif]
+  origin: [france]
+  method: [built]
+  occasion: [aperitivo]
+ingredients:
+  - id: cassis
+    ingredientRef: creme-de-cassis
+    formRef: standard
+    amount: 10
+    unit: ml
+  - id: champagne
+    ingredientRef: sparkling-wine
+    formRef: champagne
+    amount: 90
+    unit: ml
+steps:
+  - { id: cassis, durationSec: 10, type: active, phase: make }
+  - { id: top, durationSec: 20, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: top
+    text: >-
+      The cassis goes into the flute first and the Champagne is poured down the side, so the bead survives the pour and the liqueur is not knocked to the bottom in a single splash.
+  - kind: pitfall
+    text: >-
+      Champagne loses its bead once opened, so a Kir Royale is poured to order rather than batched.
+---
+
+<Step id="cassis">
+  Pour the <Qty ref="cassis"/> into the bottom of a chilled flute.
+</Step>
+
+<Step id="top">
+  Top up slowly with the <Qty ref="champagne"/>, down the side of the glass, and serve at once.
+</Step>

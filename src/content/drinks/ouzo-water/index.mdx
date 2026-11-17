@@ -1,0 +1,57 @@
+---
+id: classic
+label: Classic
+name: Ouzo with Water
+subtitle: Ouzo poured into a tall glass, with cold water added until the drink turns milky over three or four cubes of ice.
+defaultDrinks: 1
+method: built
+dilutionClass: built-over-ice
+glasswareRef: highball
+iceStyle: cubed
+servedOverIce: true
+bitterness: low
+batchable: partial
+batchNote: >-
+  The ouzo and the water batch, but the ice is added to each glass at service, and the drink is stirred gently with a fork for each serving. The louche forms in the glass as the water goes in, so it is poured to order.
+difficulty: Easy
+tags:
+  category: [cocktail, soft-traditional]
+  origin: [balkans]
+  method: [built]
+  occasion: [aperitivo]
+ingredients:
+  - id: ouzo
+    ingredientRef: ouzo
+    formRef: standard
+    amount: 30
+    unit: ml
+  - id: water
+    ingredientRef: water
+    formRef: standard
+    amount: 60
+    unit: ml
+steps:
+  - { id: pour, durationSec: 15, type: active, phase: make }
+  - { id: water, durationSec: 15, type: active, phase: make }
+  - { id: stir, durationSec: 10, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: water
+    text: >-
+      The water goes in after the ouzo and before the ice. The anise oils come out of solution as the spirit is diluted, and the cloud forms in the glass rather than being stirred up. The ice goes in last so the drink does not chill suddenly.
+  - kind: pitfall
+    text: >-
+      Ouzo poured over ice with no water first stays clear and then turns cloudy unevenly, with a cold layer at the bottom. Add the water, then the ice.
+---
+
+<Step id="pour">
+  Pour the <Qty ref="ouzo"/> of ouzo into a tall, narrow glass.
+</Step>
+
+<Step id="water">
+  Add the <Qty ref="water"/> of cold water, then the ice.
+</Step>
+
+<Step id="stir">
+  Stir gently with the back of a fork for <Dur step="stir"/> until the glass is well chilled and the drink has clouded.
+</Step>

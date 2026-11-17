@@ -1,0 +1,10 @@
+{
+  "id": "unsugared-cordial",
+  "name": "Cordial of unknown sugar",
+  "kind": "ingredient",
+  "category": "cordial",
+  "forms": [
+    { "id": "standard", "abvPercent": 0, "densityGPerMl": 1.0, "densitySource": "estimated",
+      "acidPercent": 0, "animalOrigin": "none", "allergenTags": [] }
+  ]
+}

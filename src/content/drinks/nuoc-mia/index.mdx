@@ -1,0 +1,64 @@
+---
+id: classic
+label: Classic
+name: Nước Mía
+subtitle: Fresh sugarcane juice pressed through rollers with a little kumquat, poured over ice.
+defaultDrinks: 1
+method: pressed
+dilutionClass: none
+glasswareRef: mason-jar
+iceStyle: cubed
+servedOverIce: true
+bitterness: none
+batchable: none
+zeroProof: true
+difficulty: Easy
+names:
+  notToBeConfusedWith:
+    - name: Sugarcane Juice
+      note: The general name for pressed cane juice in many countries. Nước mía is the Vietnamese version, which is often sharpened with kumquat and sold from street stalls with ice.
+tags:
+  category: [juice-agua-fresca]
+  origin: [southeast-asia]
+  method: [pressed]
+ingredients:
+  - id: cane
+    ingredientRef: sugarcane-juice
+    formRef: fresh
+    amount: 220
+    unit: ml
+  - id: kumquat
+    ingredientRef: kumquat
+    formRef: raw
+    amount: 20
+    unit: g
+    note: Pressed through the rollers with the cane
+steps:
+  - { id: press, durationSec: 60, type: active, phase: prep }
+  - { id: add, durationSec: 15, type: active, phase: make }
+  - { id: pour, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: press
+    text: >-
+      The kumquat goes through the rollers with the cane, so its oil from the peel mixes into the juice as it is pressed rather than being stirred in afterwards.
+  - kind: pitfall
+    text: >-
+      Cane juice oxidises quickly and turns faintly grey in a few minutes. Press it to order and drink it while it is still green-gold.
+makeAhead:
+  aheadInstructions: >-
+    Nước mía is pressed to order; it does not keep, so it is not made ahead.
+  freezable: false
+---
+
+<Step id="press">
+  Press the <Qty ref="cane"/> through the rollers with the <Qty ref="kumquat"/>, collecting the juice in the jug.
+</Step>
+
+<Step id="add">
+  Pour the juice over cubed ice in the jar.
+</Step>
+
+<Step id="pour">
+  Serve at once, while the juice is still cold and bright.
+</Step>

@@ -1,0 +1,40 @@
+{
+  "id": "apple",
+  "name": "Apple",
+  "kind": "ingredient",
+  "category": "juice",
+  "pantryStaple": false,
+  "names": {
+    "notToBeConfusedWith": [
+      { "name": "Hard cider", "note": "The fermented drink, called cider in Britain and hard cider in the United States; the unfermented apple cider this record describes is a different product." }
+    ]
+  },
+  "forms": [
+    {
+      "id": "juice",
+      "label": "Unfiltered, pressed (fresh cider)",
+      "proseName": "fresh apple cider",
+      "abvPercent": 0,
+      "densityGPerMl": 1.05,
+      "densitySource": "estimated",
+      "sugarGPer100": 10.1,
+      "acidPercent": 0,
+      "nutritionPer100g": {
+        "kcal": 48,
+        "carbohydrateG": 11.3,
+        "sugarsG": 10.1,
+        "proteinG": 0.09,
+        "fatG": 0.25,
+        "saturatedFatG": 0.022,
+        "fibreG": 0.2,
+        "sodiumMg": 5
+      },
+      "animalOrigin": "none",
+      "allergenTags": [],
+      "containsCaffeine": false,
+      "sourceDataset": "USDA FoodData Central (Survey (FNDDS))",
+      "sourceId": "2709320",
+      "sourceNote": "The USDA FNDDS record for apple juice, 100% (2709320) supplies the sugar, energy and fibre. That record is a commercial juice, so it stands in for fresh cider, which is the unfiltered pressed juice and may differ slightly in solids; the figures are not measured on a fresh cider. Density is the sweet-fruit-juice class, marked estimated, because USDA carries no liquid density for this record. No acid is carried: USDA does not report titratable acidity for it, and no other source was checked. The record contains no alcohol; a fermented cider is a different product."
+    }
+  ]
+}

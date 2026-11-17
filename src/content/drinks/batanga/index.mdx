@@ -1,0 +1,101 @@
+---
+id: classic
+label: Classic
+name: Batanga
+subtitle: Tequila and cola over ice, stirred with the knife that cut the lime.
+defaultDrinks: 1
+method: built
+dilutionClass: built-over-ice
+glasswareRef: collins
+iceStyle: cubed
+servedOverIce: true
+bitterness: none
+batchable: partial
+batchNote: >-
+  The tequila and lime can be measured ahead and kept cold, but the cola is
+  poured at service so it keeps its fizz into the glass.
+zeroProof: false
+family: highball
+difficulty: Easy
+tags:
+  category: [cocktail]
+  origin: [mexico-central-america]
+  method: [built]
+names:
+  notToBeConfusedWith:
+    - name: Cuba Libre
+      note: >-
+        Rum, cola and lime built the same way. The batanga is the tequila
+        version, with a salted rim and a knife in place of a spoon.
+ingredients:
+  - id: tequila
+    ingredientRef: tequila
+    formRef: blanco
+    amount: 45
+    unit: ml
+  - id: lime
+    ingredientRef: lime-juice
+    formRef: fresh
+    amount: 15
+    unit: ml
+  - id: cola
+    ingredientRef: cola
+    formRef: standard
+    amount: 100
+    unit: ml
+  - id: lime-wedge
+    ingredientRef: lime
+    formRef: standard
+    amount: 67
+    unit: g
+    garnish: true
+    consumedFraction: 0
+    consumedFractionNote: >-
+      The wedge is squeezed for the juice above and dropped into the glass.
+      The spent rind is not drink, but the whole lime is still bought.
+  - id: salt
+    ingredientRef: salt
+    formRef: standard
+    amount: 1
+    unit: g
+    garnish: true
+    consumedFraction: 0
+    consumedFractionNote: >-
+      Rubbed around the rim and never stirred in, so none of it is counted
+      in the drink.
+steps:
+  - { id: rim, durationSec: 20, type: active, phase: prep }
+  - { id: build, durationSec: 20, type: active, phase: make }
+  - { id: top, durationSec: 15, type: active, phase: make }
+  - { id: stir, durationSec: 10, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: stir
+    text: >-
+      The knife that cut the lime does the stirring. A bar spoon would be
+      cleaner, but the knife is already in hand, and it is used for other
+      kitchen work, so it can carry a trace of those flavours into the glass.
+  - kind: pitfall
+    text: >-
+      Stirring for longer than the step gives the cola a flat finish. The
+      carbonation leaves in the glass and does not come back.
+---
+
+<Step id="rim">
+  Rim a highball with the <Qty ref="salt"/>, rubbed around the outside edge.
+</Step>
+
+<Step id="build">
+  Fill the glass with cubed ice, add the <Qty ref="tequila"/> and the
+  <Qty ref="lime"/>, then squeeze the <Qty ref="lime-wedge"/> into the glass
+  and drop it in.
+</Step>
+
+<Step id="top">
+  Pour the <Qty ref="cola"/> over the top.
+</Step>
+
+<Step id="stir">
+  Stir with the knife that cut the lime for <Dur step="stir"/>, just long
+  enough to mix the lime into the cola.
+</Step>

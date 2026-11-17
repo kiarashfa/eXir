@@ -1,0 +1,60 @@
+---
+id: classic
+label: Classic
+name: Buko Juice
+subtitle: The clear water of a young green coconut, poured cold straight from the shell.
+defaultDrinks: 1
+method: built
+dilutionClass: none
+glasswareRef: collins
+iceStyle: none
+servedOverIce: false
+bitterness: none
+batchable: full
+zeroProof: true
+difficulty: Easy
+names:
+  notToBeConfusedWith:
+    - name: Coconut Water
+      note: The general term for the liquid inside any coconut, which is at its most sweet and clear when the nut is young. Buko juice is the Philippine name for the young green coconut's water, and it is served from the nut rather than bottled.
+tags:
+  category: [juice-agua-fresca]
+  origin: [southeast-asia]
+  method: [built]
+ingredients:
+  - id: coconut
+    ingredientRef: coconut-water
+    formRef: raw
+    amount: 300
+    unit: ml
+steps:
+  - { id: open, durationSec: 60, type: active, phase: prep }
+  - { id: chill, durationSec: 1800, type: passive, phase: rest }
+  - { id: pour, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: open
+    text: >-
+      The nut is opened while it is still green and the water is poured out at once, because it is cloudy and oxidises within minutes of being exposed to air.
+  - kind: pitfall
+    text: >-
+      Bottled coconut water is pasteurised and often has added preservatives, and it does not taste like the fresh nut. A drink made from a young coconut tastes of the nut the day it is opened.
+makeAhead:
+  aheadInstructions: >-
+    Buko juice is best drunk on the day the nut is opened; it does not keep once exposed to the air.
+  batchKeepDays: 1
+  batchStorage: refrigerated and sealed
+  freezable: false
+---
+
+<Step id="open">
+  Open the young green coconut and pour the water into a clean glass, discarding any pieces of shell.
+</Step>
+
+<Step id="chill">
+  Chill the water until it is cold right through.
+</Step>
+
+<Step id="pour">
+  Serve <Qty ref="coconut"/> in the glass at once, cold and clear.
+</Step>

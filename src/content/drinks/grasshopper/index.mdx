@@ -1,0 +1,60 @@
+---
+id: classic
+label: Classic
+name: Grasshopper
+subtitle: Green crème de menthe, white crème de cacao and cream, shaken and strained up in a coupe.
+defaultDrinks: 1
+method: shaken
+dilutionClass: shaken
+glasswareRef: coupe
+iceStyle: none
+servedOverIce: false
+bitterness: none
+batchable: full
+difficulty: Easy
+tags:
+  category: [cocktail, soft-traditional]
+  origin: [united-states]
+  method: [shaken]
+  occasion: [dessert]
+ingredients:
+  - id: mint
+    ingredientRef: creme-de-menthe
+    formRef: green
+    amount: 30
+    unit: ml
+  - id: cacao
+    ingredientRef: creme-de-cacao
+    formRef: white
+    amount: 30
+    unit: ml
+  - id: cream
+    ingredientRef: cream
+    formRef: heavy
+    amount: 30
+    unit: ml
+steps:
+  - { id: build, durationSec: 20, type: active, phase: make }
+  - { id: shake, durationSec: 12, type: active, phase: make }
+  - { id: strain, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: shake
+    text: >-
+      The cream is the ingredient that needs the shake. A stir would leave it floating on the liqueurs, and the drink is shaken hard enough to bring the cream into the spirits.
+  - kind: pitfall
+    text: >-
+      A green crème de menthe and a white one are not interchangeable in this drink. The colour is part of the drink, and a white mint liqueur gives a pale cream instead of a green one.
+---
+
+<Step id="build">
+  Combine the <Qty ref="mint"/>, the <Qty ref="cacao"/> and the <Qty ref="cream"/> in a shaker with cubed ice.
+</Step>
+
+<Step id="shake">
+  Shake hard for <Dur step="shake"/>, until the cream is cold and well mixed into the liqueurs.
+</Step>
+
+<Step id="strain">
+  Strain into a chilled coupe.
+</Step>

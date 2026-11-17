@@ -1,0 +1,24 @@
+{
+  "id": "jackfruit",
+  "name": "Jackfruit",
+  "kind": "ingredient",
+  "category": "fruit",
+  "forms": [
+    {
+      "id": "raw",
+      "label": "Raw",
+      "proseName": "jackfruit flesh",
+      "abvPercent": 0,
+      "densityGPerMl": 1.05,
+      "densitySource": "estimated",
+      "sugarGPer100": 19.08,
+      "nutritionPer100g": { "kcal": 95, "carbohydrateG": 23.25, "sugarsG": 19.08, "fibreG": 1.5, "sodiumMg": 2 },
+      "animalOrigin": "none",
+      "allergenTags": [],
+      "containsCaffeine": false,
+      "sourceDataset": "USDA FoodData Central (SR Legacy)",
+      "sourceId": "174687",
+      "sourceNote": "Jackfruit, raw. Public domain. Weighed as the flesh. The record carries no liquid density, so the juice-sweet class stands in, marked estimated. USDA does not report acidity and none is stated."
+    }
+  ]
+}

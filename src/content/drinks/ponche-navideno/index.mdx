@@ -1,0 +1,99 @@
+---
+id: classic
+label: Classic
+name: Ponche Navideño
+subtitle: Tejocote, guava and pear simmered with piloncillo, cinnamon and tamarind into a hot, sweet-tart Christmas punch.
+defaultDrinks: 9
+method: boiled
+dilutionClass: none
+glasswareRef: mug
+iceStyle: none
+servedOverIce: false
+bitterness: none
+batchable: full
+zeroProof: true
+difficulty: Medium
+names:
+  notToBeConfusedWith:
+    - name: Punch
+      note: The English word the drink's name descends from. Punch is usually a cold mixed drink with spirit, and ponche navideño is a hot, fruit-simmered drink from Mexico.
+tags:
+  category: [punch-large-format]
+  origin: [mexico-central-america]
+  method: [boiled]
+  occasion: [christmas]
+ingredients:
+  - id: water
+    ingredientRef: water
+    formRef: standard
+    amount: 2000
+    unit: ml
+  - id: piloncillo
+    ingredientRef: piloncillo
+    formRef: cone
+    amount: 150
+    unit: g
+  - id: tejocote
+    ingredientRef: tejocote
+    formRef: raw
+    amount: 200
+    unit: g
+  - id: guava
+    ingredientRef: guava
+    formRef: raw
+    amount: 200
+    unit: g
+  - id: pear
+    ingredientRef: pear
+    formRef: raw
+    amount: 200
+    unit: g
+  - id: tamarind
+    ingredientRef: tamarind
+    formRef: pulp
+    amount: 40
+    unit: g
+    consumedFraction: 0.7
+    consumedFractionNote: >-
+      The pulp dissolves into the simmering water and the fibres and seeds are strained out. The 0.7 is an estimate of the share that reaches the pot.
+  - id: cinnamon
+    ingredientRef: cinnamon
+    formRef: stick
+    amount: 8
+    unit: g
+  - id: cloves
+    ingredientRef: cloves
+    formRef: whole
+    amount: 1
+    unit: g
+steps:
+  - { id: prep, durationSec: 300, type: active, phase: prep }
+  - { id: simmer, durationSec: 3600, type: active, phase: make }
+  - { id: serve, durationSec: 30, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: simmer
+    text: >-
+      The fruit goes into the water cold with the piloncillo and spices and is brought up slowly, so the tejocote softens and gives its tartness to the liquid rather than breaking apart in the first minutes of boiling.
+  - kind: pitfall
+    text: >-
+      Boiling the fruit hard turns the pot cloudy and the guava grainy. Keep it at a gentle simmer for the full time.
+makeAhead:
+  aheadInstructions: >-
+    The pot keeps well and reheats gently; the fruit softens further as it stands, so reheat without boiling.
+  batchKeepDays: 3
+  batchStorage: refrigerated and sealed
+  freezable: true
+---
+
+<Step id="prep">
+  Halve the <Qty ref="tejocote"/>, <Qty ref="guava"/> and <Qty ref="pear"/> and put them in the pot with the <Qty ref="water"/>, the <Qty ref="piloncillo"/>, the <Qty ref="tamarind"/>, the <Qty ref="cinnamon"/> and the <Qty ref="cloves"/>.
+</Step>
+
+<Step id="simmer">
+  Bring to a gentle simmer and cook for <Dur step="simmer"/>, until the fruit is soft and the liquid has taken on the colour of the piloncillo.
+</Step>
+
+<Step id="serve">
+  Strain off the tamarind and spices, ladle the fruit and liquid into hot mugs and serve.
+</Step>

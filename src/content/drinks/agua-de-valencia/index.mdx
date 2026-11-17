@@ -1,0 +1,65 @@
+---
+id: classic
+label: Pitcher
+name: Agua de Valencia
+subtitle: Orange juice, cava, gin and vodka mixed in a pitcher and poured cold, without ice.
+defaultDrinks: 8
+method: built
+dilutionClass: none
+glasswareRef: flute
+iceStyle: none
+servedOverIce: false
+bitterness: none
+batchable: none
+difficulty: Easy
+tags:
+  category: [cocktail, soft-traditional]
+  origin: [iberia]
+  method: [built]
+  occasion: [party]
+ingredients:
+  - id: juice
+    ingredientRef: orange-juice
+    formRef: fresh
+    amount: 500
+    unit: ml
+  - id: cava
+    ingredientRef: sparkling-wine
+    formRef: brut
+    amount: 300
+    unit: ml
+  - id: gin
+    ingredientRef: gin
+    formRef: london-dry
+    amount: 100
+    unit: ml
+  - id: vodka
+    ingredientRef: vodka
+    formRef: standard
+    amount: 100
+    unit: ml
+steps:
+  - { id: chill, durationSec: 60, type: passive, phase: prep }
+  - { id: mix, durationSec: 30, type: active, phase: make }
+  - { id: pour, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: mix
+    text: >-
+      The drink is mixed in a pitcher rather than a tin, and nothing goes over ice to chill it, so everything is cold before it is combined.
+  - kind: pitfall
+    text: >-
+      The pitcher can be made several hours ahead and kept cold, but it must be stirred again before it is poured.
+---
+
+<Step id="chill">
+  Chill the <Qty ref="juice"/> and the <Qty ref="cava"/> before anything is mixed.
+</Step>
+
+<Step id="mix">
+  Pour the <Qty ref="juice"/> into a one-litre pitcher, add the <Qty ref="gin"/> and the <Qty ref="vodka"/>, and stir them through, then fold in the <Qty ref="cava"/> last.
+</Step>
+
+<Step id="pour">
+  Pour into chilled flutes and serve without ice.
+</Step>

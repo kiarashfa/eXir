@@ -1,0 +1,77 @@
+---
+id: classic
+label: Classic
+name: Sinh To Bo
+subtitle: Ripe avocado, condensed milk, milk and ice blended into a thick, pale shake.
+defaultDrinks: 1
+method: blended
+dilutionClass: blended-with-ice
+glasswareRef: smoothie-glass
+iceStyle: none
+servedOverIce: false
+bitterness: none
+batchable: none
+zeroProof: true
+family: blended-frozen
+difficulty: Easy
+tags:
+  category: [smoothie-shake]
+  origin: [southeast-asia]
+  method: [blended]
+names:
+  notToBeConfusedWith:
+    - name: Avocado toast
+      note: >-
+        Not a drink, and not a relation. The name is only shared with the fruit,
+        and this page is the blended shake.
+ingredients:
+  - id: milk
+    ingredientRef: milk
+    formRef: whole
+    amount: 90
+    unit: ml
+  - id: avocado
+    ingredientRef: avocado
+    formRef: raw
+    amount: 100
+    unit: g
+  - id: condensed
+    ingredientRef: condensed-milk
+    formRef: standard
+    amount: 30
+    unit: ml
+  - id: ice
+    ingredientRef: water
+    formRef: standard
+    amount: 120
+    unit: g
+steps:
+  - { id: build, durationSec: 20, type: active, phase: make }
+  - { id: blend, durationSec: 30, type: active, phase: make }
+  - { id: pour, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: build
+    text: >-
+      The ice is blended in as water in the jug, because the avocado brings no
+      frozen body of its own. The blender turns the cubes into the texture of
+      the drink.
+  - kind: pitfall
+    text: >-
+      An avocado that is not ripe brings a green bitterness that the condensed
+      milk does not cover. Use one that gives to the thumb.
+---
+
+<Step id="build">
+  Add the <Qty ref="milk"/> to the blender jug, then the <Qty ref="avocado"/>,
+  the <Qty ref="condensed"/> and the <Qty ref="ice"/>.
+</Step>
+
+<Step id="blend">
+  Blend for <Dur step="blend"/>, until the avocado is smooth and the ice has gone
+  into the shake.
+</Step>
+
+<Step id="pour">
+  Pour into a chilled smoothie glass.
+</Step>

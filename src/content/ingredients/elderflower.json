@@ -1,0 +1,25 @@
+{
+  "id": "elderflower",
+  "name": "Elderflower",
+  "kind": "ingredient",
+  "category": "liqueur",
+  "names": {
+    "searchOnly": ["elderflower liqueur", "St-Germain", "elderflower cordial"]
+  },
+  "forms": [
+    {
+      "id": "liqueur",
+      "label": "Liqueur",
+      "proseName": "elderflower liqueur",
+      "abvPercent": 20,
+      "densityGPerMl": 1.09,
+      "densitySource": "estimated",
+      "animalOrigin": "none",
+      "allergenTags": [],
+      "containsCaffeine": false,
+      "sourceDataset": "LCBO product listing (St-Germain Elderflower Liqueur, 750 ml)",
+      "sourceId": "https://www.lcbo.com/en/st-germain-elderflower-liqueur-180695",
+      "sourceNote": "The reference bottle is St-Germain, the elderflower liqueur the modern Hugo Spritz is made with. The retail listing states 20% alcohol by volume. The Wikipedia article on St-Germain gives the history but no strength, so the strength is taken from the listing alone. No sugar figure is published, so sugar and energy are omitted; the liqueur is sweet, and this composition understates that. Density is the sweetened-liqueur class, marked estimated. Elderflower syrup is a different product and is not this Form."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "avocado",
+  "name": "Avocado",
+  "kind": "ingredient",
+  "category": "fruit",
+  "names": {
+    "searchOnly": ["avocado pear", "alligator pear"]
+  },
+  "forms": [
+    {
+      "id": "raw",
+      "label": "Raw",
+      "proseName": "ripe avocado",
+      "abvPercent": 0,
+      "densityGPerMl": 1,
+      "densitySource": "estimated",
+      "sugarGPer100": 0.66,
+      "nutritionPer100g": {
+        "kcal": 160,
+        "carbohydrateG": 8.53,
+        "sugarsG": 0.66,
+        "proteinG": 2,
+        "fatG": 14.66,
+        "saturatedFatG": 2.126,
+        "fibreG": 6.7,
+        "sodiumMg": 7
+      },
+      "animalOrigin": "none",
+      "allergenTags": [],
+      "containsCaffeine": false,
+      "sourceDataset": "USDA FoodData Central (SR Legacy)",
+      "sourceId": "171705",
+      "sourceNote": "Avocados, raw, all commercial varieties. Public domain. The record reports no density, so the water class is used and marked estimated; the flesh is a dense puree, close enough to water for the figure it sets. USDA reports no titratable acidity for avocado, so acid is omitted rather than set to the record's placeholder zero."
+    }
+  ]
+}

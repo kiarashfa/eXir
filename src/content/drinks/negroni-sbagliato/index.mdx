@@ -1,0 +1,88 @@
+---
+id: classic
+label: Classic
+name: Negroni Sbagliato
+subtitle: Campari and sweet vermouth built over ice, topped with prosecco in place of gin.
+defaultDrinks: 1
+method: built
+dilutionClass: built-over-ice
+glasswareRef: double-rocks
+iceStyle: cubed
+servedOverIce: true
+bitterness: medium
+batchable: partial
+batchNote: >-
+  The Campari and vermouth can be measured and kept cold, but the prosecco is
+  poured to order so it keeps its bubbles.
+zeroProof: false
+family: highball
+familyRole: riff
+difficulty: Easy
+tags:
+  category: [cocktail]
+  origin: [italy]
+  method: [built]
+  occasion: [aperitivo]
+names:
+  notToBeConfusedWith:
+    - name: Negroni
+      note: >-
+        The same bitter and vermouth with gin in place of the sparkling wine. A
+        Negroni is stirred and strained; this drink is built over ice and topped.
+ingredients:
+  - id: campari
+    ingredientRef: campari
+    formRef: standard
+    amount: 30
+    unit: ml
+  - id: vermouth
+    ingredientRef: sweet-vermouth
+    formRef: standard
+    amount: 30
+    unit: ml
+  - id: prosecco
+    ingredientRef: prosecco
+    formRef: extra-dry
+    amount: 60
+    unit: ml
+    addedAfterDilution: true
+  - id: orange
+    ingredientRef: orange
+    formRef: standard
+    amount: 30
+    unit: g
+    garnish: true
+    consumedFraction: 0
+    consumedFractionNote: >-
+      A slice wheel on the rim for its aroma. Its juice is not counted, and the
+      rest of the orange is still bought.
+steps:
+  - { id: build, durationSec: 20, type: active, phase: make }
+  - { id: top, durationSec: 15, type: active, phase: make }
+  - { id: lift, durationSec: 5, type: active, phase: make }
+  - { id: garnish, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: top
+    text: >-
+      The prosecco is poured after the bitter and vermouth are over ice, and
+      it is lifted once rather than stirred. Stirring would drive out the
+      bubbles that make the sparkling wine the drink's lift.
+---
+
+<Step id="build">
+  Fill a double rocks glass with cubed ice, then pour in the <Qty ref="campari"/>
+  and the <Qty ref="vermouth"/>.
+</Step>
+
+<Step id="top">
+  Top with the <Qty ref="prosecco"/>, pouring it down the side of the glass.
+</Step>
+
+<Step id="lift">
+  Lift once with a bar spoon.
+</Step>
+
+<Step id="garnish">
+  Set the <Qty ref="orange"/> slice wheel on the rim.
+</Step>

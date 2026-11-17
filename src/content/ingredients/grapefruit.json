@@ -1,0 +1,39 @@
+{
+  "id": "grapefruit",
+  "name": "Grapefruit",
+  "kind": "ingredient",
+  "category": "citrus",
+  "names": {
+    "notToBeConfusedWith": [
+      {
+        "name": "Grapefruit juice",
+        "note": "The pressed fruit, which carries the sugar and most of the bitterness into the glass; a recipe that asks for a twist or zest of the fruit is not asking for the juice."
+      }
+    ]
+  },
+  "forms": [
+    {
+      "id": "standard",
+      "label": "Pink and red, whole",
+      "abvPercent": 0,
+      "sugarGPer100": 6.89,
+      "acidPercent": 0,
+      "nutritionPer100g": {
+        "kcal": 42,
+        "carbohydrateG": 10.66,
+        "sugarsG": 6.89,
+        "proteinG": 0.77,
+        "fatG": 0.14,
+        "saturatedFatG": 0.021,
+        "fibreG": 1.6,
+        "sodiumMg": 0
+      },
+      "animalOrigin": "none",
+      "allergenTags": [],
+      "containsCaffeine": false,
+      "sourceDataset": "USDA FoodData Central (SR Legacy)",
+      "sourceId": "174673",
+      "sourceNote": "Grapefruit, raw, pink and red, all areas. Public domain. No density is carried, because a whole fruit is not poured. No portion weight is recorded: a zest or twist line is authored in grams for the weight bought, and that figure is not a USDA portion. The record carries no titratable acidity, and none is recorded here."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "kumquat",
+  "name": "Kumquat",
+  "kind": "ingredient",
+  "category": "citrus",
+  "forms": [
+    {
+      "id": "raw",
+      "label": "Raw, whole fruit",
+      "proseName": "kumquat",
+      "abvPercent": 0,
+      "densityGPerMl": 1.03,
+      "densitySource": "estimated",
+      "sugarGPer100": 9.36,
+      "nutritionPer100g": { "kcal": 71, "carbohydrateG": 15.9, "sugarsG": 9.36, "proteinG": 1.88, "fatG": 0.86, "saturatedFatG": 0.103, "fibreG": 6.5, "sodiumMg": 10 },
+      "animalOrigin": "none",
+      "allergenTags": [],
+      "containsCaffeine": false,
+      "sourceDataset": "USDA FoodData Central (SR Legacy)",
+      "sourceId": "168154",
+      "sourceNote": "Kumquats, raw. Public domain. The figures are for the whole fruit with peel, and the drink that uses it presses the whole fruit, so the peel is counted. USDA does not report acidity and none is stated. The density is the juice-citrus class, marked estimated."
+    }
+  ]
+}

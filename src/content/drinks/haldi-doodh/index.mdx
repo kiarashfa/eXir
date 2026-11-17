@@ -1,0 +1,77 @@
+---
+id: classic
+label: Classic
+name: Haldi Doodh
+subtitle: Whole milk heated with ground turmeric and a pinch of black pepper, sweetened with honey and drunk hot.
+defaultDrinks: 1
+method: heated
+dilutionClass: none
+glasswareRef: mug
+iceStyle: none
+servedOverIce: false
+bitterness: none
+batchable: full
+zeroProof: true
+difficulty: Easy
+names:
+  alsoKnownAs:
+    - name: Golden Milk
+  notToBeConfusedWith:
+    - name: Turmeric Latte
+      note: The café version, which adds espresso-style frothing, ginger, nutmeg and cinnamon and is often served with latte art. Haldi doodh is plainer and is not made with coffee.
+tags:
+  category: [hot-drink]
+  origin: [south-asia]
+  method: [heated]
+ingredients:
+  - id: milk
+    ingredientRef: milk
+    formRef: whole
+    amount: 250
+    unit: ml
+  - id: turmeric
+    ingredientRef: turmeric
+    formRef: ground
+    amount: 1.5
+    unit: g
+  - id: pepper
+    ingredientRef: black-pepper
+    formRef: whole
+    amount: 0.2
+    unit: g
+  - id: honey
+    ingredientRef: honey
+    formRef: standard
+    amount: 10
+    unit: g
+steps:
+  - { id: heat, durationSec: 240, type: active, phase: make }
+  - { id: stir, durationSec: 30, type: active, phase: make }
+  - { id: pour, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: heat
+    text: >-
+      The turmeric goes into the milk while it is still cold and is brought up to heat with it, so the powder hydrates evenly rather than sitting on the surface in clumps.
+  - kind: pitfall
+    text: >-
+      Boiling the milk hard scorches the turmeric and gives the drink a bitter, muddy taste. Heat it only until it steams.
+makeAhead:
+  aheadInstructions: >-
+    Keeps refrigerated and reheats gently; the honey goes in only once the milk is hot enough to take it.
+  batchKeepDays: 2
+  batchStorage: refrigerated and sealed
+  freezable: false
+---
+
+<Step id="heat">
+  Whisk the <Qty ref="turmeric"/> and <Qty ref="pepper"/> into the <Qty ref="milk"/> and heat for <Dur step="heat"/>, until it steams but does not boil.
+</Step>
+
+<Step id="stir">
+  Stir in the <Qty ref="honey"/> until it has dissolved into the warm milk.
+</Step>
+
+<Step id="pour">
+  Pour into a warm mug and drink while it is hot.
+</Step>

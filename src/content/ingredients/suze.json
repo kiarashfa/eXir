@@ -1,0 +1,39 @@
+{
+  "id": "suze",
+  "name": "Suze",
+  "kind": "ingredient",
+  "category": "bitter-aperitivo",
+  "proprietary": true,
+  "producer": "Caves Byrrh",
+  "countryOfOrigin": "France",
+  "names": {
+    "notToBeConfusedWith": [
+      {
+        "name": "Gentian liqueurs in general",
+        "note": "Suze is one French gentian aperitif among several; a recipe that names Suze is not satisfied by a different gentian bottle, which changes the bitterness and the colour of the drink."
+      }
+    ]
+  },
+  "forms": [
+    {
+      "id": "standard",
+      "label": "Standard",
+      "proseName": "Suze",
+      "per100Basis": "ml",
+      "abvPercent": 15,
+      "densityGPerMl": 1.09,
+      "densitySource": "estimated",
+      "acidPercent": 0,
+      "nutritionPer100g": {
+        "kcal": 138
+      },
+      "animalOrigin": "none",
+      "animalOriginNote": "No animal-derived ingredient is declared in the sources checked, and no producer statement on animal origin was found for this bottle.",
+      "allergenTags": [],
+      "containsCaffeine": false,
+      "sourceDataset": "Producer published figures",
+      "sourceId": "diffordsguide.com/beer-wine-spirits/181/suze",
+      "sourceNote": "The strength is 15% alc./vol. and the energy is 138 kcal per 100 ml, both on the product listing checked, which names Caves Byrrh as producer and France as the country. The producer's own nutrition page could not be opened, so its per-100-ml sugar figure for this bottle is not used. No sugar figure is taken from any source checked, and sugar is left off rather than estimated; the drink's sugar is therefore understated by the amount Suze carries. Density has no measured source and is taken from density-classes.json's 'liqueur-sweet' class, marked estimated."
+    }
+  ]
+}

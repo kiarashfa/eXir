@@ -1,0 +1,26 @@
+{
+  "id": "umeshu",
+  "name": "Umeshu",
+  "kind": "ingredient",
+  "category": "liqueur",
+  "countryOfOrigin": "Japan",
+  "names": {
+    "searchOnly": ["ume liqueur", "plum liqueur", "japanese plum wine", "ume wine"]
+  },
+  "forms": [
+    {
+      "id": "standard",
+      "label": "Standard",
+      "proseName": "umeshu",
+      "abvPercent": 12,
+      "densityGPerMl": 1.09,
+      "densitySource": "estimated",
+      "animalOrigin": "none",
+      "allergenTags": [],
+      "containsCaffeine": false,
+      "sourceDataset": "Wikipedia (Umeshu)",
+      "sourceId": "https://en.wikipedia.org/wiki/Umeshu",
+      "sourceNote": "Unripe ume fruit steeped in a distilled spirit, usually shochu, with rock sugar. The Wikipedia article gives 10 to 15% ABV and a second source gives 8 to 15% for commercial bottles; 12% is a stated estimate inside both ranges, because a bottle's own figure was not reached. Commercial bottles vary, and a stronger or weaker one moves every figure it touches. No sugar figure is published for a commercial umeshu, so sugar and energy are omitted; the rock sugar means the composition understates its sweetness. Density is the sweetened-liqueur class, marked estimated."
+    }
+  ]
+}

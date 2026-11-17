@@ -1,0 +1,67 @@
+---
+id: classic
+label: Classic
+name: Qamar al-Din
+subtitle: A sheet of dried apricot soaked in cold water until it dissolves into a thick, orange drink, served chilled over ice.
+defaultDrinks: 6
+method: steeped
+dilutionClass: none
+glasswareRef: collins
+iceStyle: cubed
+servedOverIce: true
+bitterness: none
+batchable: full
+zeroProof: true
+difficulty: Easy
+names:
+  alsoKnownAs:
+    - name: Amardine
+  notToBeConfusedWith:
+    - name: Apricot Nectar
+      note: A commercial fruit juice made from apricot purée, shelf-stable and sold in cartons. Qamar al-Din is the dried sheet soaked at home and is thicker and more tart.
+tags:
+  category: [juice-agua-fresca]
+  origin: [levant]
+  method: [steeped]
+ingredients:
+  - id: sheet
+    ingredientRef: apricot-sheet
+    formRef: sheet
+    amount: 80
+    unit: g
+  - id: water
+    ingredientRef: water
+    formRef: standard
+    amount: 800
+    unit: ml
+steps:
+  - { id: soak, durationSec: 1800, type: passive, phase: prep }
+  - { id: stir, durationSec: 60, type: active, phase: make }
+  - { id: pour, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: soak
+    text: >-
+      The sheet is steeped in cold water rather than boiled, and it releases its colour gradually as it softens, so the drink stays bright rather than turning brown and cooked.
+  - kind: pitfall
+    text: >-
+      Hot water breaks the sheet up unevenly and leaves lumps of leather in the jug. Lift out any stubborn pieces and work them against the side of the jug until they dissolve.
+makeAhead:
+  aheadInstructions: >-
+    The steeped liquid keeps refrigerated; strain it before serving so no leather is left to thicken the glass.
+  batchKeepDays: 2
+  batchStorage: refrigerated and sealed
+  freezable: false
+---
+
+<Step id="soak">
+  Steep the <Qty ref="sheet"/> in the <Qty ref="water"/> for <Dur step="soak"/>, until the liquid has turned a deep orange and the sheet has softened.
+</Step>
+
+<Step id="stir">
+  Stir the liquid well, working the last pieces of sheet until they dissolve.
+</Step>
+
+<Step id="pour">
+  Pour over cubed ice in the glass and serve cold.
+</Step>

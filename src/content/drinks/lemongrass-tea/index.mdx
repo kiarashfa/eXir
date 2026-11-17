@@ -1,0 +1,86 @@
+---
+id: classic
+label: Classic
+name: Lemongrass Tea
+subtitle: Bruised lemongrass stalks steeped in hot water and strained into a clear, pale yellow cup.
+defaultDrinks: 1
+method: steeped
+dilutionClass: none
+glasswareRef: mug
+iceStyle: none
+servedOverIce: false
+bitterness: none
+batchable: none
+batchNote: >-
+  Steeped one cup at a time from the same stalks. The stalks go in once and the
+  cup is strained at once, so there is nothing to keep.
+zeroProof: true
+difficulty: Easy
+family: steeped-infusion
+tags:
+  category: [tea]
+  method: [steeped]
+names:
+  notToBeConfusedWith:
+    - name: Lemongrass and ginger tea
+      note: The same stalks with ginger added, which this page does not make; the recipe here is lemongrass alone, steeped and strained.
+brew:
+  method: steep
+  doseRef: lemongrass
+  waterRef: water
+  waterTempC: 95
+  contactSec: 300
+  yieldMl: 230
+ingredients:
+  - id: lemongrass
+    ingredientRef: lemongrass
+    formRef: fresh
+    amount: 20
+    unit: g
+    consumedFraction: 0
+    consumedFractionNote: >-
+      The bruised stalks are steeped and strained out before the cup is poured,
+      so their figures do not reach the drink.
+  - id: water
+    ingredientRef: water
+    formRef: standard
+    amount: 250
+    unit: ml
+steps:
+  - { id: bruise, durationSec: 30, type: active, phase: prep }
+  - { id: steep, durationSec: 300, type: passive, phase: make }
+  - { id: strain, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: bruise
+    text: >-
+      The stalks are bruised along their length, with the back of a knife or a
+      pestle, before they meet the water. The bruising breaks the fibre so the
+      oils come out in the steep rather than staying in the stalk.
+  - kind: pitfall
+    text: >-
+      Boiling the stalks rather than steeping them turns the cup cloudy and brings
+      out a woody, bitter edge. Take the water off the boil before it meets the
+      lemongrass.
+makeAhead:
+  aheadInstructions: >-
+    Strained and cooled, the tea keeps in a sealed jug in the refrigerator for a
+    day. The stalks are best steeped fresh.
+  batchKeepDays: 1
+  batchStorage: strained, cooled and refrigerated, sealed
+  freezable: false
+---
+
+<Step id="bruise">
+  Cut the <Qty ref="lemongrass"/> into lengths and bruise them along their length
+  to open the fibre, taking <Dur step="bruise"/> over the job.
+</Step>
+
+<Step id="steep">
+  Pour the <Qty ref="water"/> just off the boil over the bruised stalks and let
+  them steep for <Dur step="steep"/>.
+</Step>
+
+<Step id="strain">
+  Strain the tea into a mug, discarding the stalks, and serve it at once.
+</Step>

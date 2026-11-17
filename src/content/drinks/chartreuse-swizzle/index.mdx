@@ -1,0 +1,71 @@
+---
+id: classic
+label: Classic
+name: Chartreuse Swizzle
+subtitle: Green Chartreuse, falernum, pineapple and lime swizzled through crushed ice in a collins.
+defaultDrinks: 1
+method: swizzled
+dilutionClass: churned-crushed
+glasswareRef: collins
+iceStyle: crushed
+servedOverIce: true
+bitterness: low
+batchable: partial
+batchNote: >-
+  The Chartreuse, falernum, pineapple and lime batch, but the swizzle is done in the glass with crushed ice, which is what chills and dilutes the drink. Make the ice part to order.
+difficulty: Medium
+tags:
+  category: [cocktail]
+  origin: [tiki]
+  method: [swizzled]
+  occasion: [party]
+names:
+  notToBeConfusedWith:
+    - name: Rum Swizzle
+      note: The rum drink this one adapts; the herbal liqueur takes the place of the rum here, which changes the drink rather than the technique.
+ingredients:
+  - id: chartreuse
+    ingredientRef: green-chartreuse
+    formRef: standard
+    amount: 45
+    unit: ml
+  - id: falernum
+    ingredientRef: falernum
+    formRef: standard
+    amount: 15
+    unit: ml
+  - id: pineapple
+    ingredientRef: pineapple-juice
+    formRef: fresh
+    amount: 45
+    unit: ml
+  - id: lime
+    ingredientRef: lime-juice
+    formRef: fresh
+    amount: 22.5
+    unit: ml
+steps:
+  - { id: build, durationSec: 15, type: active, phase: make }
+  - { id: swizzle, durationSec: 30, type: active, phase: make }
+  - { id: top, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: swizzle
+    text: >-
+      The drink is churned through crushed ice, not shaken, and it is topped with more ice and churned again so the glass frosts from the outside in. The fine ice carries the chill and the dilution, in place of the shake the Punch version uses.
+  - kind: pitfall
+    text: >-
+      A swizzle built with cubed ice stays warm at the top and never frosts. Use crushed ice, and do not stop churning until the glass is white.
+---
+
+<Step id="build">
+  Pour the <Qty ref="chartreuse"/>, the <Qty ref="falernum"/>, the <Qty ref="pineapple"/> and the <Qty ref="lime"/> into a chilled collins.
+</Step>
+
+<Step id="swizzle">
+  Fill the glass about two-thirds full with crushed ice and swizzle for <Dur step="swizzle"/>.
+</Step>
+
+<Step id="top">
+  Top with more crushed ice, swizzle again for <Dur step="top"/>, and serve with a straw.
+</Step>

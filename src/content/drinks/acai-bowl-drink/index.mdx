@@ -1,0 +1,77 @@
+---
+id: classic
+label: Classic
+name: Acai Smoothie
+subtitle: Frozen açaí pulp, banana, milk and honey blended until thick enough to pour through a straw.
+defaultDrinks: 1
+method: blended
+dilutionClass: blended-with-ice
+glasswareRef: smoothie-glass
+iceStyle: none
+servedOverIce: false
+bitterness: none
+batchable: none
+zeroProof: true
+family: blended-frozen
+difficulty: Easy
+tags:
+  category: [smoothie-shake]
+  origin: [south-america]
+  method: [blended]
+names:
+  notToBeConfusedWith:
+    - name: Açaí bowl
+      note: >-
+        The same frozen pulp, eaten with a spoon and topped with fruit and
+        granola. This page is the blended drink, poured through a straw.
+ingredients:
+  - id: milk
+    ingredientRef: milk
+    formRef: whole
+    amount: 90
+    unit: ml
+  - id: acai
+    ingredientRef: acai
+    formRef: frozen-pulp
+    amount: 100
+    unit: g
+  - id: banana
+    ingredientRef: banana
+    formRef: standard
+    amount: 100
+    unit: g
+  - id: honey
+    ingredientRef: honey
+    formRef: standard
+    amount: 15
+    unit: ml
+steps:
+  - { id: build, durationSec: 20, type: active, phase: make }
+  - { id: blend, durationSec: 30, type: active, phase: make }
+  - { id: pour, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: build
+    text: >-
+      The pulp and the banana are frozen solid before they reach the jug. They
+      do the work that ice does in a frozen cocktail without adding water, which
+      a fresh fruit blended with cubes would.
+  - kind: pitfall
+    text: >-
+      Milk goes in first and the frozen fruit after. The blade needs liquid to
+      move through from the start, or it cuts a hole in the solids and runs warm.
+---
+
+<Step id="build">
+  Add the <Qty ref="milk"/> to the blender jug first, then the frozen
+  <Qty ref="acai"/>, the frozen <Qty ref="banana"/> and the <Qty ref="honey"/>.
+</Step>
+
+<Step id="blend">
+  Blend for <Dur step="blend"/>, until the pulp and banana have broken down and
+  the mixture is smooth and thick.
+</Step>
+
+<Step id="pour">
+  Pour into a chilled smoothie glass.
+</Step>

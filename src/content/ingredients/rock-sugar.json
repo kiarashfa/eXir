@@ -1,0 +1,39 @@
+{
+  "id": "rock-sugar",
+  "name": "Rock sugar",
+  "kind": "ingredient",
+  "category": "sweetener",
+  "pantryStaple": false,
+  "names": {
+    "alsoKnownAs": [{ "name": "Crystal sugar", "note": "The large-crystal sucrose sold for infusions; the name is used loosely across Chinese and Korean shops." }],
+    "searchOnly": ["bing tang", "yellow rock sugar"]
+  },
+  "forms": [
+    {
+      "id": "standard",
+      "label": "Large crystal, sucrose",
+      "proseName": "rock sugar",
+      "abvPercent": 0,
+      "densityGPerMl": 1.587,
+      "densitySource": "estimated",
+      "sugarGPer100": 99.8,
+      "acidPercent": 0,
+      "nutritionPer100g": {
+        "kcal": 387,
+        "carbohydrateG": 99.98,
+        "sugarsG": 99.8,
+        "proteinG": 0,
+        "fatG": 0,
+        "saturatedFatG": 0,
+        "fibreG": 0,
+        "sodiumMg": 1
+      },
+      "animalOrigin": "none",
+      "allergenTags": [],
+      "containsCaffeine": false,
+      "sourceDataset": "USDA FoodData Central (SR Legacy)",
+      "sourceId": "169655",
+      "sourceNote": "The composition is that of granulated sugar, from the same USDA record the granulated sugar record uses, because rock sugar is the same sucrose in larger crystals. The density is the solid-sugar class, marked estimated, for the same reason as granulated sugar: the crystal is what dissolves, not the bulk volume of a container of it."
+    }
+  ]
+}

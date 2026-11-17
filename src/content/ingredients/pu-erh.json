@@ -1,0 +1,23 @@
+{
+  "id": "pu-erh",
+  "name": "Pu-erh tea",
+  "kind": "ingredient",
+  "category": "tea",
+  "pantryStaple": false,
+  "names": {
+    "alsoKnownAs": [{ "name": "Puer tea", "note": "The same tea under the older romanisation, still used on many packets." }],
+    "searchOnly": ["pu'er", "puer", "shou pu-erh", "sheng pu-erh"]
+  },
+  "forms": [
+    {
+      "id": "standard",
+      "label": "Loose leaf, raw (sheng) or ripe (shou)",
+      "proseName": "pu-erh tea",
+      "abvPercent": 0,
+      "animalOrigin": "none",
+      "allergenTags": [],
+      "containsCaffeine": true,
+      "sourceNote": "FoodData Central carries no record for pu-erh, brewed or dry, so no composition is claimed for the leaf, the same gap as green and black tea on this site. The leaf is steeped and removed, so the drinks that use it give it a consumed fraction of zero. Raw and ripe leaf share one record: the processing is named by the drink, not split into a second ingredient."
+    }
+  ]
+}

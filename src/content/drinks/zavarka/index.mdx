@@ -1,0 +1,92 @@
+---
+id: classic
+label: Classic
+name: Zavarka
+subtitle: A strong black tea concentrate, brewed once for the table and let down cup by cup with hot water from the samovar.
+defaultDrinks: 4
+method: brewed
+dilutionClass: none
+glasswareRef: teacup
+iceStyle: none
+servedOverIce: false
+bitterness: medium
+batchable: none
+batchNote: >-
+  The concentrate is brewed as one pot for the whole table and the hot water
+  goes into each glass as it is poured, so the cup is made to order. A pot of
+  concentrate left standing keeps drawing from the leaf and turns harsh, which
+  is why it is poured off the leaves before it is diluted.
+zeroProof: true
+difficulty: Easy
+family: steeped-infusion
+tags:
+  category: [tea]
+  origin: [russia-caucasus]
+  method: [brewed]
+names:
+  searchOnly:
+    - russian tea concentrate
+    - zavarka tea
+brew:
+  method: steep
+  doseRef: tea
+  waterRef: water
+  waterTempC: 95
+  contactSec: 300
+  yieldMl: 770
+ingredients:
+  - id: tea
+    ingredientRef: black-tea
+    formRef: standard
+    amount: 20
+    unit: g
+    consumedFraction: 0
+    consumedFractionNote: >-
+      The leaf is left in the concentrate pot and poured off with the liquid, so
+      none of it is drunk; the figure is the leaf's whole dose.
+  - id: water
+    ingredientRef: water
+    formRef: standard
+    amount: 800
+    unit: ml
+    portions:
+      - id: brew-water
+        amount: 200
+        note: "for the concentrate, brewed in the small pot on the samovar"
+      - id: samovar-water
+        amount: 600
+        note: "hot from the samovar, added to each glass"
+steps:
+  - { id: brew, durationSec: 300, type: passive, phase: make }
+  - { id: pour-off, durationSec: 15, type: active, phase: make }
+  - { id: dilute, durationSec: 30, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: brew
+    text: >-
+      The leaf is brewed far stronger than a teapot would take it, because the
+      concentrate is meant to be let down. A concentrate this strong still tastes
+      like tea once it is diluted, and a pot brewed weakly and diluted the same
+      way would taste of nothing.
+  - kind: pitfall
+    text: >-
+      Diluting with cold water instead of hot drops the cup below drinking heat
+      and leaves the tea flat. The point of the samovar is that the water arrives
+      boiling, so each glass can be poured to the strength its drinker wants.
+---
+
+<Step id="brew">
+  Brew the <Qty ref="tea"/> in the <Qty ref="brew-water"/> for
+  <Dur step="brew"/> in a small pot set on the top of the samovar, where it
+  stays hot without boiling away.
+</Step>
+
+<Step id="pour-off">
+  Pour the concentrate off the wet leaves into a serving pot, and keep it hot.
+</Step>
+
+<Step id="dilute">
+  For each glass, pour in a little of the concentrate and top it up with the
+  <Qty ref="samovar-water"/> from the samovar until it is the strength the
+  drinker wants.
+</Step>

@@ -1,0 +1,9 @@
+{
+  "id": "wine-white",
+  "name": "White wine glass",
+  "capacityMl": 400,
+  "shapeFamily": "stemmed",
+  "note": "Smaller bowl than a red, so a white is poured to a higher level and keeps its chill. Taken from the catalogue plan.",
+  "iceDisplacementMl": { "none": 0 },
+  "iceDisplacementNote": "Served without ice, so there is no displacement to state for this glass. Taken from the catalogue plan's capacity."
+}

@@ -1,0 +1,36 @@
+{
+  "id": "amer-picon",
+  "name": "Amer Picon",
+  "kind": "ingredient",
+  "category": "bitter-aperitivo",
+  "proprietary": true,
+  "producer": "Diageo",
+  "countryOfOrigin": "France",
+  "names": {
+    "notToBeConfusedWith": [
+      {
+        "name": "Amer Picon, original formula",
+        "note": "The 39% bitter orange liqueur of the 1837 recipe, which the brand later reformulated at a lower strength. The drinks of the period were made with that bottling, and it is no longer sold."
+      }
+    ]
+  },
+  "forms": [
+    {
+      "id": "modern",
+      "label": "Modern, 18%",
+      "proseName": "Amer Picon",
+      "abvPercent": 18,
+      "densityGPerMl": 1.09,
+      "densitySource": "estimated",
+      "acidPercent": 0,
+      "animalOrigin": "none",
+      "animalOriginNote": "Orange peel, gentian and quinine macerated in a spirit with sugar and caramel. No animal-derived ingredient is declared, and the producer's labelling was not checked for a fining statement.",
+      "allergenTags": [],
+      "containsCaffeine": false,
+      "countUnit": { "singular": "dash", "plural": "dashes", "ml": 0.9, "snap": "whole" },
+      "sourceDataset": "Producer published figures",
+      "sourceId": "Punch history article on the modern bottling",
+      "sourceNote": "The original Amer Picon was made by Gaétan Picon in Algeria from 1837 at 39% alc./vol., flavoured with dried orange zest, gentian and quinine, and sweetened with sugar syrup and caramel. After the brand changed hands the recipe was altered and the strength lowered, first to 21% and then to 18%, the strength of the modern diluted bottling. The change is dated by one bartender to the 1970s, which the article itself does not confirm, so the record does not state a date. The 18% figure is the one the article gives for the modern bottling, which is sold in France and is not generally available in the United States, so a reader making this drink outside France will need a substitute. No sugar figure is published for the modern bottling and none was found, so sugar is left off rather than estimated. Density has no measured source and is taken from density-classes.json's 'liqueur-sweet' class, marked estimated. Because the 1908 Brooklyn used the original 39% bottling, the modern form slightly understates the strength of that version, by a dash's worth."
+    }
+  ]
+}

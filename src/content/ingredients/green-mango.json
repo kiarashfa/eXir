@@ -1,0 +1,25 @@
+{
+  "id": "green-mango",
+  "name": "Green Mango",
+  "kind": "ingredient",
+  "category": "fruit",
+  "names": {
+    "notToBeConfusedWith": [
+      { "name": "Mango", "note": "The ripe fruit, sweet and soft. Green mango is unripe, starchy and sour, and the ripe record does not stand in for it." }
+    ]
+  },
+  "forms": [
+    {
+      "id": "raw-green",
+      "label": "Unripe, raw",
+      "proseName": "green mango",
+      "abvPercent": 0,
+      "densityGPerMl": 1.05,
+      "densitySource": "estimated",
+      "animalOrigin": "none",
+      "allergenTags": [],
+      "containsCaffeine": false,
+      "sourceNote": "No loaded dataset gives figures for unripe mango, and the ripe mango record describes a different fruit, so no sugar, acidity or energy is stated. A drink using it is understated in sugar and energy by that omission. The density is the juice-sweet class for blended fruit flesh, marked estimated."
+    }
+  ]
+}

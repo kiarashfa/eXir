@@ -1,0 +1,52 @@
+{
+  "id": "blanc-vermouth",
+  "name": "Blanc Vermouth",
+  "kind": "ingredient",
+  "category": "vermouth",
+  "proprietary": true,
+  "producer": "Bacardi-Martini",
+  "countryOfOrigin": "Italy",
+  "names": {
+    "alsoKnownAs": [
+      { "name": "Bianco vermouth", "lang": "it" },
+      { "name": "Blanco vermouth", "lang": "es" }
+    ],
+    "notToBeConfusedWith": [
+      {
+        "name": "Dry vermouth",
+        "note": "Pale and barely sweetened, where this one is pale and clearly sweet; the two are not interchangeable in a recipe that names the blanc."
+      },
+      {
+        "name": "Lillet Blanc",
+        "note": "A wine aperitif built on quinquina rather than a vermouth's botanical base; the two are separate records and are not swapped for one another."
+      }
+    ]
+  },
+  "forms": [
+    {
+      "id": "standard",
+      "label": "Bianco",
+      "proseName": "blanc vermouth",
+      "per100Basis": "ml",
+      "abvPercent": 15,
+      "densityGPerMl": 1.03,
+      "densitySource": "estimated",
+      "sugarGPer100": 15,
+      "acidPercent": 0,
+      "nutritionPer100g": {
+        "kcal": 145,
+        "carbohydrateG": 15,
+        "sugarsG": 15,
+        "proteinG": 0,
+        "fatG": 0
+      },
+      "animalOrigin": "varies",
+      "animalOriginNote": "Vermouth is wine-based, and wine may be clarified with isinglass, made from fish, or with gelatine. Neither is a declarable allergen and neither has to appear on a label, so whether a particular bottle is vegan is a question about that producer rather than about vermouth.",
+      "allergenTags": ["sulphites"],
+      "containsCaffeine": false,
+      "sourceDataset": "Retailer-published figures for the producer's product",
+      "sourceId": "Martini Bianco Vermouth Aperitivo, UK retailer listings",
+      "sourceNote": "Martini Bianco is the reference bottle, because its strength and sugar are the most consistently listed across retailers: 15% alc./vol., and 15 g of sugar and about 145 kcal per 100 ml, with the manufacturer given as Bacardi-Martini Ltd. No official producer nutrition sheet was found. One listing gives 14.4% for a different label variant, which was not adopted. The Cinzano Bianco record at 18 g of sugar per 100 ml was a single retailer's figure and was not adopted either, so the sweetness here is the one the reference bottle states. A different bianco bottle moves both the sugar and the strength of any drink that names one. Density has no measured liquid source and is taken from density-classes.json's 'fortified-wine' class, marked estimated, the same class used for the sweet and dry vermouth records."
+    }
+  ]
+}

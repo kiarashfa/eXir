@@ -1,0 +1,77 @@
+---
+id: classic
+label: Classic
+name: Berry Smoothie
+subtitle: Strawberry, raspberry and blueberry blended with yoghurt and honey until thick enough to pour.
+defaultDrinks: 1
+method: blended
+dilutionClass: blended-with-ice
+glasswareRef: smoothie-glass
+iceStyle: none
+servedOverIce: false
+bitterness: none
+batchable: none
+zeroProof: true
+family: blended-frozen
+difficulty: Easy
+tags:
+  category: [smoothie-shake]
+  origin: [united-states]
+  method: [blended]
+ingredients:
+  - id: yoghurt
+    ingredientRef: yoghurt
+    formRef: standard
+    amount: 90
+    unit: ml
+  - id: strawberry
+    ingredientRef: strawberry
+    formRef: standard
+    amount: 100
+    unit: g
+  - id: raspberry
+    ingredientRef: raspberry
+    formRef: standard
+    amount: 50
+    unit: g
+  - id: blueberry
+    ingredientRef: blueberry
+    formRef: raw
+    amount: 50
+    unit: g
+  - id: honey
+    ingredientRef: honey
+    formRef: standard
+    amount: 15
+    unit: ml
+steps:
+  - { id: build, durationSec: 20, type: active, phase: make }
+  - { id: blend, durationSec: 30, type: active, phase: make }
+  - { id: pour, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: build
+    text: >-
+      The berries are frozen before they go in, so they do the work of ice
+      without watering the drink. The yoghurt goes in first so the blade has
+      liquid to move through.
+  - kind: pitfall
+    text: >-
+      Berries left to thaw settle into a thin, sweet layer at the bottom of the
+      jug. Freeze them solid until the blade meets them.
+---
+
+<Step id="build">
+  Add the <Qty ref="yoghurt"/> to the blender jug first, then the frozen
+  <Qty ref="strawberry"/>, <Qty ref="raspberry"/> and <Qty ref="blueberry"/>,
+  and the <Qty ref="honey"/>.
+</Step>
+
+<Step id="blend">
+  Blend for <Dur step="blend"/>, until the berries have broken down and the
+  mixture is smooth and pourable.
+</Step>
+
+<Step id="pour">
+  Pour into a chilled smoothie glass.
+</Step>

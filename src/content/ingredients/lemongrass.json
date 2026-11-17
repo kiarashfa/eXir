@@ -1,0 +1,22 @@
+{
+  "id": "lemongrass",
+  "name": "Lemongrass",
+  "kind": "ingredient",
+  "category": "botanical",
+  "pantryStaple": false,
+  "names": {
+    "searchOnly": ["citronella grass", "fevergrass", "serai"]
+  },
+  "forms": [
+    {
+      "id": "fresh",
+      "label": "Fresh stalk, bruised",
+      "proseName": "lemongrass",
+      "abvPercent": 0,
+      "animalOrigin": "none",
+      "allergenTags": [],
+      "containsCaffeine": false,
+      "sourceNote": "No composition is loaded for the fresh stalk. It is bruised, steeped and strained out before the cup is poured, so its figures do not reach the drink, and the drink gives it a consumed fraction of zero."
+    }
+  ]
+}

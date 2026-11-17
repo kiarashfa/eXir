@@ -379,7 +379,7 @@ const glasswareFit: Check = {
         report.error(
           'c11-glassware-fit',
           where(v),
-          `Needs ${fit.neededMl.toFixed(0)} ml (${fit.liquidMl.toFixed(0)} ml of liquid plus ${fit.iceMl} ml of ${fit.iceStyle} ice) but ${glass.name} holds ${glass.capacityMl} ml.`,
+          `Needs ${fit.neededMl.toFixed(0)} ml (${fit.liquidMl.toFixed(0)} ml of liquid plus the ${fit.submergedIceMl} ml of a ${fit.iceMl} ml fill of ${fit.iceStyle} ice that sits below the surface) but ${glass.name} holds ${glass.capacityMl} ml.`,
         );
       }
     }
@@ -656,6 +656,8 @@ const versionTabRule: Check = {
         const other = core[i]!;
         const shared = [...first].filter((id) => other.has(id)).length;
         const union = new Set([...first, ...other]).size;
+        // A recorded reason is the editorial judgement this check asks for.
+        if (drink.versions[i]?.frontmatter['tabReason']) continue;
         if (union > 0 && shared / union < 0.5) {
           report.warn(
             'c22-tab-rule',
@@ -749,15 +751,24 @@ const compositionSanity: Check = {
 
 const balanceSanity: Check = {
   id: 'c27-balance-sanity',
-  description: 'The four balance bars are not all in one quartile.',
+  description: 'The four balance bars are not all in one quartile because a sugar figure is missing.',
+  // Flat bars alone are not a finding: an ayran, a kefir or a peppermint tisane
+  // IS low on all four, and warning on them taught everyone to read past the
+  // check. What the check exists to catch is the missing figure, so it names
+  // the lines that carry none and stays quiet when every line has one.
   run({ site, report }) {
     for (const v of site.versions) {
       const quartile = allBarsInOneQuartile(v.spec.bars);
       if (!quartile) continue;
+      const unknown = v.lines
+        // A line strained out (consumedFraction 0) reaches the glass as nothing.
+        .filter((l) => !l.line.garnish && l.line.consumedFraction !== 0 && l.form.sugarGPer100 === undefined)
+        .map((l) => l.ingredient.id);
+      if (unknown.length === 0) continue;
       report.warn(
         'c27-balance-sanity',
         where(v),
-        `All four balance bars sit in the ${quartile} quartile, which usually means a missing sugar or acid figure on an ingredient rather than a genuinely unbalanced drink.`,
+        `All four balance bars sit in the ${quartile} quartile, and ${unknown.join(', ')} ${unknown.length === 1 ? 'carries' : 'carry'} no sugar figure, so the bars may understate the drink.`,
       );
     }
   },

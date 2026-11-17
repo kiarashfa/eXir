@@ -1,0 +1,62 @@
+---
+id: classic
+label: Classic
+name: Mary Pickford
+subtitle: White rum and pineapple shaken with maraschino and a little grenadine, served up in a coupe.
+defaultDrinks: 1
+method: shaken
+dilutionClass: shaken
+glasswareRef: coupe
+iceStyle: none
+servedOverIce: false
+bitterness: low
+batchable: full
+difficulty: Easy
+tags:
+  category: [cocktail]
+  origin: [caribbean]
+  method: [shaken]
+  occasion: [aperitivo]
+ingredients:
+  - id: rum
+    ingredientRef: white-rum
+    formRef: standard
+    amount: 45
+    unit: ml
+  - id: pineapple
+    ingredientRef: pineapple-juice
+    formRef: fresh
+    amount: 45
+    unit: ml
+  - id: maraschino
+    ingredientRef: maraschino-liqueur
+    formRef: standard
+    amount: 7.5
+    unit: ml
+  - id: grenadine
+    ingredientRef: grenadine
+    formRef: standard
+    amount: 5
+    unit: ml
+steps:
+  - { id: build, durationSec: 20, type: active, phase: make }
+  - { id: shake, durationSec: 12, type: active, phase: make }
+  - { id: strain, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: shake
+    text: >-
+      Pineapple juice is the one component that needs the shake: it is thick and sweet, and a stir leaves it sitting on the rum rather than mixed into it. The drink is served up, so the shake does the chilling and the strain leaves the ice behind.
+---
+
+<Step id="build">
+  Combine the <Qty ref="rum"/>, the <Qty ref="pineapple"/>, the <Qty ref="maraschino"/> and the <Qty ref="grenadine"/> in a shaker with cubed ice.
+</Step>
+
+<Step id="shake">
+  Shake hard for <Dur step="shake"/>, until the tin is cold and the juice is well broken up.
+</Step>
+
+<Step id="strain">
+  Strain into a chilled coupe, leaving the ice in the shaker.
+</Step>

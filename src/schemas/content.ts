@@ -519,6 +519,12 @@ export const drinkVersion = z
     bitterness: z.enum(['none', 'low', 'medium', 'high']),
     batchable: z.enum(['full', 'partial', 'none']),
     batchNote: z.string().optional(),
+    /**
+     * Why this version is a tab of the drink rather than a drink of its own,
+     * when it shares few ingredients with the default (a cordial against fresh
+     * lime and sugar). Read by the tab check only; never rendered.
+     */
+    tabReason: z.string().min(1).optional(),
     zeroProof: z.boolean().optional(),
     highProof: z.boolean().optional(),
     names: names.optional(),

@@ -1,0 +1,46 @@
+{
+  "id": "barley",
+  "name": "Barley",
+  "kind": "ingredient",
+  "category": "grain",
+  "pantryStaple": false,
+  "names": {
+    "searchOnly": ["barley grain", "pearled barley", "roasted barley", "mugicha grain"]
+  },
+  "forms": [
+    {
+      "id": "roasted",
+      "label": "Roasted whole grain, for tea",
+      "proseName": "roasted barley",
+      "abvPercent": 0,
+      "animalOrigin": "none",
+      "allergenTags": ["gluten"],
+      "containsCaffeine": false,
+      "sourceNote": "No FoodData Central record describes roasted barley for tea, whether as the dry grain or as the brewed infusion, so no composition is claimed. The grain is boiled or steeped and then strained out and discarded, which is why the drinks that use it give it a consumed fraction of zero: its contribution to the cup is not modelled rather than estimated."
+    },
+    {
+      "id": "pearl",
+      "label": "Pearl, dry",
+      "proseName": "pearl barley",
+      "abvPercent": 0,
+      "sugarGPer100": 0.8,
+      "acidPercent": 0,
+      "nutritionPer100g": {
+        "kcal": 352,
+        "carbohydrateG": 77.72,
+        "sugarsG": 0.8,
+        "proteinG": 9.91,
+        "fatG": 1.16,
+        "saturatedFatG": 0.244,
+        "fibreG": 15.6,
+        "sodiumMg": 9
+      },
+      "animalOrigin": "none",
+      "allergenTags": ["gluten"],
+      "containsCaffeine": false,
+      "sourceDataset": "USDA FoodData Central (SR Legacy)",
+      "sourceId": "170284",
+      "sourceNote": "Barley, pearled, raw. Public domain. The record's own cup portion (1 cup = 200 g) is a packing density, the volume of the grains with the air between them, and is rejected; no liquid density is adopted because the grain is cooked and strained out of the drink. Acidity is zero because USDA does not report it. Drinks that use it give it a consumed fraction of zero for the same reason."
+    }
+  ]
+}

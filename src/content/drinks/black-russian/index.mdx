@@ -1,0 +1,56 @@
+---
+id: classic
+label: Classic
+name: Black Russian
+subtitle: Vodka and coffee liqueur, built over cubed ice in an old-fashioned glass and stirred briefly.
+defaultDrinks: 1
+method: built
+dilutionClass: built-over-ice
+glasswareRef: rocks
+iceStyle: cubed
+servedOverIce: true
+bitterness: none
+batchable: partial
+batchNote: >-
+  The vodka and coffee liqueur batch cleanly. The ice is not batched: it is poured over fresh at service, because the drink is built over it and the melt is what sets its strength.
+difficulty: Easy
+tags:
+  category: [cocktail]
+  origin: [international]
+  method: [built]
+  occasion: [nightcap]
+names:
+  notToBeConfusedWith:
+    - name: White Russian
+      note: The same vodka and coffee liqueur with cream added, which makes it a different drink with a different body and colour.
+ingredients:
+  - id: vodka
+    ingredientRef: vodka
+    formRef: standard
+    amount: 50
+    unit: ml
+  - id: liqueur
+    ingredientRef: coffee-liqueur
+    formRef: standard
+    amount: 20
+    unit: ml
+steps:
+  - { id: build, durationSec: 20, type: active, phase: make }
+  - { id: stir, durationSec: 10, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: stir
+    text: >-
+      Both ingredients are spirituous and sweet, so there is nothing to aerate and no reason to shake. The stir is short: it chills the spirits and melts a little of the cube, and a long stir would simply over-dilute a drink that is built to be sipped.
+  - kind: pitfall
+    text: >-
+      Coffee liqueur is denser than the vodka it sits on. An unstirred drink is sweet and heavy at the bottom and clearer at the top, which is why it is stirred even though it is built.
+---
+
+<Step id="build">
+  Put cubed ice into an old-fashioned glass and pour the <Qty ref="vodka"/> over it, then the <Qty ref="liqueur"/>.
+</Step>
+
+<Step id="stir">
+  Stir briefly for <Dur step="stir"/>, just long enough to mix the two layers.
+</Step>

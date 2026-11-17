@@ -1,0 +1,107 @@
+---
+id: classic
+label: Classic
+name: El Diablo
+subtitle: Tequila, crème de cassis and lime shaken, then built in a Collins with ginger beer.
+defaultDrinks: 1
+method: shaken
+dilutionClass: shaken
+glasswareRef: collins
+iceStyle: cubed
+servedOverIce: true
+bitterness: none
+batchable: partial
+batchNote: >-
+  The tequila, cassis and lime can be shaken as a batch and kept cold, but the
+  ginger beer is poured into each glass at service.
+zeroProof: false
+family: highball
+difficulty: Easy
+tags:
+  category: [cocktail]
+  origin: [united-states]
+  method: [shaken]
+names:
+  notToBeConfusedWith:
+    - name: Diablo
+      note: >-
+        A rum version under the plain name, with white rum, lime, cassis and
+        ginger ale, which was in print before the tequila drink. This page is the tequila drink.
+ingredients:
+  - id: tequila
+    ingredientRef: tequila
+    formRef: reposado
+    amount: 45
+    unit: ml
+  - id: cassis
+    ingredientRef: creme-de-cassis
+    formRef: standard
+    amount: 15
+    unit: ml
+  - id: lime
+    ingredientRef: lime-juice
+    formRef: fresh
+    amount: 22.5
+    unit: ml
+  - id: ginger
+    ingredientRef: ginger-beer
+    formRef: standard
+    amount: 60
+    unit: ml
+    addedAfterDilution: true
+  - id: lime-wedge
+    ingredientRef: lime
+    formRef: standard
+    amount: 67
+    unit: g
+    garnish: true
+    consumedFraction: 0
+    consumedFractionNote: >-
+      A wedge or wheel set on the glass for the eye. The juice is counted in
+      the lime line above, and the rest of the fruit is not drink.
+steps:
+  - { id: chill, durationSec: 30, type: active, phase: prep }
+  - { id: juice, durationSec: 45, type: active, phase: prep }
+  - { id: shake, durationSec: 12, type: active, phase: make }
+  - { id: strain, durationSec: 15, type: active, phase: make }
+  - { id: top, durationSec: 15, type: active, phase: make }
+  - { id: lift, durationSec: 5, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: shake
+    text: >-
+      The cassis is shaken with the tequila and lime. A sugar liqueur left on
+      its own sinks below the ginger beer and does not mix into it, so the
+      shake puts it through the whole drink before the top goes on.
+  - kind: pitfall
+    text: >-
+      A heavy pour of ginger beer overwhelms the cassis, which gives the drink
+      its colour and most of its sweetness. Fill to the shoulder of the glass,
+      not to the rim.
+---
+
+<Step id="chill">
+  Chill a Collins glass with a few cubes of ice while the rest is made.
+</Step>
+
+<Step id="juice">
+  Squeeze the <Qty ref="lime"/> and strain out the pulp.
+</Step>
+
+<Step id="shake">
+  Shake the <Qty ref="tequila"/>, the <Qty ref="cassis"/> and the lime juice
+  with ice for <Dur step="shake"/>.
+</Step>
+
+<Step id="strain">
+  Strain into the Collins glass, which has been emptied of its ice, and
+  refill it with cubed ice.
+</Step>
+
+<Step id="top">
+  Top with the <Qty ref="ginger"/>.
+</Step>
+
+<Step id="lift">
+  Lift once with a bar spoon and finish with the <Qty ref="lime-wedge"/>.
+</Step>

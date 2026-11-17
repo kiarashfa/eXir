@@ -1,0 +1,91 @@
+---
+id: classic
+label: Classic
+name: Terere
+subtitle: Yerba mate soaked in cold water over ice and sipped through a metal straw from the same vessel.
+defaultDrinks: 1
+method: steeped
+dilutionClass: built-over-ice
+glasswareRef: mason-jar
+iceStyle: cubed
+servedOverIce: true
+bitterness: low
+batchable: none
+batchNote: >-
+  Made in the glass as it is drunk, with the cold water poured over the yerba
+  and the ice put in first. The leaf is topped up with more cold water as the
+  drink goes down, so the session is refilled rather than batched.
+zeroProof: true
+difficulty: Easy
+family: steeped-infusion
+tags:
+  category: [tea]
+  origin: [south-america]
+  method: [steeped]
+names:
+  alsoKnownAs:
+    - name: Tereré
+      region: Paraguay
+      note: The Paraguayan name, with the accent the Spanish spelling carries.
+  notToBeConfusedWith:
+    - name: Mate
+      note: The same leaf steeped in hot water and sipped from a gourd; terere is the cold, iced version, drunk from a glass.
+brew:
+  method: steep
+  doseRef: yerba
+  waterRef: water
+  waterTempC: 10
+  contactSec: 300
+  yieldMl: 220
+ingredients:
+  - id: yerba
+    ingredientRef: yerba-mate
+    formRef: standard
+    amount: 20
+    unit: g
+    consumedFraction: 0
+    consumedFractionNote: >-
+      The leaf stays in the vessel and is held back by the straw as the cup is
+      drunk; the figure is the dose that went in, not what is swallowed.
+  - id: water
+    ingredientRef: water
+    formRef: standard
+    amount: 250
+    unit: ml
+steps:
+  - { id: fill, durationSec: 30, type: active, phase: prep }
+  - { id: soak, durationSec: 300, type: passive, phase: make }
+  - { id: pour, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: soak
+    text: >-
+      The yerba is soaked in cold water rather than hot, which keeps the leaf from
+      going bitter in the time it takes the cup to be passed round. The ice is
+      already in the glass, so the water is cold from the first sip.
+  - kind: pitfall
+    text: >-
+      Warm water turns the yerba harsh and spoils the cup for the rest of the
+      session. Cold water from the fridge, or a flask kept cold, is the one the
+      drink is made with.
+makeAhead:
+  aheadInstructions: >-
+    The cold water and the ice can be ready in a flask, but the yerba is put into
+    the glass at the table, because the leaf is what the cup is built around.
+  freezable: false
+---
+
+<Step id="fill">
+  Fill the glass about two-thirds full with the <Qty ref="yerba"/>, and fill it
+  with ice to the top.
+</Step>
+
+<Step id="soak">
+  Pour the <Qty ref="water"/> over the leaf and let it soak for <Dur step="soak"/>
+  before the first sip.
+</Step>
+
+<Step id="pour">
+  Sip through a metal straw with a filter at its base, topping the glass up with
+  cold water as the level drops, and pour <Dur step="pour"/> worth of it each time.
+</Step>

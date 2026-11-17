@@ -1,0 +1,88 @@
+---
+id: classic
+label: Classic
+name: Arnold Palmer
+subtitle: Black tea steeped hot, cooled, and mixed with lemonade over ice, roughly half and half.
+defaultDrinks: 1
+method: steeped
+dilutionClass: none
+glasswareRef: collins
+iceStyle: cubed
+servedOverIce: true
+bitterness: low
+batchable: full
+zeroProof: true
+difficulty: Easy
+names:
+  notToBeConfusedWith:
+    - name: Lemonade
+      note: The plain drink on this site, built from lemon juice, syrup and water. The Arnold Palmer is lemonade with iced tea mixed in.
+    - name: Iced Tea
+      note: Black tea steeped and poured over ice on its own. The Arnold Palmer adds lemonade to the tea, so it is sour and sweet as well as tannic.
+tags:
+  category: [soft-traditional]
+  origin: [united-states]
+  method: [steeped]
+ingredients:
+  - id: tea
+    ingredientRef: black-tea
+    formRef: standard
+    amount: 3
+    unit: g
+    consumedFraction: 0
+    consumedFractionNote: >-
+      The leaf is steeped for its strength and strained out again; what it leaves behind is dissolved rather than weighable.
+  - id: water
+    ingredientRef: water
+    formRef: standard
+    amount: 130
+    unit: ml
+    portions:
+      - { id: water-tea, amount: 90, note: the tea is steeped in this hot water }
+      - { id: water-lemonade, amount: 40, note: added to the lemonade }
+  - id: lemon
+    ingredientRef: lemon-juice
+    formRef: fresh
+    amount: 25
+    unit: ml
+  - id: syrup
+    ingredientRef: simple-syrup
+    formRef: standard
+    amount: 15
+    unit: ml
+steps:
+  - { id: steep, durationSec: 300, type: passive, phase: make }
+  - { id: strain, durationSec: 20, type: active, phase: make }
+  - { id: lemonade, durationSec: 30, type: active, phase: make }
+  - { id: pour, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: steep
+    text: >-
+      The tea is steeped hot and strained promptly, then mixed with the cold lemonade so that it chills fast enough to stay clear rather than going cloudy at lukewarm.
+  - kind: pitfall
+    text: >-
+      Leaving the leaf in past the steep draws out bitterness that the lemon cannot balance. Strain it as soon as the tea is strong enough.
+makeAhead:
+  aheadInstructions: >-
+    The tea and the lemonade can each be made ahead and chilled separately; combine them over ice at the point of serving.
+  batchKeepDays: 2
+  batchStorage: refrigerated and sealed, tea and lemonade apart
+  freezable: false
+---
+
+<Step id="steep">
+  Pour the <Qty ref="water-tea"/> over the <Qty ref="tea"/> and steep for <Dur step="steep"/>.
+</Step>
+
+<Step id="strain">
+  Strain the tea into a jug and let it cool for <Dur step="strain"/> before mixing.
+</Step>
+
+<Step id="lemonade">
+  Stir the <Qty ref="lemon"/>, the <Qty ref="syrup"/> and the <Qty ref="water-lemonade"/> together for <Dur step="lemonade"/>.
+</Step>
+
+<Step id="pour">
+  Pour the tea and the lemonade together over cubed ice in the glass and serve.
+</Step>

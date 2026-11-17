@@ -1,0 +1,28 @@
+---
+id: classic
+label: Classic
+name: Bad balance
+draft: true
+defaultDrinks: 1
+method: built
+dilutionClass: none
+glasswareRef: coupe
+bitterness: none
+batchable: none
+batchNote: Nothing to batch.
+zeroProof: true
+difficulty: Easy
+ingredients:
+  - id: cordial
+    ingredientRef: unsugared-cordial
+    formRef: standard
+    amount: 100
+    unit: ml
+steps:
+  - { id: pour, durationSec: 10, type: active, phase: make }
+---
+
+<Step id="pour">
+  Pour the <Qty ref="cordial"/>. It carries no sugar figure, so every bar reads
+  flat and the balance check must say which line is missing one.
+</Step>

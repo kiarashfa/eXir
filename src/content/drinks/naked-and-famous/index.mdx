@@ -1,0 +1,74 @@
+---
+id: classic
+label: Classic
+name: Naked and Famous
+subtitle: Mezcal, Aperol, yellow Chartreuse and fresh lime in equal parts, shaken and strained up.
+defaultDrinks: 1
+method: shaken
+dilutionClass: shaken
+glasswareRef: coupe
+iceStyle: none
+servedOverIce: false
+bitterness: medium
+batchable: full
+difficulty: Easy
+family: sour
+familyRole: descendant
+derivedFrom: paper-plane
+tags:
+  category: [cocktail]
+  origin: [united-states]
+  method: [shaken]
+ingredients:
+  - id: mezcal
+    ingredientRef: mezcal
+    formRef: standard
+    amount: 22.5
+    unit: ml
+  - id: yellow-chartreuse
+    ingredientRef: yellow-chartreuse
+    formRef: standard
+    amount: 22.5
+    unit: ml
+  - id: aperol
+    ingredientRef: aperol
+    formRef: standard
+    amount: 22.5
+    unit: ml
+  - id: lime
+    ingredientRef: lime-juice
+    formRef: fresh
+    amount: 22.5
+    unit: ml
+steps:
+  - { id: juice, durationSec: 45, type: active, phase: prep }
+  - { id: build, durationSec: 20, type: active, phase: make }
+  - { id: shake, durationSec: 12, type: active, phase: make }
+  - { id: strain, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: shake
+    text: >-
+      Everything in the glass is spirit, liqueur or juice, and the drink is meant to be served chilled and without ice, so it is shaken and strained up. Four equal parts means no one component can hide another, so the lime should be as fresh as the mezcal is good.
+  - kind: pitfall
+    text: >-
+      Lime juice is the one component that changes quickly once it is squeezed. Old or bottled juice in a four-part drink shows up at once, so it should be squeezed the same day the drink is made.
+---
+
+<Step id="juice">
+  Squeeze the lime.
+</Step>
+
+<Step id="build">
+  Build the <Qty ref="mezcal"/>, the <Qty ref="yellow-chartreuse"/>, the
+  <Qty ref="aperol"/> and the <Qty ref="lime"/> in a shaker filled with cubed
+  ice.
+</Step>
+
+<Step id="shake">
+  Shake for <Dur step="shake"/>, until the outside of the shaker is cold.
+</Step>
+
+<Step id="strain">
+  Strain into a chilled coupe.
+</Step>

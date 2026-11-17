@@ -1,0 +1,39 @@
+{
+  "id": "orange-bitters",
+  "name": "Orange Bitters",
+  "kind": "ingredient",
+  "category": "bitters",
+  "proprietary": true,
+  "producer": "Angostura Ltd",
+  "countryOfOrigin": "Trinidad and Tobago",
+  "names": {
+    "notToBeConfusedWith": [
+      {
+        "name": "Angostura Aromatic Bitters",
+        "note": "The reddish-brown, bark-and-spice bitters of the same producer; the orange bottling is pale, citrus-peel led, and not a substitute for it in these drinks."
+      }
+    ]
+  },
+  "forms": [
+    {
+      "id": "standard",
+      "label": "Angostura Orange Bitters",
+      "proseName": "orange bitters",
+      "per100Basis": "ml",
+      "abvPercent": 28,
+      "densityGPerMl": 0.95,
+      "densitySource": "estimated",
+      "nutritionPer100g": {
+        "kcal": 25
+      },
+      "animalOrigin": "none",
+      "animalOriginNote": "The producer's vegan statement is on its aromatic bitters, not this bottling. Orange bitters are alcohol macerated with citrus peel and botanicals, and no animal-derived ingredient is declared for this one, but the producer's own statement was not found for it.",
+      "allergenTags": [],
+      "containsCaffeine": false,
+      "countUnit": { "singular": "dash", "plural": "dashes", "ml": 0.9, "snap": "whole" },
+      "sourceDataset": "Producer published figures",
+      "sourceId": "diffordsguide.com/beer-wine-spirits/3505/angostura-orange-bitters",
+      "sourceNote": "Strength is the producer's own stated figure, 28% alc./vol. (56 proof), which every retailer listing checked repeats; the producer is Angostura Ltd and the product is a Product of Trinidad and Tobago. The energy figure of 25 kcal per 100 ml is from the same product listing. No sugar figure is stated anywhere for this bottling, so sugar is left off rather than estimated, and no titratable acidity is recorded. Density has no measured source for a bitters this strength and is taken from density-classes.json's 'spirit-40' class, the same class used for the aromatic bitters, marked estimated. The dash is 0.9 ml, the same convention as the house's aromatic bitters record, and it is a whole-number unit because a half dash is not a bartender's measure."
+    }
+  ]
+}

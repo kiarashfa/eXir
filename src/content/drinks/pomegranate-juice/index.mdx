@@ -1,0 +1,57 @@
+---
+id: classic
+label: Classic
+name: Pomegranate Juice
+subtitle: Pressed pomegranate juice served chilled and undiluted, tart and deep red.
+defaultDrinks: 1
+method: pressed
+dilutionClass: none
+glasswareRef: collins
+iceStyle: none
+servedOverIce: false
+bitterness: low
+batchable: full
+zeroProof: true
+difficulty: Easy
+names:
+  notToBeConfusedWith:
+    - name: Grenadine
+      note: A sweetened pomegranate syrup used in cocktails, made mostly from sugar and sometimes from other fruit juices. This drink is the pressed juice itself, with its own sugar and acid and no syrup added.
+    - name: Pomegranate molasses
+      note: A thick, reduced syrup from tart pomegranates used in Middle Eastern cooking, not a drinking juice. The juice on this page is the thin liquid pressed from the fruit.
+tags:
+  category: [juice-agua-fresca]
+  origin: [international]
+  method: [pressed]
+ingredients:
+  - id: juice
+    ingredientRef: pomegranate-juice
+    formRef: standard
+    amount: 200
+    unit: ml
+steps:
+  - { id: chill, durationSec: 1800, type: passive, phase: rest }
+  - { id: pour, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: chill
+    text: >-
+      The juice is served cold without ice, because melting ice would wash out the sharpness that defines the drink and dilute the colour.
+  - kind: pitfall
+    text: >-
+      Juice from a bottle that has been opened for days goes flat and brown at the edges. Use it within a day of opening for the bright red and clean tartness this drink is known for.
+makeAhead:
+  aheadInstructions: >-
+    Keeps chilled and sealed; shake it before pouring, because the pulp settles.
+  batchKeepDays: 3
+  batchStorage: refrigerated and sealed
+  freezable: false
+---
+
+<Step id="chill">
+  Chill the <Qty ref="juice"/> until it is cold right through.
+</Step>
+
+<Step id="pour">
+  Pour into a chilled glass and serve at once.
+</Step>

@@ -1,0 +1,75 @@
+---
+id: classic
+label: Classic
+name: Chu-Hi
+subtitle: Shochu, lemon juice and soda water built over ice in a tall glass.
+defaultDrinks: 1
+method: built
+dilutionClass: built-over-ice
+glasswareRef: collins
+iceStyle: cubed
+servedOverIce: true
+bitterness: none
+batchable: none
+zeroProof: false
+family: highball
+difficulty: Easy
+tags:
+  category: [cocktail]
+  origin: [japan]
+  method: [built]
+ingredients:
+  - id: shochu
+    ingredientRef: shochu
+    formRef: standard
+    amount: 45
+    unit: ml
+  - id: lemon
+    ingredientRef: lemon-juice
+    formRef: fresh
+    amount: 15
+    unit: ml
+  - id: soda
+    ingredientRef: water
+    formRef: soda
+    amount: 105
+    unit: ml
+    addedAfterDilution: true
+  - id: lemon-wheel
+    ingredientRef: lemon
+    formRef: standard
+    amount: 8
+    unit: g
+    garnish: true
+    consumedFraction: 0
+    consumedFractionNote: >-
+      A wheel hooked on the rim for its aroma. Its juice is not counted, since
+      the lemon juice line above is the drink's lemon.
+steps:
+  - { id: build, durationSec: 20, type: active, phase: make }
+  - { id: top, durationSec: 15, type: active, phase: make }
+  - { id: lift, durationSec: 5, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: top
+    text: >-
+      The soda goes down the side of the glass so it does not knock the ice,
+      and it is lifted once. The bubbles do the mixing that a spoon would spoil.
+  - kind: pitfall
+    text: >-
+      A chu-hi is a plain highball, so the shochu shows through the soda with
+      nothing to hide a harsh spirit. Choose the bottle for that reason.
+---
+
+<Step id="build">
+  Pour the <Qty ref="shochu"/> and the <Qty ref="lemon"/> over cubed ice in a
+  tall glass.
+</Step>
+
+<Step id="top">
+  Pour the <Qty ref="soda"/> gently down the side of the glass.
+</Step>
+
+<Step id="lift">
+  Lift once with a bar spoon and set the <Qty ref="lemon-wheel"/> on the rim.
+</Step>

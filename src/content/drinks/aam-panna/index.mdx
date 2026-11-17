@@ -1,0 +1,97 @@
+---
+id: classic
+label: Classic
+name: Aam Panna
+subtitle: Green mango boiled or charred, pulped with cumin, black salt and mint, and poured cold over ice.
+defaultDrinks: 8
+method: blended
+dilutionClass: none
+glasswareRef: collins
+iceStyle: cubed
+servedOverIce: true
+bitterness: none
+batchable: full
+zeroProof: true
+difficulty: Easy
+names:
+  alsoKnownAs:
+    - name: Aam Jhora
+      region: India
+  notToBeConfusedWith:
+    - name: Mango Lassi
+      note: The ripe fruit blended into sweetened yoghurt. Aam panna uses the unripe fruit, sour and starchy, and has no dairy in it.
+ingredients:
+  - id: mango
+    ingredientRef: green-mango
+    formRef: raw-green
+    amount: 300
+    unit: g
+  - id: water
+    ingredientRef: water
+    formRef: standard
+    amount: 1000
+    unit: ml
+    portions:
+      - { id: water-boil, amount: 300, note: the mango is boiled in this water }
+      - { id: water-dilute, amount: 700, note: added to the pulp to thin it }
+  - id: sugar
+    ingredientRef: granulated-sugar
+    formRef: standard
+    amount: 60
+    unit: g
+  - id: cumin
+    ingredientRef: cumin
+    formRef: ground
+    amount: 2
+    unit: g
+  - id: salt
+    ingredientRef: black-salt
+    formRef: standard
+    amount: 2
+    unit: g
+  - id: mint
+    ingredientRef: mint
+    formRef: fresh
+    amount: 8
+    unit: g
+steps:
+  - { id: boil, durationSec: 1200, type: active, phase: prep }
+  - { id: pulp, durationSec: 90, type: active, phase: prep }
+  - { id: mix, durationSec: 30, type: active, phase: make }
+  - { id: chill, durationSec: 1800, type: passive, phase: rest }
+  - { id: pour, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: boil
+    text: >-
+      The mango is cooked before it is pulped because the raw flesh is too hard and too sour to blend smooth in its natural state. Charring over a flame gives the smoky version the eastern kitchens favour; boiling keeps the flavour clean.
+  - kind: pitfall
+    text: >-
+      Pulp pushed through too coarse a sieve keeps its fibres and reads as grit at the bottom of the jug. Work it through slowly and discard what the sieve holds.
+makeAhead:
+  aheadInstructions: >-
+    The pulp and spices keep chilled and are thinned with the cold water only at the point of serving.
+  batchKeepDays: 2
+  batchStorage: refrigerated and sealed
+  freezable: false
+---
+
+<Step id="boil">
+  Boil the <Qty ref="mango"/> in the <Qty ref="water-boil"/> for <Dur step="boil"/>, until soft enough to pierce, then drain and cool.
+</Step>
+
+<Step id="pulp">
+  Peel the cooked fruit, pulp the flesh and work it through a sieve into a jug, leaving the fibres behind.
+</Step>
+
+<Step id="mix">
+  Stir in the <Qty ref="sugar"/>, <Qty ref="cumin"/>, <Qty ref="salt"/> and the chopped <Qty ref="mint"/>, then thin with the <Qty ref="water-dilute"/>.
+</Step>
+
+<Step id="chill">
+  Chill the jug until the mint has given up its colour and the sugar is fully dissolved.
+</Step>
+
+<Step id="pour">
+  Pour over cubed ice in the glass, serving cold while the pulp is still sharp.
+</Step>

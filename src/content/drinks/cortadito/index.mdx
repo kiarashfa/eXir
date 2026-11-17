@@ -1,0 +1,103 @@
+---
+id: classic
+label: Classic
+name: Cortadito
+subtitle: A sweetened Cuban espresso, its first drops whipped with sugar, then cut with steamed milk in equal parts.
+defaultDrinks: 1
+method: brewed
+dilutionClass: none
+glasswareRef: espresso-cup
+iceStyle: none
+servedOverIce: false
+bitterness: medium
+batchable: none
+batchNote: >-
+  The sugar is whipped from the first drops of a single shot and the rest of the
+  coffee is poured through it, so the cup is made to order.
+zeroProof: true
+difficulty: Medium
+tags:
+  category: [coffee]
+  origin: [caribbean]
+  method: [brewed]
+names:
+  notToBeConfusedWith:
+    - name: Café con leche
+      note: Far more milk than coffee, poured in a larger cup; the cortadito is an espresso cut with an equal measure of milk and served in a demitasse.
+    - name: Cortado
+      note: The Spanish drink it descends from, with no sugar whipped into the shot and usually a glass rather than a demitasse.
+brew:
+  method: espresso
+  doseRef: coffee
+  waterRef: water
+  waterTempC: 93
+  grind: fine
+  contactSec: 28
+  yieldMl: 36
+ingredients:
+  - id: sugar
+    ingredientRef: demerara-sugar
+    formRef: standard
+    amount: 10
+    unit: g
+  - id: coffee
+    ingredientRef: coffee-beans
+    formRef: roasted
+    amount: 18
+    unit: g
+    consumedFraction: 0.2
+    consumedFractionNote: >-
+      About a fifth of the dose dissolves into the shot and the rest stays in the
+      puck, the middle of the Specialty Coffee Association's published extraction
+      band.
+  - id: water
+    ingredientRef: water
+    formRef: standard
+    amount: 50
+    unit: ml
+  - id: milk
+    ingredientRef: milk
+    formRef: whole
+    amount: 36
+    unit: ml
+steps:
+  - { id: grind, durationSec: 45, type: active, phase: prep }
+  - { id: extract, durationSec: 28, type: active, phase: make }
+  - { id: whip, durationSec: 30, type: active, phase: make }
+  - { id: cut, durationSec: 20, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: whip
+    text: >-
+      Only the first drops off the shot go onto the sugar, because they are the
+      most concentrated part of the coffee and beat into a stable foam. The rest of
+      the shot is poured onto that foam, which sweetens the whole cup.
+  - kind: pitfall
+    text: >-
+      Milk poured in cold and quickly makes the cup flat and pale. The milk is
+      warmed, so the cut is a warm one from the first sip to the last.
+makeAhead:
+  aheadInstructions: >-
+    Nothing is made ahead. The espumita is whipped from the same shot it sweetens,
+    within a minute of the pull.
+  freezable: false
+---
+
+<Step id="grind">
+  Grind the <Qty ref="coffee"/> fine for the espresso machine.
+</Step>
+
+<Step id="extract">
+  Pull the <Qty ref="water"/> through the grounds at <Temp c={93}/> for
+  <Dur step="extract"/>, catching the first few drops in a small cup.
+</Step>
+
+<Step id="whip">
+  Whip the first drops with the <Qty ref="sugar"/> for <Dur step="whip"/> until
+  they form a thick, pale tan foam.
+</Step>
+
+<Step id="cut">
+  Pour the rest of the shot onto the foam, then add the <Qty ref="milk"/>, warmed,
+  to cut it, taking <Dur step="cut"/> to combine them.
+</Step>

@@ -1,0 +1,90 @@
+---
+id: classic
+label: Classic
+name: Gin-Gin Mule
+subtitle: Gin, lime, mint and syrup muddled and shaken with ginger beer, then strained into a highball without ice.
+defaultDrinks: 1
+method: muddled
+dilutionClass: shaken
+glasswareRef: highball
+iceStyle: none
+servedOverIce: false
+bitterness: none
+batchable: partial
+batchNote: >-
+  The gin, lime, syrup and ginger beer batch, and the mint is muddled fresh for each glass. Lime loses its brightness within hours, so a batch is best made the same day it is poured.
+difficulty: Medium
+tags:
+  category: [cocktail]
+  origin: [united-states]
+  method: [shaken]
+  occasion: [aperitivo]
+names:
+  notToBeConfusedWith:
+    - name: Moscow Mule
+      note: The vodka, lime and ginger beer drink this was modelled on; this one uses gin and adds mint and syrup, so it is a different drink.
+ingredients:
+  - id: lime
+    ingredientRef: lime-juice
+    formRef: fresh
+    amount: 22.5
+    unit: ml
+  - id: syrup
+    ingredientRef: simple-syrup
+    formRef: standard
+    amount: 30
+    unit: ml
+  - id: mint
+    ingredientRef: mint
+    formRef: fresh
+    amount: 2
+    unit: g
+  - id: gin
+    ingredientRef: gin
+    formRef: london-dry
+    amount: 52.5
+    unit: ml
+  - id: ginger-beer
+    ingredientRef: ginger-beer
+    formRef: standard
+    amount: 30
+    unit: ml
+  - id: wheel
+    ingredientRef: lime
+    formRef: standard
+    amount: 10
+    unit: g
+    garnish: true
+    consumedFraction: 0
+    consumedFractionNote: >-
+      A lime wheel set on the rim of the glass. The fruit is bought whole, but only its juice is in the drink, and the wheel is not squeezed into it.
+steps:
+  - { id: muddle, durationSec: 20, type: active, phase: prep }
+  - { id: shake, durationSec: 12, type: active, phase: make }
+  - { id: strain, durationSec: 15, type: active, phase: make }
+  - { id: garnish, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: muddle
+    text: >-
+      The mint is muddled with the lime and syrup, not shredded, which is the method the published recipe specifies.
+  - kind: pitfall
+    text: >-
+      A sweet commercial ginger beer flattens the whole drink, because the ginger is meant to be the sharp note against the lime. Use the least sugared bottle you can find, or make the ginger beer at home.
+---
+
+<Step id="muddle">
+  Muddle the <Qty ref="lime"/>, the <Qty ref="syrup"/> and the <Qty ref="mint"/> in the bottom of a shaker, pressing the mint gently.
+</Step>
+
+<Step id="shake">
+  Add the <Qty ref="gin"/>, the <Qty ref="ginger-beer"/> and cubed ice, then shake hard for <Dur step="shake"/>.
+</Step>
+
+<Step id="strain">
+  Strain into a chilled highball without ice, so the drink arrives as cold as the shake made it and no longer.
+</Step>
+
+<Step id="garnish">
+  Hang the <Qty ref="wheel"/> on the rim and set the spare mint on top of the drink.
+</Step>

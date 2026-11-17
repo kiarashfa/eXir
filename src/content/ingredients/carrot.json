@@ -1,0 +1,24 @@
+{
+  "id": "carrot",
+  "name": "Carrot",
+  "kind": "ingredient",
+  "category": "vegetable",
+  "forms": [
+    {
+      "id": "juice",
+      "label": "Pressed juice",
+      "proseName": "carrot juice",
+      "abvPercent": 0,
+      "densityGPerMl": 0.9975,
+      "densitySource": "measured",
+      "sugarGPer100": 3.91,
+      "nutritionPer100g": { "kcal": 40, "carbohydrateG": 9.28, "sugarsG": 3.91, "proteinG": 0.95, "fatG": 0.15, "saturatedFatG": 0.027, "fibreG": 0.8, "sodiumMg": 66 },
+      "animalOrigin": "none",
+      "allergenTags": [],
+      "containsCaffeine": false,
+      "sourceDataset": "USDA FoodData Central (SR Legacy)",
+      "sourceId": "170491",
+      "sourceNote": "Carrot juice, canned. Public domain. The density is the record's own candidate (one cup of 236 g, 0.9975 g/ml), adopted because juice is a poured food rather than a packed one. USDA does not report titratable acidity, so none is stated."
+    }
+  ]
+}

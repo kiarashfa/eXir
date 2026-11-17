@@ -1,0 +1,85 @@
+---
+id: salted
+label: Salted
+name: Chaas
+subtitle: Churned buttermilk thinned with cold water and seasoned with salt, cumin and ginger.
+defaultDrinks: 1
+method: whisked
+dilutionClass: none
+glasswareRef: lassi-glass
+iceStyle: none
+servedOverIce: false
+bitterness: none
+batchable: full
+zeroProof: true
+difficulty: Easy
+names:
+  alsoKnownAs:
+    - name: Chhas
+      region: India
+  notToBeConfusedWith:
+    - name: Lassi
+      note: The sweet yoghurt drink of the same region. Lassi is thick and sweetened; chaas is thin and savoury, with salt and spice where lassi has sugar.
+    - name: Laban
+      note: The Middle Eastern yoghurt drink, thinned and salted in a similar way. Chaas is built on buttermilk and cumin, not on yoghurt and mint.
+tags:
+  category: [soft-traditional]
+  origin: [south-asia]
+  method: [whisked]
+ingredients:
+  - id: buttermilk
+    ingredientRef: soured-milk
+    formRef: buttermilk
+    amount: 200
+    unit: ml
+  - id: water
+    ingredientRef: water
+    formRef: standard
+    amount: 100
+    unit: ml
+  - id: cumin
+    ingredientRef: cumin
+    formRef: ground
+    amount: 2
+    unit: g
+  - id: ginger
+    ingredientRef: ginger
+    formRef: standard
+    amount: 3
+    unit: g
+  - id: salt
+    ingredientRef: salt
+    formRef: standard
+    amount: 1.5
+    unit: g
+steps:
+  - { id: whisk, durationSec: 30, type: active, phase: make }
+  - { id: season, durationSec: 20, type: active, phase: make }
+  - { id: pour, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: whisk
+    text: >-
+      The buttermilk and water are whisked together until the liquid is smooth and lightly frothed, because a churned drink is meant to be uniform rather than separating into a thin layer and a thick one.
+  - kind: pitfall
+    text: >-
+      Ground cumin stirred in raw tastes dusty. Roasting the seed first and grinding it fresh gives the warm, nutty note the drink is known for.
+makeAhead:
+  aheadInstructions: >-
+    The buttermilk and water whisk together and hold refrigerated; add the seasoning just before serving so the cumin stays bright.
+  batchKeepDays: 2
+  batchStorage: refrigerated and sealed
+  freezable: false
+---
+
+<Step id="whisk">
+  Whisk the <Qty ref="buttermilk"/> with the <Qty ref="water"/> for <Dur step="whisk"/>, until smooth and lightly frothed.
+</Step>
+
+<Step id="season">
+  Stir in the <Qty ref="cumin"/>, <Qty ref="ginger"/> and <Qty ref="salt"/> until the salt has dissolved.
+</Step>
+
+<Step id="pour">
+  Pour into a chilled glass and serve at once, while it is still cold from the fridge.
+</Step>

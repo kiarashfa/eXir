@@ -1,0 +1,80 @@
+---
+id: classic
+label: Classic
+name: Lemon Drop
+subtitle: Vodka, triple sec and fresh lemon, shaken and strained up into a sugar-rimmed martini glass.
+defaultDrinks: 1
+method: shaken
+dilutionClass: shaken
+glasswareRef: martini
+iceStyle: none
+servedOverIce: false
+bitterness: none
+batchable: full
+difficulty: Easy
+family: sour
+familyRole: riff
+tags:
+  category: [cocktail]
+  origin: [united-states]
+  method: [shaken]
+ingredients:
+  - id: vodka
+    ingredientRef: vodka
+    formRef: standard
+    amount: 30
+    unit: ml
+  - id: triple-sec
+    ingredientRef: orange-liqueur
+    formRef: standard
+    amount: 20
+    unit: ml
+  - id: lemon
+    ingredientRef: lemon-juice
+    formRef: fresh
+    amount: 15
+    unit: ml
+  - id: rim
+    ingredientRef: granulated-sugar
+    amount: 5
+    unit: g
+    garnish: true
+    consumedFraction: 0
+    consumedFractionNote: >-
+      The sugar stays on the rim of the glass and is not counted as part of the drink. The small amount a drinker takes from the rim with each sip is not measured.
+steps:
+  - { id: rim, durationSec: 30, type: active, phase: prep }
+  - { id: juice, durationSec: 45, type: active, phase: prep }
+  - { id: build, durationSec: 20, type: active, phase: make }
+  - { id: shake, durationSec: 12, type: active, phase: make }
+  - { id: strain, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: shake
+    text: >-
+      The drink is shaken with ice, which chills it and brings the dilution a vodka and fresh juice need, and the shake is the method this page specifies.
+  - kind: pitfall
+    text: >-
+      Lemon juice loses its brightness once it has been squeezed for some time. A drink made with old juice tastes of the vodka and the orange liqueur, with little of the lemon left to balance them.
+---
+
+<Step id="rim">
+  Rim a martini glass with the <Qty ref="rim"/>, and set it aside to dry.
+</Step>
+
+<Step id="juice">
+  Squeeze the lemon.
+</Step>
+
+<Step id="build">
+  Build the <Qty ref="vodka"/>, the <Qty ref="triple-sec"/> and the
+  <Qty ref="lemon"/> in a shaker filled with cubed ice.
+</Step>
+
+<Step id="shake">
+  Shake for <Dur step="shake"/>, until the outside of the shaker is cold.
+</Step>
+
+<Step id="strain">
+  Strain into the sugar-rimmed martini glass.
+</Step>

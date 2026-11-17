@@ -1,0 +1,24 @@
+{
+  "id": "guava",
+  "name": "Guava",
+  "kind": "ingredient",
+  "category": "fruit",
+  "forms": [
+    {
+      "id": "raw",
+      "label": "Raw",
+      "proseName": "guava",
+      "abvPercent": 0,
+      "densityGPerMl": 1.05,
+      "densitySource": "estimated",
+      "sugarGPer100": 8.92,
+      "nutritionPer100g": { "kcal": 68, "carbohydrateG": 14.32, "fibreG": 5.4, "sodiumMg": 2 },
+      "animalOrigin": "none",
+      "allergenTags": [],
+      "containsCaffeine": false,
+      "sourceDataset": "USDA FoodData Central (SR Legacy)",
+      "sourceId": "173044",
+      "sourceNote": "Guavas, common, raw. Public domain. The record's bulk figure (0.697 g/ml, from a cup) is a packing density and is not adopted; the juice-sweet class stands in, marked estimated. USDA does not report acidity and none is stated."
+    }
+  ]
+}

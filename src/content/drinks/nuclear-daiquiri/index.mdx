@@ -1,0 +1,72 @@
+---
+id: classic
+label: Classic
+name: Nuclear Daiquiri
+subtitle: Overproof white rum, green Chartreuse, lime and falernum, shaken hard and strained up.
+defaultDrinks: 1
+method: shaken
+dilutionClass: shaken
+glasswareRef: coupe
+iceStyle: none
+servedOverIce: false
+bitterness: medium
+batchable: full
+difficulty: Medium
+family: sour
+familyRole: riff
+tags:
+  category: [cocktail]
+  origin: [united-states]
+  method: [shaken]
+ingredients:
+  - id: rum
+    ingredientRef: white-rum
+    formRef: overproof
+    amount: 30
+    unit: ml
+  - id: chartreuse
+    ingredientRef: green-chartreuse
+    formRef: standard
+    amount: 20
+    unit: ml
+  - id: lime
+    ingredientRef: lime-juice
+    formRef: fresh
+    amount: 15
+    unit: ml
+  - id: falernum
+    ingredientRef: falernum
+    amount: 10
+    unit: ml
+steps:
+  - { id: juice, durationSec: 45, type: active, phase: prep }
+  - { id: build, durationSec: 20, type: active, phase: make }
+  - { id: shake, durationSec: 12, type: active, phase: make }
+  - { id: strain, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: shake
+    text: >-
+      Everything in the glass is spirit, liqueur or juice, so it is shaken hard and fine strained into a pre-chilled coupe. The shake is what brings an overproof drink down to a temperature a person can drink.
+  - kind: pitfall
+    text: >-
+      The rum sets the strength of this drink. A standard-strength white rum in place of the overproof one makes a much milder drink, which is a different drink and not a weaker version of this one.
+---
+
+<Step id="juice">
+  Squeeze the lime.
+</Step>
+
+<Step id="build">
+  Build the <Qty ref="rum"/>, the <Qty ref="chartreuse"/>, the <Qty ref="lime"/>
+  and the <Qty ref="falernum"/> in a shaker filled with cubed ice.
+</Step>
+
+<Step id="shake">
+  Shake for <Dur step="shake"/>, hard, until the outside of the shaker is very
+  cold.
+</Step>
+
+<Step id="strain">
+  Fine strain into a chilled coupe.
+</Step>

@@ -1,0 +1,85 @@
+---
+id: classic
+label: Classic
+name: Tamarind Juice
+subtitle: Tamarind pulp soaked in warm water, mashed, strained and sweetened, chilled and served as the Ramadan drink of the Levant and Egypt.
+defaultDrinks: 6
+method: steeped
+dilutionClass: none
+glasswareRef: collins
+iceStyle: none
+servedOverIce: false
+bitterness: none
+batchable: full
+zeroProof: true
+difficulty: Easy
+names:
+  alsoKnownAs:
+    - name: Tamr Hindi
+  notToBeConfusedWith:
+    - name: Agua de Tamarindo
+      note: The Mexican tamarind drink on this site, made by steeping and sweetening the pulp and served over ice. This drink is strained and sweetened, served chilled without ice, and belongs to the Middle Eastern Ramadan tradition.
+tags:
+  category: [juice-agua-fresca]
+  origin: [levant]
+  method: [steeped]
+ingredients:
+  - id: tamarind
+    ingredientRef: tamarind
+    formRef: pulp
+    amount: 200
+    unit: g
+    consumedFraction: 0.7
+    consumedFractionNote: >-
+      The pulp is soaked, mashed through a sieve and strained; the fibres and seeds it leaves behind are discarded. The 0.7 is an estimate of the share that dissolves.
+  - id: water
+    ingredientRef: water
+    formRef: standard
+    amount: 1000
+    unit: ml
+  - id: sugar
+    ingredientRef: granulated-sugar
+    formRef: standard
+    amount: 100
+    unit: g
+steps:
+  - { id: soak, durationSec: 5400, type: passive, phase: prep }
+  - { id: mash, durationSec: 120, type: active, phase: prep }
+  - { id: strain, durationSec: 60, type: active, phase: make }
+  - { id: sweeten, durationSec: 60, type: active, phase: make }
+  - { id: chill, durationSec: 1800, type: passive, phase: rest }
+notes:
+  - kind: technique
+    stepRef: sweeten
+    text: >-
+      The sugar goes into the strained juice rather than into the soaking water, so it dissolves into the finished liquid and the pulp's sourness is not masked before the drink is tasted.
+  - kind: pitfall
+    text: >-
+      Pushing the pulp through too hastily leaves fibre in the liquid, which settles as grit at the bottom of the jug. Press it slowly through the sieve.
+makeAhead:
+  aheadInstructions: >-
+    The strained juice keeps refrigerated and is served cold without ice, so it does not need diluting.
+  batchKeepDays: 3
+  batchStorage: refrigerated and sealed
+  freezable: false
+---
+
+<Step id="soak">
+  Soak the <Qty ref="tamarind"/> in the <Qty ref="water"/> for <Dur step="soak"/>, until the pulp has softened and loosened from its fibres.
+</Step>
+
+<Step id="mash">
+  Mash the softened pulp with your hands, then work it through a sieve set over a jug for <Dur step="mash"/>.
+</Step>
+
+<Step id="strain">
+  Pour the strained liquid into a clean jug and discard what the sieve holds.
+</Step>
+
+<Step id="sweeten">
+  Stir in the <Qty ref="sugar"/> for <Dur step="sweeten"/>, until fully dissolved.
+</Step>
+
+<Step id="chill">
+  Refrigerate for <Dur step="chill"/> or longer, until cold, and serve in a glass with no ice.
+</Step>

@@ -1,0 +1,101 @@
+---
+id: classic
+label: Classic
+name: Boricha
+subtitle: Roasted barley boiled and strained into a pale amber tea, served hot in winter and cold in summer.
+defaultDrinks: 4
+method: boiled
+dilutionClass: none
+glasswareRef: mug
+iceStyle: none
+servedOverIce: false
+bitterness: low
+batchable: none
+batchNote: >-
+  The pot is boiled once and then poured, so it is a batch by nature, but the
+  site treats each cup as one fourth of the pot. Nothing here is improved by
+  standing, so the pot is best made on the day it is drunk.
+zeroProof: true
+difficulty: Easy
+family: steeped-infusion
+tags:
+  category: [tea]
+  origin: [korea]
+  method: [steeped]
+names:
+  searchOnly:
+    - bori cha
+    - korean barley tea
+  notToBeConfusedWith:
+    - name: Mugicha
+      note: The Japanese roasted barley tea, made the same way but usually served without the roasted corn that Korean households often blend into this one.
+brew:
+  method: steep
+  doseRef: barley
+  waterRef: water
+  waterTempC: 100
+  contactSec: 600
+  yieldMl: 800
+ingredients:
+  - id: barley
+    ingredientRef: barley
+    formRef: roasted
+    amount: 30
+    unit: g
+    consumedFraction: 0
+    consumedFractionNote: >-
+      The grain is boiled in the water and strained out before the tea is
+      poured, so it gives nothing to the cup and is discarded with the strainer.
+  - id: water
+    ingredientRef: water
+    formRef: standard
+    amount: 1000
+    unit: ml
+steps:
+  - { id: boil, durationSec: 600, type: active, phase: make }
+  - { id: rest, durationSec: 300, type: passive, phase: rest }
+  - { id: strain, durationSec: 15, type: active, phase: make }
+  - { id: chill, durationSec: 1800, type: passive, phase: rest }
+notes:
+  - kind: technique
+    stepRef: boil
+    text: >-
+      The grain goes into cold water and is brought up to the boil with it, not
+      dropped into a pot already rolling. The starch and the roast come out
+      together over the boil, so the tea colours evenly rather than taking a
+      thin first cup and a dark last one.
+  - kind: pitfall
+    text: >-
+      Boiling a pot of boricha for much longer than the stated time does not
+      make it stronger in any way the cup can use. It turns the roast harsh and
+      flat, and the tea reads as burnt rather than toasted.
+makeAhead:
+  aheadInstructions: >-
+    Boiled once and cooled, the tea keeps in the refrigerator for a day or two
+    in a sealed jug. The roasted grain should not be left in the water once it
+    has been strained.
+  batchKeepDays: 2
+  batchStorage: strained, cooled and refrigerated, sealed
+  freezable: false
+---
+
+<Step id="boil">
+  Put the <Qty ref="barley"/> into the <Qty ref="water"/> in a cold pot, bring
+  it up to the boil and keep it simmering for <Dur step="boil"/>.
+</Step>
+
+<Step id="rest">
+  Switch off the heat and leave the pot to stand for <Dur step="rest"/> so the
+  grain settles and the colour deepens.
+</Step>
+
+<Step id="strain">
+  Strain the tea through a fine sieve into a jug, letting it drain for
+  <Dur step="strain"/> and pressing the grain lightly rather than squeezing it dry.
+</Step>
+
+<Step id="chill">
+  Serve it hot in winter, or let it cool for <Dur step="chill"/> and pour it
+  cold over a jug of fresh water in summer, which is how most Korean kitchens
+  keep a pot going through the day.
+</Step>

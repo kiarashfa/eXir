@@ -1,0 +1,24 @@
+{
+  "id": "watermelon",
+  "name": "Watermelon",
+  "kind": "ingredient",
+  "category": "fruit",
+  "forms": [
+    {
+      "id": "raw",
+      "label": "Raw",
+      "proseName": "watermelon flesh",
+      "abvPercent": 0,
+      "densityGPerMl": 1.05,
+      "densitySource": "estimated",
+      "sugarGPer100": 6.2,
+      "nutritionPer100g": { "kcal": 30, "carbohydrateG": 7.55, "sugarsG": 6.2, "fibreG": 0.4, "sodiumMg": 1 },
+      "animalOrigin": "none",
+      "allergenTags": [],
+      "containsCaffeine": false,
+      "sourceDataset": "USDA FoodData Central (SR Legacy)",
+      "sourceId": "167765",
+      "sourceNote": "Watermelon, raw. Public domain. Weighed as flesh. The record carries no liquid density, so the juice-sweet class stands in as the nearest match for blended fruit flesh, marked estimated. Acidity is not reported by USDA and is not stated."
+    }
+  ]
+}

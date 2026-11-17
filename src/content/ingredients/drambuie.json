@@ -1,0 +1,39 @@
+{
+  "id": "drambuie",
+  "name": "Drambuie",
+  "kind": "ingredient",
+  "category": "herbal-liqueur",
+  "proprietary": true,
+  "producer": "The Drambuie Liqueur Company",
+  "countryOfOrigin": "Scotland",
+  "names": {
+    "notToBeConfusedWith": [
+      {
+        "name": "Blended Scotch",
+        "note": "The whisky this liqueur is blended with in the Rusty Nail; Drambuie is a sweetened honey-and-herb liqueur, not a whisky, and is not a substitute for the Scotch in that drink."
+      }
+    ]
+  },
+  "forms": [
+    {
+      "id": "standard",
+      "label": "Standard",
+      "proseName": "Drambuie",
+      "per100Basis": "ml",
+      "abvPercent": 40,
+      "densityGPerMl": 1.09,
+      "densitySource": "estimated",
+      "acidPercent": 0,
+      "nutritionPer100g": {
+        "kcal": 365
+      },
+      "animalOrigin": "honey",
+      "allergenTags": [],
+      "containsCaffeine": false,
+      "sourceDataset": "Retailer nutrition panel (Frankfurt Duty Free listing) for the producer's product, with the strength from producer-stated listings",
+      "sourceId": "shop.frankfurt-airport.com (Drambuie Liqueur 40%, 1 L); energy and strength from UK supermarket listings",
+      "sourceNote": "The sugar figure is the nutrition panel on a Frankfurt Duty Free listing for the Drambuie bottle, printed per 100 ml as 32 g carbohydrate, of which 32 g sugar, and 366 kcal. The panel names no producer beyond the brand and gives no strength, so the strength stays on the UK supermarket listings already cited for 40% alc./vol. and 365 kcal per 100 ml. The honey is declared as an ingredient, which is why the animal origin is honey. Density has no measured liquid source and is taken from density-classes.json's liqueur-sweet class, marked estimated, because the sugar is the dominant part of the liqueur.",
+      "sugarGPer100": 32
+    }
+  ]
+}

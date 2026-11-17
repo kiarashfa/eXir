@@ -1,0 +1,29 @@
+{
+  "id": "soju",
+  "name": "Soju",
+  "kind": "ingredient",
+  "category": "soju",
+  "proprietary": false,
+  "countryOfOrigin": "South Korea",
+  "names": {
+    "notToBeConfusedWith": [
+      { "name": "Shochu", "note": "A Japanese distilled spirit, often from barley or sweet potato; soju is the Korean spirit, traditionally from rice and now often from other starches." }
+    ]
+  },
+  "forms": [
+    {
+      "id": "standard",
+      "label": "Standard, under 17%",
+      "proseName": "soju",
+      "abvPercent": 16,
+      "densityGPerMl": 0.99,
+      "densitySource": "estimated",
+      "animalOrigin": "none",
+      "allergenTags": [],
+      "containsCaffeine": false,
+      "sourceDataset": "Wikipedia (Soju), stated strength",
+      "sourceId": "https://en.wikipedia.org/wiki/Soju",
+      "sourceNote": "The article says soju under 17% ABV is widely available and that low-alcohol soju below 20% has been the most common type since 2007. The figure here is 16%, inside that range, as a stated assumption; a bottle's own strength was not checked, and the article gives a range from about 12.5% to 53%. Density is the still-wine class from density-classes.json, marked estimated. No sugar figure is carried for the dry style, because no producer figure was found, so sugar is omitted rather than estimated. Made from rice, sweet potato, tapioca or other starch, with no animal input."
+    }
+  ]
+}

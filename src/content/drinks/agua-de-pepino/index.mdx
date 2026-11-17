@@ -1,0 +1,85 @@
+---
+id: index
+label: Classic
+name: Agua de Pepino
+subtitle: Cucumber blended with water, strained and brightened with lime, poured over ice.
+defaultDrinks: 8
+method: blended
+dilutionClass: none
+glasswareRef: collins
+iceStyle: cubed
+servedOverIce: true
+bitterness: none
+batchable: full
+zeroProof: true
+difficulty: Easy
+names:
+  notToBeConfusedWith:
+    - name: Agua de Jamaica
+      note: The hibiscus agua fresca on this site, steeped rather than blended and tart from the flower. Agua de pepino is blended from fresh cucumber and is green, mild and cool.
+    - name: Cucumber water
+      note: A plain flavoured water with cucumber slices steeped in it, not blended and sweetened. The agua fresca is a blended, strained and sweetened drink.
+tags:
+  category: [juice-agua-fresca]
+  origin: [mexico-central-america]
+  method: [blended]
+ingredients:
+  - id: cucumber
+    ingredientRef: cucumber
+    formRef: standard
+    amount: 400
+    unit: g
+    consumedFraction: 0.8
+    consumedFractionNote: >-
+      Blended and strained through a mesh bag; the pulp left behind is discarded. The 0.8 is an estimate of the share that reaches the jug.
+  - id: water
+    ingredientRef: water
+    formRef: standard
+    amount: 800
+    unit: ml
+  - id: lime
+    ingredientRef: lime-juice
+    formRef: fresh
+    amount: 40
+    unit: ml
+  - id: sugar
+    ingredientRef: granulated-sugar
+    formRef: standard
+    amount: 40
+    unit: g
+steps:
+  - { id: blend, durationSec: 60, type: active, phase: make }
+  - { id: strain, durationSec: 60, type: active, phase: make }
+  - { id: sweeten, durationSec: 30, type: active, phase: make }
+  - { id: pour, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: strain
+    text: >-
+      The cucumber is blended with the water rather than juiced, and the pulp is strained out through a mesh bag, so the drink is smooth without the cloudiness a juicer leaves behind.
+  - kind: pitfall
+    text: >-
+      Bitterness comes from the cucumber skin and from too much lime peel blended in, so peel the cucumber and keep the lime to its juice.
+makeAhead:
+  aheadInstructions: >-
+    Keeps refrigerated for a day or two; stir before serving, because the liquid separates a little on standing.
+  batchKeepDays: 2
+  batchStorage: refrigerated and sealed
+  freezable: false
+---
+
+<Step id="blend">
+  Blend the <Qty ref="cucumber"/> with the <Qty ref="water"/> for <Dur step="blend"/>, until there are no large pieces left.
+</Step>
+
+<Step id="strain">
+  Strain through a fine mesh bag or sieve into a jug, pressing the pulp and discarding it.
+</Step>
+
+<Step id="sweeten">
+  Stir in the <Qty ref="lime"/> and the <Qty ref="sugar"/> until the sugar has dissolved.
+</Step>
+
+<Step id="pour">
+  Pour over cubed ice in the glass and serve cold.
+</Step>

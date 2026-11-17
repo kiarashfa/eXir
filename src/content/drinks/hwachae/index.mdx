@@ -1,0 +1,92 @@
+---
+id: classic
+label: Classic
+name: Hwachae
+subtitle: Pear and watermelon in honeyed water, a summer fruit punch ladled from one bowl and finished with pine nuts.
+defaultDrinks: 4
+method: built
+dilutionClass: none
+glasswareRef: punch-bowl
+iceStyle: none
+servedOverIce: false
+bitterness: none
+batchable: full
+zeroProof: true
+difficulty: Easy
+names:
+  notToBeConfusedWith:
+    - name: Subak Hwachae
+      note: The watermelon version served with ice cubes, which is a separate preparation from the honeyed punch on this page.
+    - name: Yuja Hwachae
+      note: The citron-based version made with a yuja preserve, sweet and aromatic. This page is the fruit-and-honey punch and does not use the preserve.
+tags:
+  category: [punch-large-format]
+  origin: [korea]
+  method: [built]
+  occasion: [summer]
+ingredients:
+  - id: water
+    ingredientRef: water
+    formRef: standard
+    amount: 1500
+    unit: ml
+  - id: honey
+    ingredientRef: honey
+    formRef: standard
+    amount: 80
+    unit: g
+  - id: pear
+    ingredientRef: pear
+    formRef: raw
+    amount: 300
+    unit: g
+  - id: watermelon
+    ingredientRef: watermelon
+    formRef: raw
+    amount: 300
+    unit: g
+  - id: pine
+    ingredientRef: pine-nuts
+    formRef: dried
+    amount: 10
+    unit: g
+    garnish: true
+    consumedFraction: 0
+    consumedFractionNote: >-
+      Scattered over the surface of the bowl just before serving, so it is seen and tasted without being mixed into the punch.
+steps:
+  - { id: dissolve, durationSec: 180, type: active, phase: prep }
+  - { id: cut, durationSec: 120, type: active, phase: prep }
+  - { id: combine, durationSec: 60, type: active, phase: make }
+  - { id: garnish, durationSec: 30, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: dissolve
+    text: >-
+      The honey is dissolved into the water first, so the punch is sweet all the way through and does not leave a film of honey on the surface of the fruit.
+  - kind: pitfall
+    text: >-
+      Fruit left to soak in the honeyed water too long softens to a mush and clouds the bowl. Add it just before serving and drink it within the hour.
+makeAhead:
+  aheadInstructions: >-
+    The honeyed water keeps chilled; the fruit goes in only at the point of serving, so it stays firm.
+  batchKeepDays: 1
+  batchStorage: refrigerated, honeyed water only
+  freezable: false
+---
+
+<Step id="dissolve">
+  Stir the <Qty ref="honey"/> into the <Qty ref="water"/> for <Dur step="dissolve"/>, until it has fully dissolved and the liquid is clear.
+</Step>
+
+<Step id="cut">
+  Cut the <Qty ref="pear"/> and the <Qty ref="watermelon"/> into thin slices, the pear peeled and cored.
+</Step>
+
+<Step id="combine">
+  Add the fruit to the honeyed water in a punch bowl and stir for <Dur step="combine"/>.
+</Step>
+
+<Step id="garnish">
+  Scatter the <Qty ref="pine"/> over the surface and ladle into small bowls to serve.
+</Step>

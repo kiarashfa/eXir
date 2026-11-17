@@ -1,0 +1,92 @@
+---
+id: classic
+label: Classic
+name: Three Dots and a Dash
+subtitle: Agricole and blended rum with falernum, allspice dram, lime, orange and honey, flash-blended with crushed ice.
+defaultDrinks: 1
+method: blended
+dilutionClass: blended-with-ice
+glasswareRef: tiki-mug
+iceStyle: none
+servedOverIce: false
+bitterness: low
+batchable: partial
+batchNote: >-
+  The rum, falernum, dram, juices and honey syrup batch, but the drink is blended with its crushed ice for each glass, so the ice is added to order and the blend is made one glass at a time.
+difficulty: Medium
+tags:
+  category: [cocktail]
+  origin: [tiki]
+  method: [blended]
+  occasion: [party]
+ingredients:
+  - id: agricole
+    ingredientRef: rhum-agricole
+    formRef: vieux
+    amount: 45
+    unit: ml
+  - id: blended
+    ingredientRef: dark-rum
+    formRef: standard
+    amount: 15
+    unit: ml
+  - id: falernum
+    ingredientRef: falernum
+    formRef: standard
+    amount: 7.5
+    unit: ml
+  - id: dram
+    ingredientRef: allspice-dram
+    formRef: standard
+    amount: 7.5
+    unit: ml
+  - id: lime
+    ingredientRef: lime-juice
+    formRef: fresh
+    amount: 15
+    unit: ml
+  - id: orange
+    ingredientRef: orange-juice
+    formRef: fresh
+    amount: 15
+    unit: ml
+  - id: honey
+    ingredientRef: honey-syrup
+    formRef: standard
+    amount: 15
+    unit: ml
+  - id: bitters
+    ingredientRef: angostura-bitters
+    formRef: standard
+    amount: 0.9
+    unit: ml
+  - id: ice
+    ingredientRef: water
+    formRef: standard
+    amount: 200
+    unit: g
+steps:
+  - { id: build, durationSec: 20, type: active, phase: prep }
+  - { id: blend, durationSec: 15, type: active, phase: make }
+  - { id: pour, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: blend
+    text: >-
+      The ingredients are flash-blended with the crushed ice, not shaken or stirred, so the ice is broken into the drink rather than left to melt in it. The result is cold and thick, and the blend stops as soon as it is smooth.
+  - kind: pitfall
+    text: >-
+      Blending for longer than a few seconds melts the ice into a thin slush with no body. Flash-blend and pour at once.
+---
+
+<Step id="build">
+  Measure the <Qty ref="agricole"/>, the <Qty ref="blended"/>, the <Qty ref="falernum"/>, the <Qty ref="dram"/>, the <Qty ref="lime"/>, the <Qty ref="orange"/>, the <Qty ref="honey"/> and the <Qty ref="bitters"/> into a blender with the <Qty ref="ice"/> of crushed ice.
+</Step>
+
+<Step id="blend">
+  Flash-blend for <Dur step="blend"/> until the ice is broken down and the drink is smooth.
+</Step>
+
+<Step id="pour">
+  Pour at once into a chilled tiki mug, before the blend loosens.
+</Step>

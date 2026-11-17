@@ -1,0 +1,89 @@
+---
+id: classic
+label: Classic
+name: Carajillo
+subtitle: Espresso with a measure of brandy, served small and hot, the coffee and the spirit kept in one cup.
+defaultDrinks: 1
+method: brewed
+dilutionClass: none
+glasswareRef: cortado-glass
+iceStyle: none
+servedOverIce: false
+bitterness: medium
+batchable: none
+batchNote: >-
+  Made to order in the small glass. The spirit is poured in with the shot, so the
+  cup is not kept standing.
+zeroProof: false
+difficulty: Easy
+tags:
+  category: [coffee]
+  origin: [iberia]
+  method: [brewed]
+names:
+  notToBeConfusedWith:
+    - name: Irish coffee
+      note: Whiskey, sugar and cream in a tall glass; the carajillo is an espresso with a brandy or rum, usually served small and without cream.
+brew:
+  method: espresso
+  doseRef: coffee
+  waterRef: water
+  waterTempC: 93
+  grind: fine
+  contactSec: 28
+  yieldMl: 36
+ingredients:
+  - id: coffee
+    ingredientRef: coffee-beans
+    formRef: roasted
+    amount: 18
+    unit: g
+    consumedFraction: 0.2
+    consumedFractionNote: >-
+      About a fifth of the dose dissolves into the shot and the rest stays in the
+      puck, the middle of the Specialty Coffee Association's published extraction
+      band.
+  - id: water
+    ingredientRef: water
+    formRef: standard
+    amount: 50
+    unit: ml
+  - id: spirit
+    ingredientRef: cognac
+    formRef: standard
+    amount: 30
+    unit: ml
+steps:
+  - { id: grind, durationSec: 45, type: active, phase: prep }
+  - { id: extract, durationSec: 28, type: active, phase: make }
+  - { id: add, durationSec: 10, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: add
+    text: >-
+      The brandy goes into the glass with the hot shot, so the drink is warm from the
+      first mouthful and the spirit is carried by the coffee's heat.
+  - kind: pitfall
+    text: >-
+      A carajillo left to stand loses its heat and most of the aroma of the spirit,
+      and the cup goes flat and sweet. It is drunk while it is hot.
+makeAhead:
+  aheadInstructions: >-
+    Nothing is made ahead. The shot is pulled and the spirit added as the glass is
+    served.
+  freezable: false
+---
+
+<Step id="grind">
+  Grind the <Qty ref="coffee"/> fine for the espresso machine.
+</Step>
+
+<Step id="extract">
+  Pull the <Qty ref="water"/> through the grounds at <Temp c={93}/> for
+  <Dur step="extract"/> straight into the small glass.
+</Step>
+
+<Step id="add">
+  Add the <Qty ref="spirit"/> to the hot shot and serve it at once, taking
+  <Dur step="add"/> to pour.
+</Step>

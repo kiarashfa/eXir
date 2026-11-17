@@ -1,0 +1,50 @@
+---
+id: classic
+label: Classic
+name: Somaek
+subtitle: Soju and lager poured together in a beer glass and mixed at the table, at the golden ratio of three to seven.
+defaultDrinks: 1
+method: built
+dilutionClass: none
+glasswareRef: pint
+iceStyle: none
+servedOverIce: false
+bitterness: none
+batchable: none
+difficulty: Easy
+tags:
+  category: [cocktail, soft-traditional]
+  origin: [korea]
+  method: [built]
+  occasion: [party]
+ingredients:
+  - id: soju
+    ingredientRef: soju
+    formRef: standard
+    amount: 30
+    unit: ml
+  - id: lager
+    ingredientRef: beer
+    formRef: lager
+    amount: 70
+    unit: ml
+steps:
+  - { id: pour, durationSec: 15, type: active, phase: make }
+  - { id: mix, durationSec: 10, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: mix
+    text: >-
+      The two are mixed in the glass rather than in a shaker, and the lager foams as the soju goes in. The foam is part of the drink, so it is stirred briefly and not poured off.
+  - kind: pitfall
+    text: >-
+      A glass of somaek left waiting goes flat and loses its foam, so it is mixed and drunk at once.
+---
+
+<Step id="pour">
+  Pour the <Qty ref="soju"/> of soju into a chilled beer glass, then pour in the <Qty ref="lager"/> of lager.
+</Step>
+
+<Step id="mix">
+  Stir once or twice with a chopstick or spoon for <Dur step="mix"/> to bring up the foam, and drink it at once.
+</Step>

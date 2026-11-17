@@ -1,0 +1,60 @@
+---
+id: classic
+label: Classic
+name: Carrot Juice
+subtitle: Pressed carrot juice, served cold and undiluted in a tall glass.
+defaultDrinks: 1
+method: pressed
+dilutionClass: none
+glasswareRef: highball
+iceStyle: none
+servedOverIce: false
+bitterness: none
+batchable: full
+zeroProof: true
+difficulty: Easy
+names:
+  notToBeConfusedWith:
+    - name: Carrot and Apple Juice
+      note: The blend Max Gerson's regimen called for, with apple added for sweetness. Carrot juice on this page is the carrot alone, with no apple or green juice.
+tags:
+  category: [juice-agua-fresca]
+  origin: [international]
+  method: [pressed]
+ingredients:
+  - id: carrot
+    ingredientRef: carrot
+    formRef: juice
+    amount: 300
+    unit: ml
+steps:
+  - { id: settle, durationSec: 300, type: passive, phase: rest }
+  - { id: skim, durationSec: 30, type: active, phase: prep }
+  - { id: pour, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: settle
+    text: >-
+      The juice is left to settle so the foam and the fine pulp separate, and the clear juice is poured off. Carrot juice from a juicer is cloudy and foams, and the settled liquid is the one served.
+  - kind: pitfall
+    text: >-
+      Carrot juice left standing separates into a layer of pulp at the bottom. Stir it before pouring if it has been kept, and use it within a day.
+makeAhead:
+  aheadInstructions: >-
+    Keeps chilled for a day; stir before pouring because the pulp settles.
+  batchKeepDays: 1
+  batchStorage: refrigerated and sealed
+  freezable: false
+---
+
+<Step id="settle">
+  Leave the <Qty ref="carrot"/> to settle for <Dur step="settle"/> so the foam rises and the pulp sinks.
+</Step>
+
+<Step id="skim">
+  Skim off the foam from the top and pour the clear juice off the pulp.
+</Step>
+
+<Step id="pour">
+  Pour into a chilled glass and serve at once.
+</Step>

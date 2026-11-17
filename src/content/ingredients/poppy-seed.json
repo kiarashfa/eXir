@@ -1,0 +1,22 @@
+{
+  "id": "poppy-seed",
+  "name": "Poppy Seed",
+  "kind": "ingredient",
+  "category": "spice",
+  "forms": [
+    {
+      "id": "whole",
+      "label": "Whole seed",
+      "proseName": "poppy seed",
+      "abvPercent": 0,
+      "sugarGPer100": 2.99,
+      "nutritionPer100g": { "kcal": 525, "carbohydrateG": 28.13, "sugarsG": 2.99, "fibreG": 19.5, "sodiumMg": 26 },
+      "animalOrigin": "none",
+      "allergenTags": [],
+      "containsCaffeine": false,
+      "sourceDataset": "USDA FoodData Central (SR Legacy)",
+      "sourceId": "171330",
+      "sourceNote": "Spices, poppy seed. Public domain. No density is given: where it is used the seed is ground and strained out of the drink, so it adds no volume. The record's bulk figure from a teaspoon is a packing density and is not adopted."
+    }
+  ]
+}

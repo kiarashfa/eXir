@@ -1,0 +1,74 @@
+---
+id: classic
+label: Classic
+name: Malted Milkshake
+subtitle: Vanilla ice cream and malt powder blended with milk until thick enough to pour through a straw.
+defaultDrinks: 1
+method: blended
+dilutionClass: blended-with-ice
+glasswareRef: milkshake-glass
+iceStyle: none
+servedOverIce: false
+bitterness: none
+batchable: none
+zeroProof: true
+family: blended-frozen
+familyRole: descendant
+derivedFrom: milkshake
+difficulty: Easy
+tags:
+  category: [smoothie-shake]
+  origin: [united-states]
+  method: [blended]
+names:
+  notToBeConfusedWith:
+    - name: Milkshake
+      note: >-
+        Ice cream and milk with flavouring. The malted version adds malt powder,
+        which is where the malt shop took its name.
+ingredients:
+  - id: ice-cream
+    ingredientRef: ice-cream
+    formRef: vanilla
+    amount: 200
+    unit: g
+  - id: milk
+    ingredientRef: milk
+    formRef: whole
+    amount: 90
+    unit: ml
+  - id: malt
+    ingredientRef: malt-powder
+    formRef: dry
+    amount: 15
+    unit: g
+steps:
+  - { id: build, durationSec: 20, type: active, phase: make }
+  - { id: blend, durationSec: 25, type: active, phase: make }
+  - { id: pour, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: build
+    text: >-
+      The malt powder goes in with the ice cream, not on top of the milk. A powder
+      left floating stays in dry lumps until the blade reaches it, and it
+      dissolves into the milk at once when it goes in with the cream.
+  - kind: pitfall
+    text: >-
+      Ice cream left to soften before it goes in blends smooth but comes back thin,
+      because it has lost the air and structure that made it a solid.
+---
+
+<Step id="build">
+  Add the <Qty ref="milk"/> to the blender jug first, then the
+  <Qty ref="ice-cream"/> straight from the freezer and the <Qty ref="malt"/>.
+</Step>
+
+<Step id="blend">
+  Blend for <Dur step="blend"/>, just long enough for the ice cream to break down
+  into an even, thick shake with no lumps of powder left.
+</Step>
+
+<Step id="pour">
+  Pour into a chilled milkshake glass.
+</Step>

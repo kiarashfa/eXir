@@ -1,0 +1,75 @@
+---
+id: classic
+label: Classic
+name: Death in the Afternoon
+subtitle: Absinthe and syrup in a flute, topped with cold sparkling wine until it turns milky, and finished with a lime zest.
+defaultDrinks: 1
+method: built
+dilutionClass: none
+glasswareRef: flute
+iceStyle: none
+servedOverIce: false
+bitterness: low
+batchable: none
+difficulty: Easy
+tags:
+  category: [cocktail]
+  origin: [france]
+  method: [built]
+  occasion: [aperitivo]
+ingredients:
+  - id: absinthe
+    ingredientRef: absinthe
+    formRef: standard
+    amount: 10
+    unit: ml
+    consumedFraction: 1
+  - id: syrup
+    ingredientRef: rich-simple-syrup
+    formRef: standard
+    amount: 5
+    unit: ml
+  - id: champagne
+    ingredientRef: sparkling-wine
+    formRef: champagne
+    amount: 135
+    unit: ml
+  - id: zest
+    ingredientRef: lime
+    formRef: standard
+    amount: 5
+    unit: g
+    garnish: true
+    consumedFraction: 0
+    consumedFractionNote: >-
+      The zest is expressed over the surface and discarded. Only its oil reaches the drink, and it is not stirred in.
+steps:
+  - { id: zest, durationSec: 20, type: active, phase: prep }
+  - { id: pour, durationSec: 15, type: active, phase: make }
+  - { id: top, durationSec: 20, type: active, phase: make }
+  - { id: express, durationSec: 5, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: top
+    text: >-
+      The Champagne is poured in last and left unstirred, because the milkiness is the point of the drink. It comes from the absinthe's anise oils coming out of solution as the wine dilutes the spirit, so the cloud forms in the glass rather than being made by stirring.
+  - kind: pitfall
+    text: >-
+      Champagne lost its bead once opened, so the drink is poured to order. A glass topped too early goes flat before it is milky.
+---
+
+<Step id="zest">
+  Cut a strip of zest from the <Qty ref="zest"/> lime, leaving the pith on the fruit.
+</Step>
+
+<Step id="pour">
+  Pour the <Qty ref="absinthe"/> and the <Qty ref="syrup"/> into a chilled flute and stir them briefly.
+</Step>
+
+<Step id="top">
+  Top with the <Qty ref="champagne"/>, poured cold, and leave it unstirred until the milkiness settles.
+</Step>
+
+<Step id="express">
+  Express the zest over the surface and drop it in or discard it.
+</Step>

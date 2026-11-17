@@ -1,0 +1,98 @@
+---
+id: classic
+label: Classic
+name: Cold Brew Tea
+subtitle: Green leaf steeped slowly in cold water in the refrigerator, then poured over ice.
+defaultDrinks: 4
+method: steeped
+dilutionClass: built-over-ice
+glasswareRef: mason-jar
+iceStyle: cubed
+servedOverIce: true
+bitterness: low
+batchable: none
+batchNote: >-
+  The steep is a batch by nature, and each glass is one fourth of the jug. The
+  tea is poured over ice only at the glass, so the ice is not in the jug.
+zeroProof: true
+difficulty: Easy
+family: steeped-infusion
+tags:
+  category: [tea]
+  method: [steeped]
+names:
+  alsoKnownAs:
+    - name: Mizudashi
+      region: Japan
+      note: The Japanese term for tea brewed slowly in cold water, applied to green tea in particular.
+  notToBeConfusedWith:
+    - name: Iced tea
+      note: Tea brewed hot and cooled; cold brew is never heated at any stage, which is what gives it its softer, less astringent cup.
+brew:
+  method: cold-brew
+  doseRef: tea
+  waterRef: water
+  waterTempC: 4
+  contactSec: 21600
+  yieldMl: 900
+ingredients:
+  - id: tea
+    ingredientRef: green-tea
+    formRef: standard
+    amount: 10
+    unit: g
+    consumedFraction: 0
+    consumedFractionNote: >-
+      The leaf is strained out of the jug after the steep and goes with the
+      strainer, so none of it is drunk.
+  - id: water
+    ingredientRef: water
+    formRef: standard
+    amount: 1000
+    unit: ml
+steps:
+  - { id: build, durationSec: 30, type: active, phase: prep }
+  - { id: steep, durationSec: 21600, type: passive, phase: rest }
+  - { id: strain, durationSec: 60, type: active, phase: make }
+  - { id: serve, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: steep
+    text: >-
+      Cold water draws the tea slowly and leaves out the bitter tannins that a hot
+      steep pulls at once, so the long steep is what gives the cup its sweetness.
+      Taking the jug out of the refrigerator before the time is up stops the
+      extraction early, and the tea is weaker and thinner for it.
+  - kind: pitfall
+    text: >-
+      Steeping well past the stated time keeps drawing from the same leaf. The cup
+      goes grassy and flat rather than stronger, which is why the leaf is strained
+      out at the end of the steep and not left in.
+makeAhead:
+  aheadInstructions: >-
+    The tea is made ahead in a sealed jug and refrigerated. Strain it before it
+    goes into the glass, since the leaf keeps extracting while it stands.
+  batchKeepDays: 2
+  batchStorage: strained and refrigerated, sealed
+  freezable: false
+---
+
+<Step id="build">
+  Put the <Qty ref="tea"/> into the <Qty ref="water"/> in a sealed jug, at the
+  temperature of a refrigerator.
+</Step>
+
+<Step id="steep">
+  Leave the jug in the refrigerator for <Dur step="steep"/>, which is most of a
+  day, so the leaf draws slowly.
+</Step>
+
+<Step id="strain">
+  Strain the tea into a clean jug, discarding the leaf, and take <Dur step="strain"/>
+  over the strainer.
+</Step>
+
+<Step id="serve">
+  Pour the tea over cubed ice in a tall glass, taking <Dur step="serve"/> for each
+  one, and serve at once.
+</Step>

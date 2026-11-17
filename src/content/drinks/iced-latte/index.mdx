@@ -1,0 +1,92 @@
+---
+id: classic
+label: Classic
+name: Iced Latte
+subtitle: A shot of espresso poured over ice and topped with cold milk, served tall and cool.
+defaultDrinks: 1
+method: built-over-ice
+dilutionClass: built-over-ice
+glasswareRef: collins
+iceStyle: cubed
+servedOverIce: true
+bitterness: low
+batchable: none
+batchNote: >-
+  The shot is pulled onto the ice and the milk poured over it, so each glass is made to
+  order. The espresso loses its edge quickly once it sits on the melt.
+zeroProof: true
+difficulty: Easy
+tags:
+  category: [coffee]
+  method: [built-over-ice]
+names:
+  notToBeConfusedWith:
+    - name: Caffè latte
+      note: The hot version, with steamed milk and a thin foam; the iced latte is cold milk poured over espresso and ice.
+    - name: Iced coffee
+      note: Brewed coffee chilled over ice, often with a sweetener; the iced latte is an espresso drink with milk added.
+brew:
+  method: espresso
+  doseRef: coffee
+  waterRef: water
+  waterTempC: 93
+  grind: fine
+  contactSec: 28
+  yieldMl: 36
+ingredients:
+  - id: coffee
+    ingredientRef: coffee-beans
+    formRef: roasted
+    amount: 18
+    unit: g
+    consumedFraction: 0.2
+    consumedFractionNote: >-
+      About a fifth of the dose dissolves into the shot and the rest stays in the
+      puck, the middle of the Specialty Coffee Association's published extraction
+      band.
+  - id: water
+    ingredientRef: water
+    formRef: standard
+    amount: 50
+    unit: ml
+  - id: milk
+    ingredientRef: milk
+    formRef: whole
+    amount: 150
+    unit: ml
+steps:
+  - { id: grind, durationSec: 45, type: active, phase: prep }
+  - { id: extract, durationSec: 28, type: active, phase: make }
+  - { id: pour, durationSec: 20, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: extract
+    text: >-
+      The shot goes onto the ice rather than into a warm cup, so the espresso is chilled
+      at once and the milk does not curdle against heat. The milk is poured last, so it
+      sits over the coffee and the glass shows its layers before it is stirred.
+  - kind: pitfall
+    text: >-
+      Cold milk poured straight from the fridge over a shot that is still hot is what
+      keeps the cup from going flat, but a shot left standing on the ice too long
+      dilutes into the milk and turns it thin.
+makeAhead:
+  aheadInstructions: >-
+    Nothing is made ahead. The shot is pulled onto the ice and the milk added as the
+    glass is served.
+  freezable: false
+---
+
+<Step id="grind">
+  Grind the <Qty ref="coffee"/> fine for the espresso machine.
+</Step>
+
+<Step id="extract">
+  Pull the <Qty ref="water"/> through the grounds at <Temp c={93}/> for
+  <Dur step="extract"/>, straight onto the cubed ice in a tall glass.
+</Step>
+
+<Step id="pour">
+  Pour the <Qty ref="milk"/>, cold, over the ice and the shot, taking <Dur step="pour"/>,
+  and stir once before drinking.
+</Step>

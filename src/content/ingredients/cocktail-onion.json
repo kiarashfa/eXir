@@ -1,0 +1,30 @@
+{
+  "id": "cocktail-onion",
+  "name": "Cocktail Onion",
+  "kind": "ingredient",
+  "category": "vegetable",
+  "pantryStaple": false,
+  "names": {
+    "searchOnly": ["pickled onion", "silverskin onion", "pearl onion", "gibson onion"]
+  },
+  "forms": [
+    {
+      "id": "pickled",
+      "label": "Pickled, in brine",
+      "proseName": "cocktail onion",
+      "per100Basis": "g",
+      "abvPercent": 0,
+      "sugarGPer100": 3.33,
+      "nutritionPer100g": {
+        "kcal": 17,
+        "sugarsG": 3.33
+      },
+      "animalOrigin": "none",
+      "allergenTags": ["sulphites"],
+      "containsCaffeine": false,
+      "sourceDataset": "Open Food Facts (branded record)",
+      "sourceId": "0073214001071",
+      "sourceNote": "Imported cocktail onions, G L Mezzetta Inc., taken as the reference product. Its listed ingredients are onions, water, distilled vinegar, sea salt and sodium bisulfite added as a colour stabilizer, so the sulphites tag is declared from the label and the animal origin is none. Sugar and energy are the record's own per-100 g figures at 3.33 g and 17 kcal. Other cocktail-onion records on Open Food Facts disagree with this sugar figure by a wide margin, so it is the least certain number here. No acid figure is carried, because the vinegar content is not stated on the record. The onion is a solid, not a poured liquid, so no density is given."
+    }
+  ]
+}

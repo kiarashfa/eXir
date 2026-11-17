@@ -1,0 +1,38 @@
+{
+  "id": "lemon-sorbet",
+  "name": "Lemon Sorbet",
+  "kind": "ingredient",
+  "category": "frozen",
+  "pantryStaple": false,
+  "names": {
+    "searchOnly": ["lemon sherbet", "limone sorbet", "sorbetto al limone"]
+  },
+  "forms": [
+    {
+      "id": "standard",
+      "label": "Lemon sorbet",
+      "proseName": "lemon sorbet",
+      "abvPercent": 0,
+      "densityGPerMl": 1.05,
+      "densitySource": "estimated",
+      "sugarGPer100": 25.8,
+      "acidPercent": 0,
+      "nutritionPer100g": {
+        "kcal": 110,
+        "carbohydrateG": 27.1,
+        "sugarsG": 25.8,
+        "proteinG": 0.79,
+        "fatG": 0.05,
+        "saturatedFatG": 0,
+        "fibreG": 0.5,
+        "sodiumMg": 13
+      },
+      "animalOrigin": "none",
+      "allergenTags": [],
+      "containsCaffeine": false,
+      "sourceDataset": "USDA FoodData Central (Survey (FNDDS)) for the sorbet figures; density from the sweet-juice class",
+      "sourceId": "2709314",
+      "sourceNote": "The nutrition and sugar are the USDA FNDDS record for sorbet (2709314), which is not flavour-specific. It stands in for a lemon sorbet because no lemon-flavoured USDA record was found, so the figures are a generic sorbet's and a lemon sorbet may differ by a few grams of sugar. Sorbet is a frozen mass rather than a poured liquid, so there is no measured density; the sweet-fruit-juice class (1.05 g/ml) is used as the nearest estimate and marked estimated. The record has no alcohol and no acid figure, because USDA does not report titratable acidity for it."
+    }
+  ]
+}

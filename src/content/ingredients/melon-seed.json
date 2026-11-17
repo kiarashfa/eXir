@@ -1,0 +1,25 @@
+{
+  "id": "melon-seed",
+  "name": "Melon Seed",
+  "kind": "ingredient",
+  "category": "nut",
+  "names": {
+    "searchOnly": ["watermelon seed", "char magaz", "magaz"]
+  },
+  "forms": [
+    {
+      "id": "dried",
+      "label": "Dried kernels",
+      "proseName": "dried melon seed kernels",
+      "abvPercent": 0,
+      "sugarGPer100": 0,
+      "nutritionPer100g": { "kcal": 557, "carbohydrateG": 15.31, "sodiumMg": 99 },
+      "animalOrigin": "none",
+      "allergenTags": [],
+      "containsCaffeine": false,
+      "sourceDataset": "USDA FoodData Central (SR Legacy)",
+      "sourceId": "169407",
+      "sourceNote": "Seeds, watermelon seed kernels, dried. Public domain. No density is given: the kernels are ground into the milk and strained out in the drink that uses them, so they add no volume. The record's cup figure is a packing density and is not adopted."
+    }
+  ]
+}

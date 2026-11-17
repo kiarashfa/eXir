@@ -1,0 +1,103 @@
+---
+id: classic
+label: Classic
+name: Mugicha
+subtitle: The Japanese version of roasted barley tea, brewed plain and served cold through the summer.
+defaultDrinks: 4
+method: boiled
+dilutionClass: none
+glasswareRef: mug
+iceStyle: none
+servedOverIce: false
+bitterness: low
+batchable: none
+batchNote: >-
+  Boiled as a pot and cooled, so a batch by nature. The tea is at its clearest
+  within a day of being made, and the pot is poured into servings rather than
+  kept hot.
+zeroProof: true
+difficulty: Easy
+family: steeped-infusion
+tags:
+  category: [tea]
+  origin: [japan]
+  method: [steeped]
+names:
+  alsoKnownAs:
+    - name: Barley tea
+      region: Japan
+      note: The name the drink is sold under in Japanese shops and in most English labels.
+  searchOnly:
+    - mugi cha
+    - roasted barley tea
+  notToBeConfusedWith:
+    - name: Boricha
+      note: The Korean roasted barley tea, usually blended with roasted corn and served hot as often as cold.
+brew:
+  method: steep
+  doseRef: barley
+  waterRef: water
+  waterTempC: 100
+  contactSec: 600
+  yieldMl: 800
+ingredients:
+  - id: barley
+    ingredientRef: barley
+    formRef: roasted
+    amount: 30
+    unit: g
+    consumedFraction: 0
+    consumedFractionNote: >-
+      The roasted grain is boiled in the water and strained out at the end, so
+      nothing of it is drunk and it goes with the strainer.
+  - id: water
+    ingredientRef: water
+    formRef: standard
+    amount: 1000
+    unit: ml
+steps:
+  - { id: boil, durationSec: 600, type: active, phase: make }
+  - { id: rest, durationSec: 300, type: passive, phase: rest }
+  - { id: strain, durationSec: 15, type: active, phase: make }
+  - { id: chill, durationSec: 1800, type: passive, phase: rest }
+notes:
+  - kind: technique
+    stepRef: rest
+    text: >-
+      The pot is taken off the heat and left to stand before the grain comes
+      out, so the tea carries on drawing the roast gently rather than being
+      boiled further. A tea strained straight off the boil is darker and more
+      bitter at the back of the palate.
+  - kind: pitfall
+    text: >-
+      A pot left on the hob to reduce darkens into something close to coffee and
+      loses the clean, toasted note that makes mugicha refreshing. Strain it and
+      cool it as soon as the rest is over.
+makeAhead:
+  aheadInstructions: >-
+    Made once and chilled, the tea keeps in a sealed jug in the refrigerator for
+    a day or two. Brew it fresh if the jug has stood with the grain in it.
+  batchKeepDays: 2
+  batchStorage: strained, cooled and refrigerated, sealed
+  freezable: false
+---
+
+<Step id="boil">
+  Bring the <Qty ref="water"/> to the boil in a pot, add the <Qty ref="barley"/>
+  and keep it simmering for <Dur step="boil"/>.
+</Step>
+
+<Step id="rest">
+  Turn off the heat and leave the pot to stand for <Dur step="rest"/> with the
+  grain still in it.
+</Step>
+
+<Step id="strain">
+  Strain the tea through a sieve into a jug and discard the grain, taking
+  <Dur step="strain"/> over it so the tea drains rather than being pressed.
+</Step>
+
+<Step id="chill">
+  Cool the tea for <Dur step="chill"/> and serve it cold in a glass, the way it
+  is drunk through the Japanese summer, or pour it hot in winter.
+</Step>

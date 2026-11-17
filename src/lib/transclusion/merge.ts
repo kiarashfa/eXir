@@ -94,11 +94,20 @@ export function mergeContributions(contributions: LineContribution[]): MergeResu
     // A group of one is left exactly as authored. Most drinks transclude
     // nothing, and rewriting their refs would churn every id on the page to
     // solve a collision that cannot happen.
-    if (group.length === 1) {
-      lines.push(first.line);
-      refMap.set(refKey(first.sourceKey, first.line.id), first.line.id);
-      for (const p of first.line.portions ?? []) {
-        refMap.set(refKey(first.sourceKey, p.id), p.id);
+    //
+    // So is a group whose lines all come from ONE source. An author who wrote
+    // two lines of water wrote them apart on purpose: a brew's water and the
+    // cold top-up after it, or a line that joins after the dilution. Merging
+    // them handed the brew block the sum as its water and dropped the top-up
+    // from the final volume, silently. The merge exists to fold a Component
+    // into its parent, not to second-guess the parent.
+    if (group.length === 1 || group.every((c) => c.sourceKey === first.sourceKey)) {
+      for (const c of group) {
+        lines.push(c.line);
+        refMap.set(refKey(c.sourceKey, c.line.id), c.line.id);
+        for (const p of c.line.portions ?? []) {
+          refMap.set(refKey(c.sourceKey, p.id), p.id);
+        }
       }
       continue;
     }
