@@ -22,7 +22,11 @@ export default {
       weight: 400,
       tracking: -1,
       files: [
-        { path: fontsource('bodoni-moda', 'bodoni-moda-latin-400-italic.woff'), weight: 400, style: 'italic' },
+        {
+          path: fontsource('bodoni-moda', 'bodoni-moda-latin-400-italic.woff'),
+          weight: 400,
+          style: 'italic',
+        },
         { path: fontsource('bodoni-moda', 'bodoni-moda-latin-600-normal.woff'), weight: 600 },
       ],
     },

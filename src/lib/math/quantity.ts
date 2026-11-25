@@ -111,5 +111,4 @@ export function formatCountUnit(
 }
 
 /** A percentage as it appears beside an ingredient: "40% ABV". */
-export const formatAbv = (abvPercent: number): string =>
-  `${roundBase(abvPercent)}% ABV`;
+export const formatAbv = (abvPercent: number): string => `${roundBase(abvPercent)}% ABV`;

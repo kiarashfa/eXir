@@ -113,7 +113,7 @@ function batches(remaining: Row[], size: number, families: Set<string>): Row[][]
     let count = Math.max(1, first.versions);
 
     // Only from the same tier and family, and only what still fits.
-    for (let i = 0; i < pool.length && count < size; ) {
+    for (let i = 0; i < pool.length && count < size;) {
       const row = pool[i]!;
       if (row.tier !== first.tier || row.family !== first.family) break;
       if (count + Math.max(1, row.versions) > size) {
@@ -129,8 +129,7 @@ function batches(remaining: Row[], size: number, families: Set<string>): Row[][]
   return out;
 }
 
-const recipes = (batch: Row[]): number =>
-  batch.reduce((n, r) => n + Math.max(1, r.versions), 0);
+const recipes = (batch: Row[]): number => batch.reduce((n, r) => n + Math.max(1, r.versions), 0);
 
 function describe(batch: Row[], families: Set<string>): string[] {
   const lines: string[] = [];

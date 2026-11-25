@@ -45,8 +45,7 @@ export interface BalanceInput {
   abvRange?: [number, number];
 }
 
-const clampFill = (ratio: number): number =>
-  Math.max(EMPTY_FILL, Math.min(100, ratio * 100));
+const clampFill = (ratio: number): number => Math.max(EMPTY_FILL, Math.min(100, ratio * 100));
 
 /** `sugarG / (finalVolumeMl / 1000)` — the comparable figure the bar reads. */
 export const sugarPerLitre = (sugarG: number, finalVolumeMl: number): number =>
@@ -61,7 +60,9 @@ export function computeBalance(input: BalanceInput): Bar[] {
     input;
   // A ferment's alcohol is in none of its ingredient lines, so the computed
   // figure is 0% beside prose that says 6-9%. The bar shows the declared range.
-  const strongValue = abvRange ? Math.max(finalAbvPercent, (abvRange[0] + abvRange[1]) / 2) : finalAbvPercent;
+  const strongValue = abvRange
+    ? Math.max(finalAbvPercent, (abvRange[0] + abvRange[1]) / 2)
+    : finalAbvPercent;
   const strongDisplay = abvRange
     ? `${abvRange[0]}–${abvRange[1]}${SCALES.strong.unit}`
     : `${finalAbvPercent.toFixed(1)}${SCALES.strong.unit}`;

@@ -12,10 +12,17 @@ import MyBar from '../components/bar/MyBar.svelte';
 import BaseLayout from '../layouts/BaseLayout.astro';
 ---
 
-<BaseLayout title="My Bar · eXir" description="Tell eXir what is on your shelf and it will tell you what you can make." noindex current="my-bar">
+<BaseLayout
+  title="My Bar · eXir"
+  description="Tell eXir what is on your shelf and it will tell you what you can make."
+  noindex
+  current="my-bar"
+>
   <section class="wrap page-head">
     <h1>My Bar</h1>
-    <p class="lede">What you can make from what you already have, and which single bottle would unlock the most.</p>
+    <p class="lede">
+      What you can make from what you already have, and which single bottle would unlock the most.
+    </p>
   </section>
 
   {/* The island renders nothing until it hydrates, so its slot is zero-high
@@ -30,7 +37,9 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       the area is not blank while the module arrives, and the island removes it
       on mount. */}
   <div class="tool-shell">
-    <p class="wrap aside" data-tool-placeholder>Reading your shelf…</p>
+    <p class="wrap aside" data-tool-placeholder>
+      Reading your shelf…
+    </p>
     <MyBar client:only="svelte" />
   </div>
 
@@ -38,17 +47,17 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     <div class="card glass note-card">
       <h2 class="card-title">What this remembers</h2>
       <p>
-        Nothing on this page leaves your browser. There are no accounts here and nothing to sign
-        in to, which also means what you save lives in one browser on one device and the site
-        cannot move it for you.
+        Nothing on this page leaves your browser. There are no accounts here and nothing to sign in
+        to, which also means what you save lives in one browser on one device and the site cannot
+        move it for you.
       </p>
     </div>
     <div class="card glass note-card">
       <h2 class="card-title">What is not counted</h2>
       <p>
-        Pantry staples such as sugar, water, salt and a lemon are assumed rather than matched, so they
-        are not on the list above and never count against a drink. Garnishes never block a match
-        either: nobody is stopped from making a Negroni by having no orange.
+        Pantry staples such as sugar, water, salt and a lemon are assumed rather than matched, so
+        they are not on the list above and never count against a drink. Garnishes never block a
+        match either: nobody is stopped from making a Negroni by having no orange.
       </p>
     </div>
   </div>

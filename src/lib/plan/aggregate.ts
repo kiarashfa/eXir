@@ -200,7 +200,9 @@ export function buildShoppingList(
     };
 
     for (const line of resolved.version.lines) {
-      route(line.ingredientRef, line.form, line.amount * scale, line.unit, line.garnish, 0, [provenance]);
+      route(line.ingredientRef, line.form, line.amount * scale, line.unit, line.garnish, 0, [
+        provenance,
+      ]);
     }
 
     // The water a batch needs is a shopping line in the same sense the rest
@@ -208,9 +210,15 @@ export function buildShoppingList(
     // harsh next to the same drink made one at a time. Stated per drink like
     // every other line, so it scales with the count rather than the yield.
     if (resolved.service === 'batch' && resolved.version.dilutionMlPerDrink > 0) {
-      route('water', 'standard', resolved.version.dilutionMlPerDrink * resolved.item.drinks, 'ml', false, 0, [
-        provenance,
-      ]);
+      route(
+        'water',
+        'standard',
+        resolved.version.dilutionMlPerDrink * resolved.item.drinks,
+        'ml',
+        false,
+        0,
+        [provenance],
+      );
     }
   }
 
@@ -272,7 +280,15 @@ export function buildShoppingList(
     // the same time. Doing it per reference is what buys the sugar twice.
     const via = pooled.provenances.map((p) => ({ ...p, via: [...p.via, ingredient.name] }));
     for (const sub of ingredient.lines!) {
-      route(sub.ingredientRef, sub.formRef, sub.amount * batches, sub.unit, sub.garnish, pooled.depth + 1, via);
+      route(
+        sub.ingredientRef,
+        sub.formRef,
+        sub.amount * batches,
+        sub.unit,
+        sub.garnish,
+        pooled.depth + 1,
+        via,
+      );
     }
   }
 

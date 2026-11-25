@@ -66,15 +66,7 @@ export interface NutritionPer100 {
  * defect.
  */
 export type AnimalOrigin =
-  | 'none'
-  | 'varies'
-  | 'dairy'
-  | 'egg'
-  | 'honey'
-  | 'fish'
-  | 'shellfish'
-  | 'insect'
-  | 'other-animal';
+  'none' | 'varies' | 'dairy' | 'egg' | 'honey' | 'fish' | 'shellfish' | 'insect' | 'other-animal';
 
 /** The union of the US and EU declarable lists, fixed before content authoring. */
 export type Allergen =
@@ -94,12 +86,7 @@ export type Allergen =
   | 'sulphites';
 
 export type Diet =
-  | 'vegan'
-  | 'vegetarian'
-  | 'dairy-free'
-  | 'gluten-free'
-  | 'nut-free'
-  | 'caffeine-free';
+  'vegan' | 'vegetarian' | 'dairy-free' | 'gluten-free' | 'nut-free' | 'caffeine-free';
 
 export type BaseSpirit =
   | 'gin'
@@ -282,13 +269,7 @@ export interface Step {
 // ---------------------------------------------------------------------------
 
 export type BrewMethod =
-  | 'pour-over'
-  | 'immersion'
-  | 'espresso'
-  | 'moka'
-  | 'cold-brew'
-  | 'steep'
-  | 'gongfu';
+  'pour-over' | 'immersion' | 'espresso' | 'moka' | 'cold-brew' | 'steep' | 'gongfu';
 
 export interface Infusion {
   n: number;

@@ -33,7 +33,17 @@ interface Props {
   sizes?: string;
 }
 
-const { src, alt, width, height, attribution, square = false, priority = false, srcset, sizes } = Astro.props;
+const {
+  src,
+  alt,
+  width,
+  height,
+  attribution,
+  square = false,
+  priority = false,
+  srcset,
+  sizes,
+} = Astro.props;
 ---
 
 <figure class={square ? 'hero-figure hero-figure--square' : 'hero-figure'}>

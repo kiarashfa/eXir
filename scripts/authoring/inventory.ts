@@ -66,7 +66,10 @@ async function mdxHeads(dir: string): Promise<Array<Record<string, string>>> {
 }
 
 async function main(): Promise<void> {
-  const only = process.argv.slice(2).filter((a) => a.startsWith('--')).map((a) => a.slice(2));
+  const only = process.argv
+    .slice(2)
+    .filter((a) => a.startsWith('--'))
+    .map((a) => a.slice(2));
   const want = (name: string): boolean => only.length === 0 || only.includes(name);
 
   if (want('ingredients')) {
@@ -138,8 +141,14 @@ async function main(): Promise<void> {
     );
 
     const missing: Array<[string, string[]]> = [
-      ['drink', drinkDirs.filter((d) => d.isDirectory() && !has('drink', d.name)).map((d) => d.name)],
-      ['ingredient', ingredients.map((i) => String(i['id'])).filter((id) => !has('ingredient', id))],
+      [
+        'drink',
+        drinkDirs.filter((d) => d.isDirectory() && !has('drink', d.name)).map((d) => d.name),
+      ],
+      [
+        'ingredient',
+        ingredients.map((i) => String(i['id'])).filter((id) => !has('ingredient', id)),
+      ],
       [
         'preparation',
         preps.map((p) => String(p['id'] ?? '')).filter((id) => id && !has('preparation', id)),

@@ -39,7 +39,11 @@ export interface ParsedFile<T> {
   body: string;
 }
 
-export function parseFrontmatter<T>(raw: string, file: string, issues: LoadIssue[]): ParsedFile<T> | null {
+export function parseFrontmatter<T>(
+  raw: string,
+  file: string,
+  issues: LoadIssue[],
+): ParsedFile<T> | null {
   const match = raw.match(FRONTMATTER);
   if (!match) {
     issues.push({

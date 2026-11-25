@@ -42,13 +42,22 @@ const label = humanise(id);
   <section class="wrap page-head" data-pagefind-ignore>
     <nav class="breadcrumb" aria-label="Breadcrumb">
       <ol>
-        <li><a href={`${base}/`}>Drinks</a></li>
-        <li><a href={`${base}/spirits/`}>Spirits</a></li>
-        <li><span aria-current="page">{label}</span></li>
+        <li>
+          <a href={`${base}/`}>Drinks</a>
+        </li>
+        <li>
+          <a href={`${base}/spirits/`}>Spirits</a>
+        </li>
+        <li>
+          <span aria-current="page">{label}</span>
+        </li>
       </ol>
     </nav>
     <h1>{label}</h1>
-    <p class="lede">The base spirit is derived from the ingredient list and ranked by how much alcohol each contributes. Nobody tags it, so nobody can forget to.</p>
+    <p class="lede">
+      The base spirit is derived from the ingredient list and ranked by how much alcohol each
+      contributes. Nobody tags it, so nobody can forget to.
+    </p>
   </section>
 
   <Catalogue entries={entries} />

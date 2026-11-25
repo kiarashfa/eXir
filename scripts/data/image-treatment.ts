@@ -243,11 +243,7 @@ export async function triageSheet(tiles: Buffer[], edge = 200): Promise<Buffer> 
     .toBuffer();
 }
 
-export async function contactSheet(
-  before: Buffer,
-  after: Buffer,
-  width = 640,
-): Promise<Buffer> {
+export async function contactSheet(before: Buffer, after: Buffer, width = 640): Promise<Buffer> {
   const half = Math.round(width / 2);
   const height = Math.round(half * 1.25);
   const resize = (b: Buffer): Promise<Buffer> =>

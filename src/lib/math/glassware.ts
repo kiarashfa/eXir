@@ -60,7 +60,9 @@ export const iceStyleOf = (version: DrinkVersion): string =>
 // "Poured" here is the final volume less its melt rather than the composition's
 // poured volume, because the two differ on a brewed drink: its dose and brew
 // water are in the composition, and only the yield reaches the glass.
-const liquidToHold = (spec: Pick<DrinkSpec, 'finalVolumeMl' | 'dilution' | 'composition'>): number =>
+const liquidToHold = (
+  spec: Pick<DrinkSpec, 'finalVolumeMl' | 'dilution' | 'composition'>,
+): number =>
   spec.dilution.risesOverTime ? spec.finalVolumeMl - spec.dilution.dilutionMl : spec.finalVolumeMl;
 
 /**

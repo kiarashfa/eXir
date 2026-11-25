@@ -123,7 +123,8 @@ function tokensIn(css: string, selector: RegExp): Map<string, string> {
 
 async function main(): Promise<void> {
   const args = parseArgs(process.argv.slice(2));
-  const file = typeof args.get('css') === 'string' ? (args.get('css') as string) : 'src/styles/global.css';
+  const file =
+    typeof args.get('css') === 'string' ? (args.get('css') as string) : 'src/styles/global.css';
   const css = await readFile(file, 'utf8');
 
   // Dark is the base palette on :root; light redefines the same names.
@@ -160,7 +161,11 @@ async function main(): Promise<void> {
       for (const fg of group) {
         const fgColour = parseHex(tokens.get(fg) ?? '');
         if (!fgColour) {
-          report.error('contrast', `${themeName} --${fg}`, 'is not an opaque colour, so it cannot be measured');
+          report.error(
+            'contrast',
+            `${themeName} --${fg}`,
+            'is not an opaque colour, so it cannot be measured',
+          );
           continue;
         }
 
@@ -182,7 +187,11 @@ async function main(): Promise<void> {
           }
         }
         const label =
-          min > 0 ? '' : (LOGOTYPE as readonly string[]).includes(fg) ? ' (logotype)' : ' (decorative)';
+          min > 0
+            ? ''
+            : (LOGOTYPE as readonly string[]).includes(fg)
+              ? ' (logotype)'
+              : ' (decorative)';
         measured.push(`    --${fg.padEnd(13)} ${ratios.join('   ')}${label}`);
       }
     }

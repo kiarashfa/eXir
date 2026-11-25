@@ -48,12 +48,14 @@ const routes = builtRoutes().filter((r) => WAYS_OUT.includes(r.path));
     <p class="notfound-quip">{quip}</p>
 
     <nav class="notfound-ways" aria-label="Ways out">
-      {routes.map((route) => <a href={`${base}${route.path}`}>{route.label}</a>)}
+      {routes.map((route) => (
+        <a href={`${base}${route.path}`}>{route.label}</a>
+      ))}
     </nav>
 
     <p class="notfound-note">
-      Or search: the button in the header reaches misspellings and regional names as
-      well as titles, which is very likely what brought you here.
+      Or search: the button in the header reaches misspellings and regional names as well as titles,
+      which is very likely what brought you here.
     </p>
   </div>
 </BaseLayout>

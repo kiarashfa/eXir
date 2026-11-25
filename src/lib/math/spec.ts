@@ -272,11 +272,7 @@ export function computeDrinkSpec(version: DrinkVersion, lines: ResolvedLine[]): 
       `Computes at ${alcohol.finalAbvPercent.toFixed(1)}% ABV, above the 45% bound, and is not flagged highProof.`,
     );
   }
-  if (
-    alcohol.finalAbvPercent < 0.5 &&
-    alcohol.finalAbvPercent > 0 &&
-    !version.zeroProof
-  ) {
+  if (alcohol.finalAbvPercent < 0.5 && alcohol.finalAbvPercent > 0 && !version.zeroProof) {
     warnings.push(
       `Computes at ${alcohol.finalAbvPercent.toFixed(2)}% ABV, below the 0.5% bound, and is not flagged zeroProof.`,
     );
@@ -393,11 +389,7 @@ const WATER_INGREDIENT: Ingredient = {
  * the same drink made one at a time — the quantity is not a rule of thumb, it
  * is the dilution figure from the spec panel in millilitres.
  */
-export function computeBatch(
-  spec: DrinkSpec,
-  version: DrinkVersion,
-  drinks: number,
-): BatchResult {
+export function computeBatch(spec: DrinkSpec, version: DrinkVersion, drinks: number): BatchResult {
   if (version.batchable === 'none') {
     return {
       drinks,

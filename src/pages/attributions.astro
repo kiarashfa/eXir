@@ -65,7 +65,8 @@ const groups: Array<{ title: string; note: string; sources: Source[] }> = [
       {
         name: 'Open Food Facts',
         url: 'https://world.openfoodfacts.org/',
-        gives: 'Composition for branded products no dataset carries, and images where Commons has none.',
+        gives:
+          'Composition for branded products no dataset carries, and images where Commons has none.',
         terms: 'Database contents under the Open Database Licence: attribution and share-alike.',
         tag: 'ODbL',
       },
@@ -94,7 +95,8 @@ const groups: Array<{ title: string; note: string; sources: Source[] }> = [
       {
         name: 'Wikidata',
         url: 'https://www.wikidata.org/',
-        gives: 'Producer, country of origin and founding year for brands, and catalogue cross-checks.',
+        gives:
+          'Producer, country of origin and founding year for brands, and catalogue cross-checks.',
         terms: 'No attribution required. Given anyway.',
         tag: 'CC0',
       },
@@ -158,10 +160,10 @@ const groups: Array<{ title: string; note: string; sources: Source[] }> = [
     <div class="card glass note-card">
       <h2 class="card-title">Photographs are credited on the photograph</h2>
       <p>
-        Every image carries an &ldquo;i&rdquo; that opens its own record (the file, the author,
-        the licence, the treatment applied and the alt text) beside the picture rather than in a
-        list somewhere else. This page is for the terms that apply to a whole source, which no
-        single image can state on its own.
+        Every image carries an &ldquo;i&rdquo; that opens its own record (the file, the author, the
+        licence, the treatment applied and the alt text) beside the picture rather than in a list
+        somewhere else. This page is for the terms that apply to a whole source, which no single
+        image can state on its own.
       </p>
     </div>
 
@@ -176,9 +178,9 @@ const groups: Array<{ title: string; note: string; sources: Source[] }> = [
         ))}
       </div>
       <p class="disclaimer">
-        <strong>Cropping and grading makes an adaptation.</strong>
-        {' '}A share-alike file is offered on the same terms and the change is named in its credit.
-        Public domain and CC-BY are preferred wherever the quality is comparable.
+        <strong>Cropping and grading makes an adaptation.</strong> A share-alike file is offered on
+        the same terms and the change is named in its credit. Public domain and CC-BY are preferred
+        wherever the quality is comparable.
       </p>
     </div>
   </div>
@@ -195,7 +197,9 @@ const groups: Array<{ title: string; note: string; sources: Source[] }> = [
             <div class="source-head">
               <h3>
                 {source.url ? (
-                  <a href={source.url} rel="nofollow noopener">{source.name}</a>
+                  <a href={source.url} rel="nofollow noopener">
+                    {source.name}
+                  </a>
                 ) : (
                   source.name
                 )}
@@ -225,8 +229,8 @@ const groups: Array<{ title: string; note: string; sources: Source[] }> = [
     <div class="card glass note-card">
       <h2 class="card-title">Trademarks</h2>
       <p>
-        Brand names are used nominatively, to identify a product. No brand endorses or is
-        affiliated with this site, and none is ranked or reviewed. See
+        Brand names are used nominatively, to identify a product. No brand endorses or is affiliated
+        with this site, and none is ranked or reviewed. See
         <a href={`${base}/about/`}>About</a> for what eXir is and how the arithmetic works.
       </p>
     </div>

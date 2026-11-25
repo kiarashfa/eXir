@@ -872,11 +872,7 @@
   vertical-align: 0.1em;
 }
 .bar-row--editorial .bar-fill {
-  background: repeating-linear-gradient(
-    115deg,
-    var(--accent) 0 3px,
-    var(--accent-soft) 3px 6px
-  );
+  background: repeating-linear-gradient(115deg, var(--accent) 0 3px, var(--accent-soft) 3px 6px);
 }
 
 .bar-num {
@@ -1946,7 +1942,6 @@
   outline: 2px solid var(--accent);
   outline-offset: 1px;
 }
-
 
 /* ---------------------------------------------------------------------------
    Search in the masthead.

@@ -51,10 +51,7 @@ export const licenceName = (code: string, version?: string): string => {
   return version ? `${base} ${version}` : base;
 };
 
-export async function searchOpenverse(
-  query: string,
-  limit = 10,
-): Promise<OpenverseCandidate[]> {
+export async function searchOpenverse(query: string, limit = 10): Promise<OpenverseCandidate[]> {
   const url =
     `${ENDPOINT}?q=${encodeURIComponent(query)}` +
     `&license=${FREE_LICENCES}&page_size=${Math.min(limit, 20)}&mature=false`;

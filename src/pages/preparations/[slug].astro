@@ -69,7 +69,9 @@ const { ingredient, usages, timing, rendered, known } = Astro.props;
   >
     <div class="section-head">
       <h2>Method</h2>
-      <span class="aside">{rendered.length} steps · {formatDuration(timing.totalSec)}</span>
+      <span class="aside">
+        {rendered.length} steps · {formatDuration(timing.totalSec)}
+      </span>
     </div>
 
     <ol class="steps">
@@ -77,7 +79,9 @@ const { ingredient, usages, timing, rendered, known } = Astro.props;
         <li class="step">
           <span class="step-mark" aria-hidden="true"></span>
           <div>
-            <div class="step-meta">{step.phase} · {formatDuration(step.durationSec)}</div>
+            <div class="step-meta">
+              {step.phase} · {formatDuration(step.durationSec)}
+            </div>
             <p class="step-body" set:html={html} />
           </div>
         </li>
@@ -85,8 +89,8 @@ const { ingredient, usages, timing, rendered, known } = Astro.props;
     </ol>
 
     <p class="disclaimer">
-      The amounts above are the batch this recipe makes, not a portion of it, and they do not
-      scale with any drink count, because a preparation is made once and then measured out of.
+      The amounts above are the batch this recipe makes, not a portion of it, and they do not scale
+      with any drink count, because a preparation is made once and then measured out of.
     </p>
   </IngredientPage>
 </BaseLayout>

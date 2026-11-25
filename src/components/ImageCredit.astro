@@ -43,7 +43,9 @@ const { attribution, alt } = Astro.props;
     aria-expanded="false"
     aria-label="Image credit"
     data-attribution-toggle
-  >i</button>
+  >
+    i
+  </button>
   <div class="attribution-popover" data-attribution-popover>
     {attribution.sourceUrl ? (
       <a href={attribution.sourceUrl} rel="nofollow noopener">
@@ -55,7 +57,9 @@ const { attribution, alt } = Astro.props;
     {attribution.author && <> by {attribution.author}</>}
     <br />
     {attribution.licenseUrl ? (
-      <a href={attribution.licenseUrl} rel="nofollow noopener">{attribution.license}</a>
+      <a href={attribution.licenseUrl} rel="nofollow noopener">
+        {attribution.license}
+      </a>
     ) : (
       <span>{attribution.license}</span>
     )}

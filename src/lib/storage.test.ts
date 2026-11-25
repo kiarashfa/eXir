@@ -12,7 +12,10 @@ interface FakeOptions {
   throwOnWrite?: boolean;
 }
 
-function install(seed: Record<string, string> = {}, options: FakeOptions = {}): Map<string, string> {
+function install(
+  seed: Record<string, string> = {},
+  options: FakeOptions = {},
+): Map<string, string> {
   const map = new Map(Object.entries(seed));
   const fake = {
     getItem: (k: string) => map.get(k) ?? null,
@@ -43,7 +46,10 @@ const bagStore = (): Store<Bag> =>
     key: 'exir.test.v1',
     schema: 1,
     empty: () => ({ have: [] }),
-    parse: (raw) => (Array.isArray(raw['have']) ? { have: (raw['have'] as string[]).filter((s) => typeof s === 'string') } : null),
+    parse: (raw) =>
+      Array.isArray(raw['have'])
+        ? { have: (raw['have'] as string[]).filter((s) => typeof s === 'string') }
+        : null,
   });
 
 test('an absent key loads empty with no notice', () => {

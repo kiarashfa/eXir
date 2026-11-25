@@ -113,8 +113,7 @@ export function computeBrew(brew: Brew): BrewResult {
       gPerLitreRange: range,
       withinTolerance,
       direction: withinTolerance ? 'within' : gPerLitre > range[1] ? 'strong' : 'weak',
-      waterTempWithinTolerance:
-        Math.abs(brew.waterTempC - s.waterTempC) <= s.waterTempToleranceC,
+      waterTempWithinTolerance: Math.abs(brew.waterTempC - s.waterTempC) <= s.waterTempToleranceC,
       source: s.source,
       ...(s.note !== undefined ? { note: s.note } : {}),
     };

@@ -36,8 +36,7 @@ async function json<T>(path: string): Promise<T> {
   return request;
 }
 
-export const loadCatalog = (): Promise<CatalogIndex> =>
-  json<CatalogIndex>('/catalog-index.json');
+export const loadCatalog = (): Promise<CatalogIndex> => json<CatalogIndex>('/catalog-index.json');
 
 export const loadIngredients = (): Promise<IngredientIndex> =>
   json<IngredientIndex>('/ingredient-index.json');

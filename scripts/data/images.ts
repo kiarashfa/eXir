@@ -68,13 +68,17 @@ function describe(c: Candidate, index?: number): void {
 
 async function doSearch(query: string, limit: number): Promise<Candidate[]> {
   const results = await search(query, limit);
-  console.log(`${results.length} candidates for "${query}"  [PD public domain · BY attribution · SA! share-alike]\n`);
+  console.log(
+    `${results.length} candidates for "${query}"  [PD public domain · BY attribution · SA! share-alike]\n`,
+  );
   results.forEach((c, i) => describe(c, i + 1));
   if (results.some((c) => c.shareAlike)) {
     console.log(
       '\nSA! marks share-alike. Cropping and grading makes a derivative, so adopting one obliges',
     );
-    console.log('the result to carry the same licence. Prefer PD or BY where quality is comparable.');
+    console.log(
+      'the result to carry the same licence. Prefer PD or BY where quality is comparable.',
+    );
   }
   return results;
 }
@@ -86,12 +90,7 @@ async function doSearch(query: string, limit: number): Promise<Candidate[]> {
  * on a colour-dominant photograph it should have backed most of the way off,
  * and the sheet is where you confirm it did.
  */
-async function doReview(
-  query: string,
-  slug: string,
-  limit: number,
-  sheet: boolean,
-): Promise<void> {
+async function doReview(query: string, slug: string, limit: number, sheet: boolean): Promise<void> {
   const results = await doSearch(query, limit);
   const dir = path.join(REVIEW_DIR, slug);
   await mkdir(dir, { recursive: true });
@@ -109,7 +108,10 @@ async function doReview(
       const pair = await contactSheet(original, after);
 
       const n = String(i + 1).padStart(2, '0');
-      const name = `${n}-${candidate.title.replace(/^File:/, '').replace(/[^\w.-]+/g, '_').slice(0, 40)}.webp`;
+      const name = `${n}-${candidate.title
+        .replace(/^File:/, '')
+        .replace(/[^\w.-]+/g, '_')
+        .slice(0, 40)}.webp`;
       await writeFile(path.join(dir, name), pair);
       if (sheet) tiles.push(after);
       index.push(`${n}  ${candidate.title}`);
@@ -227,7 +229,9 @@ async function doAdoptUrl(url: string, argv: string[]): Promise<void> {
     process.exit(1);
   }
 
-  console.log(`  ${licence.name}${licence.shareAlike ? ' (share-alike: the derivative inherits it)' : ''}`);
+  console.log(
+    `  ${licence.name}${licence.shareAlike ? ' (share-alike: the derivative inherits it)' : ''}`,
+  );
   if (licence.platform) {
     console.log('  Platform terms rather than a public licence — weaker, and creditable anyway.');
   }
@@ -291,7 +295,10 @@ async function doAdoptUrl(url: string, argv: string[]): Promise<void> {
  * pictures themselves get checked before they ship.
  */
 async function doSheet(argv: string[]): Promise<void> {
-  const keys = (arg('keys', argv) ?? '').split(',').map((k) => k.trim()).filter(Boolean);
+  const keys = (arg('keys', argv) ?? '')
+    .split(',')
+    .map((k) => k.trim())
+    .filter(Boolean);
   const out = arg('out', argv) ?? path.join(REVIEW_DIR, '_verify', 'sheet.webp');
   if (keys.length === 0) {
     console.error('sheet needs --keys kind:slug,kind:slug,…  (as they appear in the manifest)');
@@ -326,7 +333,10 @@ async function doSheet(argv: string[]): Promise<void> {
  * two halves cannot drift apart.
  */
 async function doDrop(argv: string[]): Promise<void> {
-  const keys = (arg('keys', argv) ?? '').split(',').map((k) => k.trim()).filter(Boolean);
+  const keys = (arg('keys', argv) ?? '')
+    .split(',')
+    .map((k) => k.trim())
+    .filter(Boolean);
   const why = arg('why', argv);
   if (keys.length === 0 || !why) {
     console.error('drop needs --keys kind:slug,… and --why "the reason this image was rejected"');

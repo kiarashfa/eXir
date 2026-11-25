@@ -57,7 +57,11 @@ const ICONS: Record<string, string> = {
 
 const targets = [
   { id: 'x', label: 'X', href: `https://x.com/intent/post?text=${e(body)}&url=${e(url)}` },
-  { id: 'facebook', label: 'Facebook', href: `https://www.facebook.com/sharer/sharer.php?u=${e(url)}` },
+  {
+    id: 'facebook',
+    label: 'Facebook',
+    href: `https://www.facebook.com/sharer/sharer.php?u=${e(url)}`,
+  },
   {
     id: 'pinterest',
     label: 'Pinterest',
@@ -65,17 +69,33 @@ const targets = [
       `https://www.pinterest.com/pin/create/button/?url=${e(url)}&description=${e(body)}` +
       (image ? `&media=${e(image)}` : ''),
   },
-  { id: 'reddit', label: 'Reddit', href: `https://www.reddit.com/submit?url=${e(url)}&title=${e(title)}` },
+  {
+    id: 'reddit',
+    label: 'Reddit',
+    href: `https://www.reddit.com/submit?url=${e(url)}&title=${e(title)}`,
+  },
   { id: 'whatsapp', label: 'WhatsApp', href: `https://wa.me/?text=${e(text)}` },
-  { id: 'telegram', label: 'Telegram', href: `https://t.me/share/url?url=${e(url)}&text=${e(body)}` },
+  {
+    id: 'telegram',
+    label: 'Telegram',
+    href: `https://t.me/share/url?url=${e(url)}&text=${e(body)}`,
+  },
   { id: 'email', label: 'Email', href: `mailto:?subject=${e(title)}&body=${e(text)}` },
 ];
 ---
 
-<div class="card glass share" data-share data-share-url={url} data-share-title={title} data-share-text={body}>
+<div
+  class="card glass share"
+  data-share
+  data-share-url={url}
+  data-share-title={title}
+  data-share-text={body}
+>
   <button class="share-toggle" type="button" aria-expanded="false" data-share-toggle>
     <span class="card-title">Share this {noun}</span>
-    <span class="share-chevron" aria-hidden="true">▾</span>
+    <span class="share-chevron" aria-hidden="true">
+      ▾
+    </span>
   </button>
 
   <div class="share-body" hidden data-share-body>
@@ -83,15 +103,24 @@ const targets = [
       {/* Only rendered where the browser has a share sheet. Hidden by the
           chrome script rather than by a media query, because there is no query
           for "this device can share". */}
-      <button class="chip" type="button" data-share-native hidden>Share…</button>
-      <button class="chip" type="button" data-share-copy>Copy link</button>
+      <button class="chip" type="button" data-share-native hidden>
+        Share…
+      </button>
+      <button class="chip" type="button" data-share-copy>
+        Copy link
+      </button>
     </div>
     <p class="share-status" role="status" data-share-status></p>
 
     <ul class="share-targets">
       {targets.map((target) => (
         <li>
-          <a href={target.href} target="_blank" rel="noopener nofollow" aria-label={`Share on ${target.label}`}>
+          <a
+            href={target.href}
+            target="_blank"
+            rel="noopener nofollow"
+            aria-label={`Share on ${target.label}`}
+          >
             <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
               <path d={ICONS[target.id]} />
             </svg>

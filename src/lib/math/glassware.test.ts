@@ -54,7 +54,11 @@ test('the allowance never exceeds what a full glass of that ice would take', () 
 });
 
 test('a still drink flagged iceTopped is not handed any ice', () => {
-  const fit = glassFit(version({ iceTopped: true, iceStyle: 'none', servedOverIce: false }), spec, mug);
+  const fit = glassFit(
+    version({ iceTopped: true, iceStyle: 'none', servedOverIce: false }),
+    spec,
+    mug,
+  );
   assert.equal(fit.iceMl, 0);
   assert.equal(fit.iceTopped, false);
 });

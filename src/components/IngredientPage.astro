@@ -108,9 +108,17 @@ const rows = (form: (typeof forms)[number]) =>
     ],
     ['Sugar', form.sugarGPer100 != null ? `${form.sugarGPer100} g per 100` : 'not carried'],
     ['Acid', form.acidPercent ? `${form.acidPercent}% w/v` : '—'],
-    ['Energy', form.nutritionPer100g?.kcal != null ? `${form.nutritionPer100g.kcal} kcal per 100` : 'not carried'],
+    [
+      'Energy',
+      form.nutritionPer100g?.kcal != null
+        ? `${form.nutritionPer100g.kcal} kcal per 100`
+        : 'not carried',
+    ],
     ['Animal origin', form.animalOrigin ? cap(form.animalOrigin) : 'not declared'],
-    ['Allergens', form.allergenTags?.length ? form.allergenTags.map(cap).join(' · ') : 'none listed'],
+    [
+      'Allergens',
+      form.allergenTags?.length ? form.allergenTags.map(cap).join(' · ') : 'none listed',
+    ],
   ] as const;
 ---
 
@@ -118,13 +126,19 @@ const rows = (form: (typeof forms)[number]) =>
   <div class="wrap">
     <nav class="breadcrumb" aria-label="Breadcrumb">
       <ol>
-        <li><a href={`${base}/`}>Drinks</a></li>
         <li>
-          <a href={`${base}/${ingredient.kind === 'preparation' ? 'preparations' : 'ingredients'}/`}>
+          <a href={`${base}/`}>Drinks</a>
+        </li>
+        <li>
+          <a
+            href={`${base}/${ingredient.kind === 'preparation' ? 'preparations' : 'ingredients'}/`}
+          >
             {ingredient.kind === 'preparation' ? 'Preparations' : 'Ingredients'}
           </a>
         </li>
-        <li><span aria-current="page">{ingredient.name}</span></li>
+        <li>
+          <span aria-current="page">{ingredient.name}</span>
+        </li>
       </ol>
     </nav>
 
@@ -199,8 +213,8 @@ const rows = (form: (typeof forms)[number]) =>
             </div>
             <p class="disclaimer">
               {shelfLife.storage}. A shelf life here is conservative bar practice rather than a
-              food-safety authority's figure, and it assumes the preparation was bottled clean
-              and cold.
+              food-safety authority's figure, and it assumes the preparation was bottled clean and
+              cold.
             </p>
             {record['purchasable'] === true && record['purchaseNote'] && (
               <p class="disclaimer">{String(record['purchaseNote'])}</p>
@@ -262,14 +276,15 @@ const rows = (form: (typeof forms)[number]) =>
           </ul>
         ) : (
           <p class="step-body">
-            Nothing on the site uses this yet. It is here because a preparation or a drink
-            names it.
+            Nothing on the site uses this yet. It is here because a preparation or a drink names it.
           </p>
         )}
 
         {substitutes.length > 0 && (
           <>
-            <div class="section-head"><h2>Substitutes</h2></div>
+            <div class="section-head">
+              <h2>Substitutes</h2>
+            </div>
             {/* A substitute the site does not carry yet is still worth naming,
                 but it is named rather than linked: a link to nothing is worse
                 than no link. */}
@@ -280,7 +295,8 @@ const rows = (form: (typeof forms)[number]) =>
                 ) : (
                   <strong>{cap(sub.substitute)}</strong>
                 )}
-                {': '}{sub.note}
+                {': '}
+                {sub.note}
               </p>
             ))}
             <p class="disclaimer">

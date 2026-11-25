@@ -14,7 +14,8 @@ export const GET: APIRoute = () => {
   const manifest = {
     name: 'eXir · Drinks encyclopedia',
     short_name: 'eXir',
-    description: 'A free drinks encyclopedia where every measure, strength and dilution is computed, never typed.',
+    description:
+      'A free drinks encyclopedia where every measure, strength and dilution is computed, never typed.',
     start_url: base,
     scope: base,
     display: 'standalone',

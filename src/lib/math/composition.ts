@@ -11,10 +11,7 @@ import type { Form, IngredientLine, NutritionPer100, ResolvedLine } from './type
 /** Why a figure on this drink is a modelled one rather than a stated one. */
 export interface CompositionIssue {
   kind:
-    | 'abv-without-density'
-    | 'mass-without-density'
-    | 'estimated-density'
-    | 'partial-consumption';
+    'abv-without-density' | 'mass-without-density' | 'estimated-density' | 'partial-consumption';
   lineId: string;
   message: string;
 }
@@ -119,7 +116,10 @@ export const resolvedLineVolumeMl = ({ line, form }: ResolvedLine): number =>
  * spirit that is most of the number. The stated figure is kept on the Form for
  * citation and for a cross-check, and never summed.
  */
-export function macroKcalPer100(nutrition: NutritionPer100 | undefined, sugarGPer100?: number): number {
+export function macroKcalPer100(
+  nutrition: NutritionPer100 | undefined,
+  sugarGPer100?: number,
+): number {
   if (!nutrition) {
     // A Form with a sugar figure and no nutrition block still has known energy:
     // sugar is a carbohydrate and carbohydrate is 4 kcal a gram.

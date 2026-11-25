@@ -178,7 +178,7 @@ async function review(query: string, limit: number): Promise<void> {
     );
     console.log('  variation is genuine, record it as a fact with a date rather than picking one.');
   }
-  console.log('\nThe producer\'s own published figures outrank all of this.');
+  console.log("\nThe producer's own published figures outrank all of this.");
 }
 
 function describe(p: Product): void {
@@ -194,9 +194,7 @@ function describe(p: Product): void {
   console.log(`  image       ${p.image_front_url ?? '—'}`);
 
   if (n.sugars_100g === undefined) {
-    console.log(
-      '\n  NO SUGAR FIGURE. Omit sugarGPer100 rather than estimating it from a class:',
-    );
+    console.log('\n  NO SUGAR FIGURE. Omit sugarGPer100 rather than estimating it from a class:');
     console.log('  a wrong sugar figure propagates straight into the balance bars.');
   }
 }
@@ -247,7 +245,9 @@ async function emitForm(code: string, argv: string[]): Promise<void> {
   console.log('\n--- Form block ---');
   console.log(JSON.stringify(form, null, 2));
   console.log('\nBefore pasting:');
-  console.log('  · animalOrigin is a placeholder. Carmine, isinglass and gelatine are invisible in');
+  console.log(
+    '  · animalOrigin is a placeholder. Carmine, isinglass and gelatine are invisible in',
+  );
   console.log('    an ingredient list and this is where they get missed. Check the product.');
   console.log('  · No density here. Use a class from density-classes.json, marked estimated.');
   console.log('  · sourceNote must say the producer was checked, because it should have been.');

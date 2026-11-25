@@ -92,8 +92,7 @@ export function buildSubPayload(
     const ingredient = ingredients.get(substitution.substitute);
     if (!line || !ingredient) continue;
 
-    const form =
-      ingredient.forms.find((f) => f.id === substitution.formRef) ?? ingredient.forms[0];
+    const form = ingredient.forms.find((f) => f.id === substitution.formRef) ?? ingredient.forms[0];
     if (!form) continue;
 
     substitutes[ingredient.id] = slim(ingredient);

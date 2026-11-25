@@ -20,7 +20,12 @@ export default {
   icon: 'public/icon-512.png',
   bodyFont: 'Archivo',
   fonts: [
-    { family: 'Bodoni', file: 'scripts/brand/fonts/bodoni-moda-400-italic.woff', weight: 400, style: 'italic' },
+    {
+      family: 'Bodoni',
+      file: 'scripts/brand/fonts/bodoni-moda-400-italic.woff',
+      weight: 400,
+      style: 'italic',
+    },
     { family: 'Bodoni', file: 'scripts/brand/fonts/bodoni-moda-600-normal.woff', weight: 600 },
     { family: 'Archivo', file: 'scripts/brand/fonts/archivo-400-normal.woff', weight: 400 },
   ],

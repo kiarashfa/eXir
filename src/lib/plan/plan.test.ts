@@ -5,17 +5,21 @@ import { MAX_EXPANSION_DEPTH, buildShoppingList, type ShoppingLine } from './agg
 import { buildOccasion, ICE } from './occasion.ts';
 import { resolvePlan, type ResolvedItem } from './resolve.ts';
 import { decodeItems, encodeItems, shoppingText } from './share.ts';
-import { addItem, emptyPlan, removeItem, setOccasion, updateItem, type PlanState } from './store.ts';
+import {
+  addItem,
+  emptyPlan,
+  removeItem,
+  setOccasion,
+  updateItem,
+  type PlanState,
+} from './store.ts';
 import type { CatalogEntry, DetailVersion, DrinkDetail, IndexedIngredient } from '../catalog.ts';
 
 // ---------------------------------------------------------------------------
 // Fixtures
 // ---------------------------------------------------------------------------
 
-const ingredient = (
-  id: string,
-  extra: Partial<IndexedIngredient> = {},
-): IndexedIngredient => ({
+const ingredient = (id: string, extra: Partial<IndexedIngredient> = {}): IndexedIngredient => ({
   id,
   name: id.replace(/-/g, ' ').replace(/^./, (c) => c.toUpperCase()),
   kind: 'ingredient',
@@ -58,7 +62,13 @@ const INGREDIENTS = new Map<string, IndexedIngredient>(
       shelfLife: { days: 30, storage: 'refrigerated and sealed' },
       purchasable: true,
       lines: [
-        { ingredientRef: 'granulated-sugar', formRef: 'standard', amount: 300, unit: 'g', garnish: false },
+        {
+          ingredientRef: 'granulated-sugar',
+          formRef: 'standard',
+          amount: 300,
+          unit: 'g',
+          garnish: false,
+        },
         { ingredientRef: 'water', formRef: 'standard', amount: 300, unit: 'ml', garnish: false },
       ],
     }),
@@ -69,8 +79,20 @@ const INGREDIENTS = new Map<string, IndexedIngredient>(
       shelfLife: { days: 7, storage: 'refrigerated and sealed' },
       purchasable: false,
       lines: [
-        { ingredientRef: 'simple-syrup', formRef: 'standard', amount: 150, unit: 'ml', garnish: false },
-        { ingredientRef: 'lime-juice', formRef: 'standard', amount: 60, unit: 'ml', garnish: false },
+        {
+          ingredientRef: 'simple-syrup',
+          formRef: 'standard',
+          amount: 150,
+          unit: 'ml',
+          garnish: false,
+        },
+        {
+          ingredientRef: 'lime-juice',
+          formRef: 'standard',
+          amount: 60,
+          unit: 'ml',
+          garnish: false,
+        },
       ],
     }),
   ].map((i) => [i.id, i]),
@@ -112,7 +134,10 @@ const version = (s: DrinkSketch): DetailVersion => ({
     finalVolumeMl: 100,
     abvPercent: 20,
     pureAlcoholG: 15,
-    standardDrinks: [{ id: 'us', label: 'US', drinks: 1 }, { id: 'uk', label: 'UK', drinks: 1.9 }],
+    standardDrinks: [
+      { id: 'us', label: 'US', drinks: 1 },
+      { id: 'uk', label: 'UK', drinks: 1.9 },
+    ],
     sugarG: 10,
     sugarGPerL: 100,
     acidPercent: 0,
@@ -132,7 +157,14 @@ const detail = (s: DrinkSketch): DrinkDetail => ({
 });
 
 const catalogEntry = (slug: string): CatalogEntry =>
-  ({ slug, title: slug, family: null, ingredients: [], garnishes: [], substitutes: {} }) as unknown as CatalogEntry;
+  ({
+    slug,
+    title: slug,
+    family: null,
+    ingredients: [],
+    garnishes: [],
+    substitutes: {},
+  }) as unknown as CatalogEntry;
 
 function resolved(sketches: DrinkSketch[], plan: PlanState): ResolvedItem[] {
   const entries = new Map(sketches.map((s) => [s.slug, catalogEntry(s.slug)]));
@@ -210,7 +242,10 @@ test('batched service is downgraded where the recipe or the count no longer allo
   ];
   const items = resolved(sketches, plan);
 
-  assert.deepEqual(items.map((i) => i.service), ['order', 'order']);
+  assert.deepEqual(
+    items.map((i) => i.service),
+    ['order', 'order'],
+  );
   assert.ok(items.every((i) => i.serviceChanged));
 });
 
@@ -224,7 +259,13 @@ test('quantities sum in base units and scale by drinks over defaultDrinks', () =
   plan = addItem(plan, { drink: 'martinez', version: 'classic', drinks: 4, service: 'order' });
 
   const sketches: DrinkSketch[] = [
-    { slug: 'negroni', lines: [['gin', 30, 'ml'], ['campari', 30, 'ml']] },
+    {
+      slug: 'negroni',
+      lines: [
+        ['gin', 30, 'ml'],
+        ['campari', 30, 'ml'],
+      ],
+    },
     // Authored at six drinks, so twelve of its own units per four drinks.
     { slug: 'martinez', lines: [['gin', 180, 'ml']], defaultDrinks: 6 },
   ];
@@ -235,7 +276,7 @@ test('quantities sum in base units and scale by drinks over defaultDrinks', () =
   assert.equal(lineFor(list.buy, 'gin')!.from.length, 2, 'both drinks are named on the line');
 });
 
-test('batched service puts the engine\'s water on the shopping list', () => {
+test("batched service puts the engine's water on the shopping list", () => {
   let plan = emptyPlan();
   plan = addItem(plan, { drink: 'negroni', version: 'classic', drinks: 12, service: 'batch' });
 
@@ -267,7 +308,13 @@ test('a purchasable preparation defaults to buy, and appears as its own line', (
   let plan = emptyPlan();
   plan = addItem(plan, { drink: 'daiquiri', version: 'classic', drinks: 6, service: 'order' });
   const sketches: DrinkSketch[] = [
-    { slug: 'daiquiri', lines: [['white-rum', 60, 'ml'], ['simple-syrup', 20, 'ml']] },
+    {
+      slug: 'daiquiri',
+      lines: [
+        ['white-rum', 60, 'ml'],
+        ['simple-syrup', 20, 'ml'],
+      ],
+    },
   ];
 
   const list = buildShoppingList(resolved(sketches, plan), plan, INGREDIENTS);
@@ -286,7 +333,13 @@ test('making a preparation buys WHOLE batches, because a yield is not divisible'
   plan.makePreparations['simple-syrup'] = 'make';
 
   const sketches: DrinkSketch[] = [
-    { slug: 'daiquiri', lines: [['white-rum', 60, 'ml'], ['simple-syrup', 20, 'ml']] },
+    {
+      slug: 'daiquiri',
+      lines: [
+        ['white-rum', 60, 'ml'],
+        ['simple-syrup', 20, 'ml'],
+      ],
+    },
   ];
   const list = buildShoppingList(resolved(sketches, plan), plan, INGREDIENTS);
 
@@ -327,10 +380,13 @@ test('a preparation inside a preparation is offered rather than expanded, and ex
   const first = buildShoppingList(resolved(sketches, plan), plan, INGREDIENTS);
   assert.equal(lineFor(first.buy, 'simple-syrup')!.amount, 150);
   assert.equal(lineFor(first.staples, 'granulated-sugar'), undefined);
-  assert.deepEqual(first.preparations.map((p) => [p.id, p.depth]), [
-    ['house-cordial', 0],
-    ['simple-syrup', 1],
-  ]);
+  assert.deepEqual(
+    first.preparations.map((p) => [p.id, p.depth]),
+    [
+      ['house-cordial', 0],
+      ['simple-syrup', 1],
+    ],
+  );
 
   // Ask for the second level and it appears.
   plan.makePreparations['simple-syrup'] = 'make';
@@ -357,7 +413,9 @@ test('a preparation referencing itself warns and is bought instead of looping', 
       kind: 'preparation',
       yieldMl: 100,
       purchasable: false,
-      lines: [{ ingredientRef: 'loop', formRef: 'standard', amount: 50, unit: 'ml', garnish: false }],
+      lines: [
+        { ingredientRef: 'loop', formRef: 'standard', amount: 50, unit: 'ml', garnish: false },
+      ],
     }),
   });
 
@@ -381,16 +439,28 @@ test('a bottle count applies to bottled goods only, at a stated size', () => {
   let plan = emptyPlan();
   plan = addItem(plan, { drink: 'daiquiri', version: 'classic', drinks: 20, service: 'order' });
   const sketches: DrinkSketch[] = [
-    { slug: 'daiquiri', lines: [['white-rum', 60, 'ml'], ['lime-juice', 25, 'ml']] },
+    {
+      slug: 'daiquiri',
+      lines: [
+        ['white-rum', 60, 'ml'],
+        ['lime-juice', 25, 'ml'],
+      ],
+    },
   ];
   const items = resolved(sketches, plan);
   const list = buildShoppingList(items, plan, INGREDIENTS);
   const view = buildOccasion(items, plan, [...list.buy, ...list.staples], INGREDIENTS);
 
-  assert.deepEqual(view.bottles.map((b) => b.ingredientRef), ['white-rum']);
+  assert.deepEqual(
+    view.bottles.map((b) => b.ingredientRef),
+    ['white-rum'],
+  );
   assert.equal(view.bottles[0]!.bottleMl, 750, 'a US product uses the US standard of fill');
   assert.equal(view.bottles[0]!.bottles, 2, '1 200 ml over a 750 ml bottle is two');
-  assert.ok(!view.bottles.some((b) => b.ingredientRef === 'lime-juice'), 'juice has no bottle standard');
+  assert.ok(
+    !view.bottles.some((b) => b.ingredientRef === 'lime-juice'),
+    'juice has no bottle standard',
+  );
 });
 
 test('the ice figure separates what is computed from what is a stated allowance', () => {
@@ -407,7 +477,9 @@ test('the ice figure separates what is computed from what is a stated allowance'
   assert.equal(view.ice.servingG, Math.round(130 * ICE.densityGPerMl * 10));
   assert.equal(
     view.ice.totalG,
-    Math.round((view.ice.chillingG + view.ice.mixingG + view.ice.servingG) * (1 + ICE.meltAllowance)),
+    Math.round(
+      (view.ice.chillingG + view.ice.mixingG + view.ice.servingG) * (1 + ICE.meltAllowance),
+    ),
   );
 });
 
@@ -446,7 +518,10 @@ test('active time scales with the count made to order and does not when batched'
   assert.equal(order.timing.activeIfAllBatchedSec, 90, 'twelve batched is one combine');
 
   const batched = { ...plan, items: plan.items.map((i) => ({ ...i, service: 'batch' as const })) };
-  assert.equal(buildOccasion(resolved(sketches, batched), batched, [], INGREDIENTS).timing.activeSec, 90);
+  assert.equal(
+    buildOccasion(resolved(sketches, batched), batched, [], INGREDIENTS).timing.activeSec,
+    90,
+  );
 });
 
 test('glasses, garnishes and lead time come off the plan rather than being asked for', () => {
@@ -457,13 +532,22 @@ test('glasses, garnishes and lead time come off the plan rather than being asked
   const sketches: DrinkSketch[] = [
     {
       slug: 'negroni',
-      lines: [['gin', 30, 'ml'], ['simple-syrup', 20, 'ml'], ['orange', 140, 'g', 'garnish']],
+      lines: [
+        ['gin', 30, 'ml'],
+        ['simple-syrup', 20, 'ml'],
+        ['orange', 140, 'g', 'garnish'],
+      ],
       glass: { id: 'rocks', name: 'Rocks', capacityMl: 300 },
     },
   ];
   const items = resolved(sketches, plan);
   const list = buildShoppingList(items, plan, INGREDIENTS);
-  const view = buildOccasion(items, plan, [...list.buy, ...list.have, ...list.staples], INGREDIENTS);
+  const view = buildOccasion(
+    items,
+    plan,
+    [...list.buy, ...list.have, ...list.staples],
+    INGREDIENTS,
+  );
 
   assert.deepEqual(view.glasses, [{ id: 'rocks', name: 'Rocks', drinks: 12 }]);
   assert.deepEqual(view.garnishes, [
@@ -487,7 +571,10 @@ test('the share fragment round-trips, and tolerates the short form and rubbish',
   assert.equal(encoded, 'negroni:classic:12:batch,daiquiri:classic:6:order');
   assert.deepEqual(
     decodeItems(`#p=${encoded}`).map((i) => [i.drink, i.version, i.drinks, i.service]),
-    [['negroni', 'classic', 12, 'batch'], ['daiquiri', 'classic', 6, 'order']],
+    [
+      ['negroni', 'classic', 12, 'batch'],
+      ['daiquiri', 'classic', 6, 'order'],
+    ],
   );
 
   // The version-less form named in the specification still parses.
@@ -503,17 +590,44 @@ test('the share fragment round-trips, and tolerates the short form and rubbish',
 test('the shared text is quantity first, one item per line, no markdown', () => {
   const lines: ShoppingLine[] = [
     {
-      key: 'gin', ingredientRef: 'gin', formRef: 'standard', name: 'London dry gin',
-      amount: 360, unit: 'ml', staple: false, garnish: false, have: false, bottled: true, from: [],
+      key: 'gin',
+      ingredientRef: 'gin',
+      formRef: 'standard',
+      name: 'London dry gin',
+      amount: 360,
+      unit: 'ml',
+      staple: false,
+      garnish: false,
+      have: false,
+      bottled: true,
+      from: [],
     },
     {
-      key: 'water', ingredientRef: 'water', formRef: 'standard', name: 'Water',
-      amount: 429, unit: 'ml', staple: true, garnish: false, have: false, bottled: false, from: [],
+      key: 'water',
+      ingredientRef: 'water',
+      formRef: 'standard',
+      name: 'Water',
+      amount: 429,
+      unit: 'ml',
+      staple: true,
+      garnish: false,
+      have: false,
+      bottled: false,
+      from: [],
     },
     {
-      key: 'orange', ingredientRef: 'orange', formRef: 'standard', name: 'Oranges',
-      amount: 1680, unit: 'g', staple: false, garnish: true, have: false, bottled: false,
-      countUnit: { singular: 'orange', plural: 'oranges', g: 140, snap: 'half' }, from: [],
+      key: 'orange',
+      ingredientRef: 'orange',
+      formRef: 'standard',
+      name: 'Oranges',
+      amount: 1680,
+      unit: 'g',
+      staple: false,
+      garnish: true,
+      have: false,
+      bottled: false,
+      countUnit: { singular: 'orange', plural: 'oranges', g: 140, snap: 'half' },
+      from: [],
     },
   ];
 
@@ -536,21 +650,41 @@ test('the shared text is quantity first, one item per line, no markdown', () => 
     ].join('\n'),
   );
   assert.ok(!text.includes('Water'), 'staples stay out unless asked for');
-  assert.ok(shoppingText(lines, { system: 'metric', items: [], includeStaples: true }).includes('Water'));
+  assert.ok(
+    shoppingText(lines, { system: 'metric', items: [], includeStaples: true }).includes('Water'),
+  );
 });
 
 test('a counted line is named by its count noun, using the Form prose name', () => {
   const lines: ShoppingLine[] = [
     {
-      key: 'egg', ingredientRef: 'egg', formRef: 'white', name: 'Egg',
-      amount: 96.3, unit: 'ml', staple: false, garnish: false, have: false, bottled: false,
+      key: 'egg',
+      ingredientRef: 'egg',
+      formRef: 'white',
+      name: 'Egg',
+      amount: 96.3,
+      unit: 'ml',
+      staple: false,
+      garnish: false,
+      have: false,
+      bottled: false,
       countUnit: { singular: 'white', plural: 'whites', ml: 32.1, snap: 'half' },
-      proseName: 'egg white', from: [],
+      proseName: 'egg white',
+      from: [],
     },
     {
-      key: 'orange', ingredientRef: 'orange', formRef: 'standard', name: 'Orange',
-      amount: 140, unit: 'g', staple: false, garnish: true, have: false, bottled: false,
-      countUnit: { singular: 'orange', plural: 'oranges', g: 140, snap: 'half' }, from: [],
+      key: 'orange',
+      ingredientRef: 'orange',
+      formRef: 'standard',
+      name: 'Orange',
+      amount: 140,
+      unit: 'g',
+      staple: false,
+      garnish: true,
+      have: false,
+      bottled: false,
+      countUnit: { singular: 'orange', plural: 'oranges', g: 140, snap: 'half' },
+      from: [],
     },
   ];
 

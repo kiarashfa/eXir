@@ -12,10 +12,17 @@ import PlanPage from '../components/plan/PlanPage.svelte';
 import BaseLayout from '../layouts/BaseLayout.astro';
 ---
 
-<BaseLayout title="Plan · eXir" description="Plan an occasion and get the shopping list that follows from it." noindex current="plan">
+<BaseLayout
+  title="Plan · eXir"
+  description="Plan an occasion and get the shopping list that follows from it."
+  noindex
+  current="plan"
+>
   <section class="wrap page-head">
     <h1>Plan</h1>
-    <p class="lede">What to make, how much of it, and what to buy, worked out from the drinks rather than guessed.</p>
+    <p class="lede">
+      What to make, how much of it, and what to buy, worked out from the drinks rather than guessed.
+    </p>
   </section>
 
   {/* The island renders nothing until it hydrates, so its slot is zero-high
@@ -30,7 +37,9 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       the area is not blank while the module arrives, and the island removes it
       on mount. */}
   <div class="tool-shell">
-    <p class="wrap aside" data-tool-placeholder>Reading your plan…</p>
+    <p class="wrap aside" data-tool-placeholder>
+      Reading your plan…
+    </p>
     <PlanPage client:only="svelte" />
   </div>
 
@@ -38,9 +47,9 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     <div class="card glass note-card">
       <h2 class="card-title">What this remembers</h2>
       <p>
-        Nothing on this page leaves your browser. There are no accounts here and nothing to sign
-        in to, which also means what you save lives in one browser on one device and the site
-        cannot move it for you.
+        Nothing on this page leaves your browser. There are no accounts here and nothing to sign in
+        to, which also means what you save lives in one browser on one device and the site cannot
+        move it for you.
       </p>
     </div>
     <div class="card glass note-card">

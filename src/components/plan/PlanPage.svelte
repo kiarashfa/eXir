@@ -13,7 +13,11 @@
    */
   import { onMount } from 'svelte';
 
-  import { buildShoppingList, type ShoppingLine, type ShoppingList } from '../../lib/plan/aggregate.ts';
+  import {
+    buildShoppingList,
+    type ShoppingLine,
+    type ShoppingList,
+  } from '../../lib/plan/aggregate.ts';
   import { buildOccasion, BOTTLE, ICE, type OccasionView } from '../../lib/plan/occasion.ts';
   import { resolvePlan, type ResolvedPlan } from '../../lib/plan/resolve.ts';
   import { decodeItems, shareText, shareUrl, shoppingText } from '../../lib/plan/share.ts';
@@ -30,7 +34,12 @@
     type PlanState,
   } from '../../lib/plan/store.ts';
   import { base, loadCatalog, loadDetails, loadIngredients } from '../../lib/client/data.ts';
-  import { countedName, type CatalogEntry, type DrinkDetail, type IndexedIngredient } from '../../lib/catalog.ts';
+  import {
+    countedName,
+    type CatalogEntry,
+    type DrinkDetail,
+    type IndexedIngredient,
+  } from '../../lib/catalog.ts';
   import { formatCountUnit, formatQuantity } from '../../lib/math/quantity.ts';
   import type { UnitSystem } from '../../lib/math/types.ts';
   import { formatBulkWeight, formatDuration, formatMetric } from '../../lib/math/units.ts';
@@ -114,9 +123,7 @@
   });
 
   const resolvedPlan = $derived<ResolvedPlan>(
-    status === 'ready'
-      ? resolvePlan(normalised, entries, details)
-      : { items: [], dropped: [] },
+    status === 'ready' ? resolvePlan(normalised, entries, details) : { items: [], dropped: [] },
   );
 
   const list = $derived<ShoppingList>(
@@ -220,8 +227,8 @@
   <div class="wrap">
     <p class="callout">
       <b>Someone shared this plan with you.</b>
-      It is shown as they sent it and nothing here has touched your own plan. What they already had
-      at home is deliberately not part of the link.
+      It is shown as they sent it and nothing here has touched your own plan. What they already had at
+      home is deliberately not part of the link.
       <button class="chip" type="button" onclick={adoptShared}>Copy to my plan</button>
     </p>
   </div>
@@ -253,14 +260,16 @@
               type="button"
               disabled={readOnly || active.occasion.guests <= 0}
               onclick={() => commit(setOccasion(plan, { guests: plan.occasion.guests - 1 }))}
-              aria-label="One guest fewer">−</button>
+              aria-label="One guest fewer">−</button
+            >
             <span class="step-count">{active.occasion.guests}</span>
             <button
               class="step-btn"
               type="button"
               disabled={readOnly}
               onclick={() => commit(setOccasion(plan, { guests: plan.occasion.guests + 1 }))}
-              aria-label="One guest more">+</button>
+              aria-label="One guest more">+</button
+            >
           </div>
         </div>
 
@@ -273,7 +282,8 @@
               disabled={readOnly || active.occasion.drinksPerGuest <= 0}
               onclick={() =>
                 commit(setOccasion(plan, { drinksPerGuest: plan.occasion.drinksPerGuest - 1 }))}
-              aria-label="One drink each fewer">−</button>
+              aria-label="One drink each fewer">−</button
+            >
             <span class="step-count">{active.occasion.drinksPerGuest}</span>
             <button
               class="step-btn"
@@ -281,7 +291,8 @@
               disabled={readOnly}
               onclick={() =>
                 commit(setOccasion(plan, { drinksPerGuest: plan.occasion.drinksPerGuest + 1 }))}
-              aria-label="One drink each more">+</button>
+              aria-label="One drink each more">+</button
+            >
           </div>
         </div>
 
@@ -309,11 +320,11 @@
             <button
               type="button"
               aria-pressed={system === 'metric'}
-              onclick={() => (system = 'metric')}>ml</button>
-            <button
-              type="button"
-              aria-pressed={system === 'us'}
-              onclick={() => (system = 'us')}>oz</button>
+              onclick={() => (system = 'metric')}>ml</button
+            >
+            <button type="button" aria-pressed={system === 'us'} onclick={() => (system = 'us')}
+              >oz</button
+            >
           </div>
         </div>
       </section>
@@ -340,7 +351,8 @@
                     <button
                       class="link-button"
                       type="button"
-                      onclick={() => commit(removeItem(plan, resolved.item.uid))}>
+                      onclick={() => commit(removeItem(plan, resolved.item.uid))}
+                    >
                       Remove<span class="visually-hidden"> {resolved.entry.title}</span>
                     </button>
                   {/if}
@@ -353,16 +365,22 @@
                       type="button"
                       disabled={readOnly || resolved.item.drinks <= 1}
                       onclick={() =>
-                        commit(updateItem(plan, resolved.item.uid, { drinks: resolved.item.drinks - 1 }))}
-                      aria-label="One fewer">−</button>
+                        commit(
+                          updateItem(plan, resolved.item.uid, { drinks: resolved.item.drinks - 1 }),
+                        )}
+                      aria-label="One fewer">−</button
+                    >
                     <span class="step-count">{resolved.item.drinks}</span>
                     <button
                       class="step-btn"
                       type="button"
                       disabled={readOnly}
                       onclick={() =>
-                        commit(updateItem(plan, resolved.item.uid, { drinks: resolved.item.drinks + 1 }))}
-                      aria-label="One more">+</button>
+                        commit(
+                          updateItem(plan, resolved.item.uid, { drinks: resolved.item.drinks + 1 }),
+                        )}
+                      aria-label="One more">+</button
+                    >
                   </div>
 
                   <div class="segmented" role="group" aria-label="Service">
@@ -370,14 +388,18 @@
                       type="button"
                       disabled={readOnly}
                       aria-pressed={resolved.service === 'order'}
-                      onclick={() => commit(updateItem(plan, resolved.item.uid, { service: 'order' }))}
-                      >Made to order</button>
+                      onclick={() =>
+                        commit(updateItem(plan, resolved.item.uid, { service: 'order' }))}
+                      >Made to order</button
+                    >
                     <button
                       type="button"
                       disabled={readOnly || resolved.version.batchable === 'none'}
                       aria-pressed={resolved.service === 'batch'}
-                      onclick={() => commit(updateItem(plan, resolved.item.uid, { service: 'batch' }))}
-                      >Batched</button>
+                      onclick={() =>
+                        commit(updateItem(plan, resolved.item.uid, { service: 'batch' }))}
+                      >Batched</button
+                    >
                   </div>
                 </div>
 
@@ -404,9 +426,9 @@
 
         {#if !persistent}
           <p class="disclaimer">
-            <strong>Not saved.</strong> This browser is not letting the site store anything, so this
-            plan will be gone when you close the tab. Everything on the page still works, and the
-            share link still carries it.
+            <strong>Not saved.</strong> This browser is not letting the site store anything, so this plan
+            will be gone when you close the tab. Everything on the page still works, and the share link
+            still carries it.
           </p>
         {/if}
       </section>
@@ -447,12 +469,15 @@
                       type="button"
                       disabled={readOnly || !prep.purchasable}
                       aria-pressed={prep.choice === 'buy'}
-                      onclick={() => commit(setPreparationChoice(plan, prep.id, 'buy'))}>Buy</button>
+                      onclick={() => commit(setPreparationChoice(plan, prep.id, 'buy'))}>Buy</button
+                    >
                     <button
                       type="button"
                       disabled={readOnly}
                       aria-pressed={prep.choice === 'make'}
-                      onclick={() => commit(setPreparationChoice(plan, prep.id, 'make'))}>Make</button>
+                      onclick={() => commit(setPreparationChoice(plan, prep.id, 'make'))}
+                      >Make</button
+                    >
                   </div>
                   {#if !prep.purchasable}
                     <p class="control-reason">Nobody sells this one, so it is always made.</p>
@@ -536,7 +561,9 @@
                     checked={active.includeStaples}
                     disabled={readOnly}
                     onchange={(e) =>
-                      commit(setIncludeStaples(plan, (e.currentTarget as HTMLInputElement).checked))}
+                      commit(
+                        setIncludeStaples(plan, (e.currentTarget as HTMLInputElement).checked),
+                      )}
                   />
                   Include them when I copy the list
                 </label>
@@ -598,31 +625,36 @@
               <span
                 class="spec-val"
                 title="Computed from the dilution model: a millilitre of water the drinks take on is a gram of ice gone. Batched drinks contribute none, because their dilution is bought as water instead."
-              >{formatBulkWeight(occasion.ice.chillingG, system)}</span>
+                >{formatBulkWeight(occasion.ice.chillingG, system)}</span
+              >
             </div>
             <div class="spec-cell">
               <span class="spec-key">In the shaker</span>
               <span class="spec-val est" title={ICE.mixingNote}
-                >{formatBulkWeight(occasion.ice.mixingG, system)}</span>
+                >{formatBulkWeight(occasion.ice.mixingG, system)}</span
+              >
             </div>
             <div class="spec-cell">
               <span class="spec-key">In the glass</span>
               <span
                 class="spec-val"
                 title="Weighed from the ice volume each glass displaces, at the density of ice. It is the same figure the glassware fit check reads."
-              >{formatBulkWeight(occasion.ice.servingG, system)}</span>
+                >{formatBulkWeight(occasion.ice.servingG, system)}</span
+              >
             </div>
             <div class="spec-cell">
               <span class="spec-key">Melt allowance</span>
               <span class="spec-val est" title={ICE.meltNote}
-                >{formatBulkWeight(occasion.ice.meltG, system)}</span>
+                >{formatBulkWeight(occasion.ice.meltG, system)}</span
+              >
             </div>
             <div class="spec-cell spec-cell--alcohol">
               <span class="spec-key">Buy</span>
               <span
                 class="spec-val est"
                 title="Everything above it, added up. Two of the four parts are stated allowances rather than measurements, so the total is an estimate."
-              >{formatBulkWeight(occasion.ice.totalG, system)}</span>
+                >{formatBulkWeight(occasion.ice.totalG, system)}</span
+              >
             </div>
           </div>
           <p class="aside">
@@ -635,8 +667,8 @@
           {#if occasion.ice.savedByBatchingG > 0}
             <p class="callout">
               Batching what you have batched saves
-              {formatBulkWeight(occasion.ice.savedByBatchingG, system)} of ice, because a batch
-              meets no ice at all. Its dilution goes in as water.
+              {formatBulkWeight(occasion.ice.savedByBatchingG, system)} of ice, because a batch meets
+              no ice at all. Its dilution goes in as water.
             </p>
           {/if}
 
@@ -648,7 +680,8 @@
                   <b
                     class="est"
                     title={`${bottle.totalMl.toFixed(0)} ml divided by a stated ${bottle.bottleMl} ml ${bottle.basis} and rounded up. It is the one place the site divides by a package size, and the denominator is stated rather than guessed.`}
-                  >{bottle.bottles}</b>
+                    >{bottle.bottles}</b
+                  >
                   {bottle.bottles === 1 ? 'bottle' : 'bottles'} of {bottle.name}
                   <span class="aside">
                     {formatMetric(bottle.totalMl, 'ml')} at a {bottle.bottleMl} ml {bottle.basis}
@@ -658,8 +691,8 @@
             </ul>
             <p class="aside">
               An estimate, and the one place the site divides by a package size. The denominator is
-              stated rather than guessed: {BOTTLE.defaultMl} ml is the EU standard for a spirit
-              bottle and {BOTTLE.byCountry['United States']} ml the US one.
+              stated rather than guessed: {BOTTLE.defaultMl} ml is the EU standard for a spirit bottle
+              and {BOTTLE.byCountry['United States']} ml the US one.
             </p>
           {/if}
 

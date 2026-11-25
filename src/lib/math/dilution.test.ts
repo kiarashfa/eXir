@@ -67,7 +67,11 @@ test('a fixed class ignores the starting strength', () => {
 });
 
 test('shaking takes on more water than stirring at the same strength', () => {
-  const stirred = computeDilution({ pouredVolumeMl: 100, pouredAbvPercent: 27, classId: 'stirred' });
+  const stirred = computeDilution({
+    pouredVolumeMl: 100,
+    pouredAbvPercent: 27,
+    classId: 'stirred',
+  });
   const shaken = computeDilution({ pouredVolumeMl: 100, pouredAbvPercent: 27, classId: 'shaken' });
   const shakenLong = computeDilution({
     pouredVolumeMl: 100,

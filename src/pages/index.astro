@@ -68,24 +68,26 @@ const categories = tally((e) => e.category, 12);
   </section>
 
   <div class="wrap" data-pagefind-ignore>
-    {
-      picks.count > 0 && (
-        <section class="home-section" aria-labelledby="featured-title" {...featuredAttributes(picks)}>
-          <div class="home-section-head">
-            <h2 id="featured-title">Featured today</h2>
-            <a href={`${base}/drinks/`}>All {entries.length} drinks →</a>
-          </div>
-          {/* Every candidate, inert until the script below clones the reader's day. */}
-          <template data-featured-pool>
-            {picks.pool.map((e) => <DrinkCard entry={e} />)}
-          </template>
-          <div class="card-grid" data-featured-list>
-            {featuredSlice(picks.pool, picks.count, picks.start).map((e) => <DrinkCard entry={e} />)}
-          </div>
-          <script is:inline set:html={FEATURED_SCRIPT} />
-        </section>
-      )
-    }
+    {picks.count > 0 && (
+      <section class="home-section" aria-labelledby="featured-title" {...featuredAttributes(picks)}>
+        <div class="home-section-head">
+          <h2 id="featured-title">Featured today</h2>
+          <a href={`${base}/drinks/`}>All {entries.length} drinks →</a>
+        </div>
+        {/* Every candidate, inert until the script below clones the reader's day. */}
+        <template data-featured-pool>
+          {picks.pool.map((e) => (
+            <DrinkCard entry={e} />
+          ))}
+        </template>
+        <div class="card-grid" data-featured-list>
+          {featuredSlice(picks.pool, picks.count, picks.start).map((e) => (
+            <DrinkCard entry={e} />
+          ))}
+        </div>
+        <script is:inline set:html={FEATURED_SCRIPT} />
+      </section>
+    )}
 
     <section class="home-section" aria-labelledby="families-title">
       <div class="home-section-head">
@@ -93,16 +95,14 @@ const categories = tally((e) => e.category, 12);
         <a href={`${base}/families/`}>What a family is →</a>
       </div>
       <ul class="index-list">
-        {
-          families.map((f) => (
-            <li>
-              <a href={`${base}/families/${f.id}/`}>
-                <span>{f.name}</span>
-                <span class="aside">{f.members}</span>
-              </a>
-            </li>
-          ))
-        }
+        {families.map((f) => (
+          <li>
+            <a href={`${base}/families/${f.id}/`}>
+              <span>{f.name}</span>
+              <span class="aside">{f.members}</span>
+            </a>
+          </li>
+        ))}
       </ul>
     </section>
 
@@ -112,16 +112,14 @@ const categories = tally((e) => e.category, 12);
         <a href={`${base}/spirits/`}>All {spirits.total} spirits →</a>
       </div>
       <ul class="index-list">
-        {
-          spirits.shown.map((t) => (
-            <li>
-              <a href={`${base}/spirits/${t.id}/`}>
-                <span>{t.label}</span>
-                <span class="aside">{t.count}</span>
-              </a>
-            </li>
-          ))
-        }
+        {spirits.shown.map((t) => (
+          <li>
+            <a href={`${base}/spirits/${t.id}/`}>
+              <span>{t.label}</span>
+              <span class="aside">{t.count}</span>
+            </a>
+          </li>
+        ))}
       </ul>
     </section>
 
@@ -131,21 +129,21 @@ const categories = tally((e) => e.category, 12);
         <a href={`${base}/categories/`}>All {categories.total} categories →</a>
       </div>
       <ul class="index-list">
-        {
-          categories.shown.map((t) => (
-            <li>
-              <a href={`${base}/categories/${t.id}/`}>
-                <span>{t.label}</span>
-                <span class="aside">{t.count}</span>
-              </a>
-            </li>
-          ))
-        }
+        {categories.shown.map((t) => (
+          <li>
+            <a href={`${base}/categories/${t.id}/`}>
+              <span>{t.label}</span>
+              <span class="aside">{t.count}</span>
+            </a>
+          </li>
+        ))}
       </ul>
     </section>
 
     <div class="home-cta">
-      <a class="catalogue-more-button" href={`${base}/drinks/`}>Browse all {entries.length} drinks</a>
+      <a class="catalogue-more-button" href={`${base}/drinks/`}>
+        Browse all {entries.length} drinks
+      </a>
     </div>
   </div>
 </BaseLayout>

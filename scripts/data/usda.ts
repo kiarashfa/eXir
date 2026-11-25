@@ -138,7 +138,16 @@ const ML_PER = new Map<string, number>([
 ]);
 
 /** Units that only ever measure a poured liquid. */
-const LIQUID_UNITS = new Set(['fl oz', 'floz', 'ml', 'milliliter', 'liter', 'litre', 'quart', 'pint']);
+const LIQUID_UNITS = new Set([
+  'fl oz',
+  'floz',
+  'ml',
+  'milliliter',
+  'liter',
+  'litre',
+  'quart',
+  'pint',
+]);
 
 /**
  * Nothing that goes in a drink is genuinely lighter than this. A figure below
@@ -181,8 +190,7 @@ export function densityFrom(record: FoodRecord): Density | null {
   for (const portion of record.foodPortions ?? []) {
     const unitText = normaliseUnit(portion.measureUnit?.name ?? '');
     const modifier = normaliseUnit(portion.modifier ?? '');
-    const candidate =
-      unitText !== 'undetermined' && ML_PER.has(unitText) ? unitText : modifier;
+    const candidate = unitText !== 'undetermined' && ML_PER.has(unitText) ? unitText : modifier;
 
     const mlPerUnit = ML_PER.get(candidate);
     if (!mlPerUnit) continue;
@@ -302,14 +310,16 @@ function describe(record: FoodRecord): void {
   if (!density) {
     console.log('  density     — none; a density class will be needed, marked estimated');
   } else {
-    console.log(`  density     ${density.gPerMl.toFixed(4)} g/ml  [${density.kind}]  (${density.from})`);
-    if (density.note) console.log(`              ${density.usable ? 'CHECK' : 'REJECTED'}: ${density.note}`);
+    console.log(
+      `  density     ${density.gPerMl.toFixed(4)} g/ml  [${density.kind}]  (${density.from})`,
+    );
+    if (density.note)
+      console.log(`              ${density.usable ? 'CHECK' : 'REJECTED'}: ${density.note}`);
   }
   if (alcohol !== undefined) {
-    const line =
-      density?.usable
-        ? `${alcohol} g/100 g  ->  ${abvFrom(alcohol, density.gPerMl).toFixed(1)}% ABV`
-        : `${alcohol} g/100 g  (no usable density, so no ABV)`;
+    const line = density?.usable
+      ? `${alcohol} g/100 g  ->  ${abvFrom(alcohol, density.gPerMl).toFixed(1)}% ABV`
+      : `${alcohol} g/100 g  (no usable density, so no ABV)`;
     console.log(`  alcohol     ${line}`);
   }
   for (const [label, num] of [
@@ -328,7 +338,9 @@ function describe(record: FoodRecord): void {
   const missing = completeness(record);
   if (missing.length) {
     console.log(`\n  INCOMPLETE — no ${missing.join(', ')}.`);
-    console.log('  Read this before adopting it. A record can parse cleanly and still be unusable.');
+    console.log(
+      '  Read this before adopting it. A record can parse cleanly and still be unusable.',
+    );
   }
 }
 
@@ -356,7 +368,9 @@ async function search(query: string, argv: string[], key: string): Promise<void>
   console.log(`${result.totalHits} hits for "${query}"\n`);
   for (const hit of result.foods ?? []) {
     const brand = hit.brandOwner ? `  [${hit.brandOwner}]` : '';
-    console.log(`  ${String(hit.fdcId).padEnd(9)} ${hit.dataType.padEnd(11)} ${hit.description}${brand}`);
+    console.log(
+      `  ${String(hit.fdcId).padEnd(9)} ${hit.dataType.padEnd(11)} ${hit.description}${brand}`,
+    );
   }
   console.log('\nFood match beats density. Pick the right food first, then worry about portions.');
 }
@@ -433,19 +447,30 @@ async function emitForm(fdcId: number, argv: string[], key: string): Promise<voi
   console.log('  · acidPercent is 0 here because USDA does not report titratable acidity.');
   console.log('    Citrus and vinegar need it filled in from a cited source.');
   if (!density) {
-    console.log('  · No measured LIQUID density in the block. Use a class from density-classes.json and mark it estimated,');
+    console.log(
+      '  · No measured LIQUID density in the block. Use a class from density-classes.json and mark it estimated,',
+    );
     console.log('    unless you are confirming the candidate below.');
-    if (found && !found.usable) console.log(`  · The record's own figure was rejected: ${found.note}`);
+    if (found && !found.usable)
+      console.log(`  · The record's own figure was rejected: ${found.note}`);
   }
   if (candidate) {
-    console.log(`  · CANDIDATE, deliberately NOT in the block: ${candidate.gPerMl.toFixed(4)} g/ml (${candidate.from}).`);
+    console.log(
+      `  · CANDIDATE, deliberately NOT in the block: ${candidate.gPerMl.toFixed(4)} g/ml (${candidate.from}).`,
+    );
     console.log(`    ${candidate.note}`);
-    console.log('    Paste it in only if this food is poured rather than packed. A crystal or a leaf is packed.');
+    console.log(
+      '    Paste it in only if this food is poured rather than packed. A crystal or a leaf is packed.',
+    );
   }
   if (abvPercent === 0 && alcohol !== undefined) {
-    console.log('  · Alcohol is present but no ABV could be derived. Pass --abv with the bottle strength.');
+    console.log(
+      '  · Alcohol is present but no ABV could be derived. Pass --abv with the bottle strength.',
+    );
   }
-  console.log('  · densityGPerMl must be TRUE density. A bulk/pouring figure is the wrong number here.');
+  console.log(
+    '  · densityGPerMl must be TRUE density. A bulk/pouring figure is the wrong number here.',
+  );
 }
 
 async function main(): Promise<void> {

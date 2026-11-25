@@ -222,9 +222,7 @@ export function formatBulkWeight(grams: number, system: UnitSystem): string {
       : `${groupThousands(Math.round(grams))} g`;
   }
   const pounds = grams / G_PER_LB;
-  return pounds >= 1
-    ? `${groupThousands(roundBase(pounds))} lb`
-    : `${roundBase(gToOz(grams))} oz`;
+  return pounds >= 1 ? `${groupThousands(roundBase(pounds))} lb` : `${roundBase(gToOz(grams))} oz`;
 }
 
 /** Ratios are unitless and never converted. `1 : 16.4`, the field's convention. */

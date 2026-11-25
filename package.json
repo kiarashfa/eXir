@@ -10,7 +10,7 @@
     "dev": "astro dev",
     "preview": "astro preview",
     "astro": "astro",
-    "check": "astro check",
+    "check": "astro check && npm run format:check",
     "test": "node --test \"src/**/*.test.ts\" \"scripts/**/*.test.ts\"",
     "build": "npm run test && npm run check:contrast && npm run check:content && astro build && npm run postbuild:index && npm run check:site && npm run check:images",
     "postbuild:index": "pagefind --site dist",
@@ -22,7 +22,9 @@
     "check:contrast": "node scripts/integrity/contrast.ts",
     "brand": "node scripts/brand/brand.ts",
     "brand:icons": "node scripts/brand/icons.mjs",
-    "check:layout": "node scripts/integrity/layout.mjs"
+    "check:layout": "node scripts/integrity/layout.mjs",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
   },
   "dependencies": {
     "@astrojs/mdx": "^7.0.7",
@@ -43,6 +45,9 @@
     "@resvg/resvg-js": "^2.6.2",
     "pagefind": "^1.5.2",
     "playwright-core": "^1.64.1",
+    "prettier": "3.9.10",
+    "prettier-plugin-astro": "1.1.2",
+    "prettier-plugin-svelte": "4.1.1",
     "satori": "^0.33.5",
     "sharp": "^0.35.3",
     "tinyglobby": "^0.2.17"

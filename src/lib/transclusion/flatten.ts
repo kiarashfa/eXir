@@ -23,8 +23,7 @@ import {
 
 /** A slot in the authored step sequence: either a step, or a Component to inline. */
 export type StepSlot =
-  | { kind: 'inline'; step: Step }
-  | { kind: 'component'; componentRef: string; multiplier?: number };
+  { kind: 'inline'; step: Step } | { kind: 'component'; componentRef: string; multiplier?: number };
 
 export interface Component {
   id: string;
@@ -62,14 +61,20 @@ function rewriteProse(
   stepMap: Map<string, string>,
 ): string {
   return prose
-    .replace(/(<Qty\b[^>]*?\bref\s*=\s*")([^"]*)(")/g, (whole, head: string, ref: string, tail: string) => {
-      const next = refMap.get(refKey(sourceKey, ref));
-      return next ? `${head}${next}${tail}` : whole;
-    })
-    .replace(/(<Dur\b[^>]*?\bstep\s*=\s*")([^"]*)(")/g, (whole, head: string, id: string, tail: string) => {
-      const next = stepMap.get(refKey(sourceKey, id));
-      return next ? `${head}${next}${tail}` : whole;
-    });
+    .replace(
+      /(<Qty\b[^>]*?\bref\s*=\s*")([^"]*)(")/g,
+      (whole, head: string, ref: string, tail: string) => {
+        const next = refMap.get(refKey(sourceKey, ref));
+        return next ? `${head}${next}${tail}` : whole;
+      },
+    )
+    .replace(
+      /(<Dur\b[^>]*?\bstep\s*=\s*")([^"]*)(")/g,
+      (whole, head: string, id: string, tail: string) => {
+        const next = stepMap.get(refKey(sourceKey, id));
+        return next ? `${head}${next}${tail}` : whole;
+      },
+    );
 }
 
 export function flatten(
@@ -153,8 +158,7 @@ export function flatten(
 
   for (const { sourceKey, steps } of resolved) {
     for (const step of steps) {
-      const id =
-        sourceKey === PARENT_KEY ? step.id : `${step.id}${SOURCE_SEPARATOR}${sourceKey}`;
+      const id = sourceKey === PARENT_KEY ? step.id : `${step.id}${SOURCE_SEPARATOR}${sourceKey}`;
       if (seen.has(id)) {
         issues.push({
           kind: 'id-collision',
@@ -185,7 +189,10 @@ export function flatten(
   }
 
   return {
-    lines: orderLinesByFirstUse(merged.lines, steps.map((s) => s.prose)),
+    lines: orderLinesByFirstUse(
+      merged.lines,
+      steps.map((s) => s.prose),
+    ),
     steps,
     components: [...used].map(([id, occurrences]) => ({
       id,

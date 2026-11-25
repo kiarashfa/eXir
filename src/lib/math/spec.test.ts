@@ -51,8 +51,16 @@ function resolve(pairs: Array<[IngredientLine, Ingredient]>): ResolvedLine[] {
 }
 
 const gin = ingredient('gin', 'gin', { abvPercent: 40 });
-const aperitivo = ingredient('campari', 'bitter-aperitivo', { abvPercent: 25, sugarGPer100: 24, per100Basis: 'ml' });
-const vermouth = ingredient('sweet-vermouth', 'vermouth', { abvPercent: 16, sugarGPer100: 13, per100Basis: 'ml' });
+const aperitivo = ingredient('campari', 'bitter-aperitivo', {
+  abvPercent: 25,
+  sugarGPer100: 24,
+  per100Basis: 'ml',
+});
+const vermouth = ingredient('sweet-vermouth', 'vermouth', {
+  abvPercent: 16,
+  sugarGPer100: 13,
+  per100Basis: 'ml',
+});
 
 const equalParts: ResolvedLine[] = resolve([
   [line('gin', 'gin', 30), gin],
@@ -89,7 +97,11 @@ test('the composition of an equal-parts stirred build', () => {
 // the density; a label figure per 100 ml does not. Reading the first as the
 // second understated every dense sweet liquid by its own density.
 test('per-100 figures are read in the basis the Form states', () => {
-  const perGram = ingredient('honey', 'sweetener', { abvPercent: 0, densityGPerMl: 1.43, sugarGPer100: 82 });
+  const perGram = ingredient('honey', 'sweetener', {
+    abvPercent: 0,
+    densityGPerMl: 1.43,
+    sugarGPer100: 82,
+  });
   const perMl = ingredient('syrup', 'syrup', {
     abvPercent: 0,
     densityGPerMl: 1.23,
@@ -300,7 +312,11 @@ test('an added-after line skips the shake fraction but still reaches final volum
     [{ ...line('sparkling', 'sparkling-wine', 65), addedAfterDilution: true }, topper],
   ]);
 
-  const shakenTopped: DrinkVersion = { ...version, dilutionClass: 'shaken', lines: lines.map((r) => r.line) };
+  const shakenTopped: DrinkVersion = {
+    ...version,
+    dilutionClass: 'shaken',
+    lines: lines.map((r) => r.line),
+  };
   const spec = computeDrinkSpec(shakenTopped, lines);
 
   // 45 ml shaken at the fixed 50% fraction is 22.5 ml of dilution water — not
@@ -320,7 +336,11 @@ test('a line without the flag computes exactly as it always has', () => {
     [line('sparkling', 'sparkling-wine', 65), topper],
   ]);
 
-  const shaken: DrinkVersion = { ...version, dilutionClass: 'shaken', lines: lines.map((r) => r.line) };
+  const shaken: DrinkVersion = {
+    ...version,
+    dilutionClass: 'shaken',
+    lines: lines.map((r) => r.line),
+  };
   const spec = computeDrinkSpec(shaken, lines);
 
   close(spec.dilution.dilutionMl, 55); // 50% of the full 110 ml
@@ -448,10 +468,7 @@ test('a brewed drink counts what is added after the brew in its final volume', (
 
 test('a brewed drink with nothing added after the brew is still just its yield', () => {
   const withoutMilk = milkTeaLines.slice(0, 2);
-  const spec = computeDrinkSpec(
-    { ...milkTea, lines: withoutMilk.map((r) => r.line) },
-    withoutMilk,
-  );
+  const spec = computeDrinkSpec({ ...milkTea, lines: withoutMilk.map((r) => r.line) }, withoutMilk);
 
   close(spec.finalVolumeMl, 180);
   // A measured yield is a measurement, so nothing here is an estimate — even
@@ -527,7 +544,12 @@ test('a drink flagged zeroProof that computes above the bound is caught', () => 
 // of its declared alcohol out; and the sugar a yeast ate stayed in the figure.
 // ---------------------------------------------------------------------------
 
-const sweetWater = ingredient('sugar-water', 'syrup', { abvPercent: 0, densityGPerMl: 1, sugarGPer100: 10, per100Basis: 'ml' });
+const sweetWater = ingredient('sugar-water', 'syrup', {
+  abvPercent: 0,
+  densityGPerMl: 1,
+  sugarGPer100: 10,
+  per100Basis: 'ml',
+});
 const fermentLines: ResolvedLine[] = resolve([[line('base', 'sugar-water', 1000), sweetWater]]);
 const ferment = (f: Partial<NonNullable<DrinkVersion['ferment']>>): DrinkVersion => ({
   id: 'classic',
@@ -539,11 +561,18 @@ const ferment = (f: Partial<NonNullable<DrinkVersion['ferment']>>): DrinkVersion
   batchable: 'none',
   lines: fermentLines.map((r) => r.line),
   steps: [],
-  ferment: { stages: [{ id: 'f1', label: 'Primary', days: 5, tempC: [20, 24], sealed: false }], developsAlcohol: false, ...f },
+  ferment: {
+    stages: [{ id: 'f1', label: 'Primary', days: 5, tempC: [20, 24], sealed: false }],
+    developsAlcohol: false,
+    ...f,
+  },
 });
 
 test('a yeast ferment is charged at least the sugar its declared alcohol came from', () => {
-  const spec = computeDrinkSpec(ferment({ developsAlcohol: true, estimatedAbvRange: [1, 3] }), fermentLines);
+  const spec = computeDrinkSpec(
+    ferment({ developsAlcohol: true, estimatedAbvRange: [1, 3] }),
+    fermentLines,
+  );
   // 250 ml a drink at the 2% midpoint: 5 ml ethanol, 3.945 g, from 7.72 g of sugar.
   const ethanolG = 250 * 0.02 * 0.789;
   close(spec.composition.sugarG, 25 - ethanolG / 0.511, 1e-2);

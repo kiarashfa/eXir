@@ -77,7 +77,11 @@ const subtitle = fixture
       <div class="card glass">
         <h2 class="card-title">Resolve issues</h2>
         <ul class="keeping-body">
-          {issues.map((i) => <li>{i.where} · {i.message}</li>)}
+          {issues.map((i) => (
+            <li>
+              {i.where} · {i.message}
+            </li>
+          ))}
         </ul>
       </div>
     </div>

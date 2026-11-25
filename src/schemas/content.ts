@@ -306,8 +306,7 @@ export const ingredientLine = z
     if (v.consumedFraction === 0 && !v.consumedFractionNote) {
       ctx.addIssue({
         code: 'custom',
-        message:
-          'a line that reaches the glass not at all has to say so in a consumedFractionNote',
+        message: 'a line that reaches the glass not at all has to say so in a consumedFractionNote',
         path: ['consumedFractionNote'],
       });
     }
@@ -563,7 +562,15 @@ export const drinkVersion = z
       .optional(),
     brew: z
       .object({
-        method: z.enum(['pour-over', 'immersion', 'espresso', 'moka', 'cold-brew', 'steep', 'gongfu']),
+        method: z.enum([
+          'pour-over',
+          'immersion',
+          'espresso',
+          'moka',
+          'cold-brew',
+          'steep',
+          'gongfu',
+        ]),
         /**
          * The dose and the brew water are LINES, named here rather than
          * restated.
@@ -607,7 +614,9 @@ export const drinkVersion = z
           .min(1),
         developsAlcohol: z.boolean(),
         estimatedAbvRange: z.tuple([z.number(), z.number()]).optional(),
-        residualSugarGPerL: z.tuple([z.number().nonnegative(), z.number().nonnegative()]).optional(),
+        residualSugarGPerL: z
+          .tuple([z.number().nonnegative(), z.number().nonnegative()])
+          .optional(),
         residualSugarNote: z.string().optional(),
         safetyNote: z.string().optional(),
       })
@@ -709,4 +718,7 @@ export type IngredientParity = Assignable<z.infer<typeof ingredient>, Ingredient
 export type LineParity = Assignable<z.infer<typeof ingredientLine>, IngredientLine>;
 export type AllergenParity = Assignable<z.infer<typeof allergen>, Allergen>;
 export type AnimalOriginParity = Assignable<z.infer<typeof animalOrigin>, AnimalOrigin>;
-export type StepPhaseParity = Assignable<z.infer<typeof stepMeta>['phase'], Step['phase'] | undefined>;
+export type StepPhaseParity = Assignable<
+  z.infer<typeof stepMeta>['phase'],
+  Step['phase'] | undefined
+>;

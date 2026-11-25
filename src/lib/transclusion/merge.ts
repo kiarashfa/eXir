@@ -128,7 +128,10 @@ export function mergeContributions(contributions: LineContribution[]): MergeResu
       // The line's own ref resolves to its whole contribution.
       const lineRef = `${c.line.id}${SOURCE_SEPARATOR}${c.sourceKey}`;
       if (!refMap.has(refKey(c.sourceKey, c.line.id))) {
-        refMap.set(refKey(c.sourceKey, c.line.id), c.line.portions ? lineRef : portions[portions.length - 1]!.id);
+        refMap.set(
+          refKey(c.sourceKey, c.line.id),
+          c.line.portions ? lineRef : portions[portions.length - 1]!.id,
+        );
       }
     }
 

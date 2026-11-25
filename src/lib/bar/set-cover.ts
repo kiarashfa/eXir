@@ -78,9 +78,7 @@ export function unlockRanking(matches: DrinkMatch[], limit = 5): Unlock[] {
     })
     .sort(
       (a, b) =>
-        b.count - a.count ||
-        b.families.length - a.families.length ||
-        a.id.localeCompare(b.id),
+        b.count - a.count || b.families.length - a.families.length || a.id.localeCompare(b.id),
     )
     .slice(0, limit);
 }

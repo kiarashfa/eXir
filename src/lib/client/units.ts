@@ -26,7 +26,8 @@ const store = defineStore<UnitPreference>({
   key: 'exir.units.v1',
   schema: 1,
   empty: () => ({ system: 'metric' }),
-  parse: (raw) => (raw['system'] === 'us' || raw['system'] === 'metric' ? { system: raw['system'] } : null),
+  parse: (raw) =>
+    raw['system'] === 'us' || raw['system'] === 'metric' ? { system: raw['system'] } : null,
 });
 
 /** Apply the stored preference and keep it in step with the shared atom. */

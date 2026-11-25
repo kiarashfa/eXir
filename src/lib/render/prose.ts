@@ -153,9 +153,10 @@ export function renderProse(prose: string, context: ProseContext): string {
       case 'Abv': {
         const ref = stringAttr(rawAttrs, 'ref') ?? '';
         const abv = abvFor(source, ref);
-        out += abv == null
-          ? `<span class="value is-unresolved">[${escapeHtml(ref)}]</span>`
-          : abvHtml(abv, ref);
+        out +=
+          abv == null
+            ? `<span class="value is-unresolved">[${escapeHtml(ref)}]</span>`
+            : abvHtml(abv, ref);
         break;
       }
     }

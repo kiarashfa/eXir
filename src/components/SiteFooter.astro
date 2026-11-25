@@ -26,24 +26,33 @@ const links = [
  */
 const COPYRIGHT_START_YEAR = 2026;
 const buildYear = new Date().getFullYear();
-const years = buildYear > COPYRIGHT_START_YEAR ? `${COPYRIGHT_START_YEAR}–${buildYear}` : `${COPYRIGHT_START_YEAR}`;
-
+const years =
+  buildYear > COPYRIGHT_START_YEAR
+    ? `${COPYRIGHT_START_YEAR}–${buildYear}`
+    : `${COPYRIGHT_START_YEAR}`;
 ---
 
 <footer class="site-foot" data-pagefind-ignore>
   <div class="wrap">
     <div class="foot-bar">
       <nav class="foot-links" aria-label="Site">
-        <a class="foot-brand" href={`${base}/`}>e<b>X</b>ir</a>
+        <a class="foot-brand" href={`${base}/`}>
+          e<b>X</b>ir
+        </a>
         <ul>
-          {links.map((l) => <li><a href={l.href}>{l.label}</a></li>)}
+          {links.map((l) => (
+            <li>
+              <a href={l.href}>{l.label}</a>
+            </li>
+          ))}
         </ul>
       </nav>
       <p class="foot-copy">© {years} Kiarash Farajzadehahary</p>
     </div>
     <div class="foot-sub">
       <p class="foot-note">
-        Strength, energy and allergen figures are computed from published data for reference. They describe what is in a drink, not what anyone should drink.
+        Strength, energy and allergen figures are computed from published data for reference. They
+        describe what is in a drink, not what anyone should drink.
       </p>
       <p class="foot-responsible">Drink responsibly.</p>
     </div>

@@ -92,8 +92,8 @@ export const planStore: Store<PlanState> = defineStore<PlanState>({
         ? raw['have'].filter((v): v is string => typeof v === 'string')
         : [],
       makePreparations: Object.fromEntries(
-        Object.entries(prep).filter((pair): pair is [string, 'make' | 'buy'] =>
-          pair[1] === 'make' || pair[1] === 'buy',
+        Object.entries(prep).filter(
+          (pair): pair is [string, 'make' | 'buy'] => pair[1] === 'make' || pair[1] === 'buy',
         ),
       ),
       includeStaples: raw['includeStaples'] === true,

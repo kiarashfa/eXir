@@ -19,7 +19,8 @@ const CEILING_MB_DEFAULT = 700;
 
 const args = parseArgs(process.argv.slice(2));
 const dir = typeof args.get('dir') === 'string' ? (args.get('dir') as string) : 'public/images';
-const ceilingMb = typeof args.get('ceiling') === 'string' ? Number(args.get('ceiling')) : CEILING_MB_DEFAULT;
+const ceilingMb =
+  typeof args.get('ceiling') === 'string' ? Number(args.get('ceiling')) : CEILING_MB_DEFAULT;
 
 if (!existsSync(dir)) {
   console.log(`Image budget: nothing at ${dir} yet.`);
@@ -45,7 +46,9 @@ const mb = (bytes: number): string => (bytes / 1024 / 1024).toFixed(1);
 
 for (const [group, g] of [...perGroup].sort()) {
   const avgKb = g.count > 0 ? Math.round(g.bytes / g.count / 1024) : 0;
-  console.log(`  ${group.padEnd(16)} ${String(g.count).padStart(5)} files  ${mb(g.bytes).padStart(8)} MB  (~${avgKb} KB each)`);
+  console.log(
+    `  ${group.padEnd(16)} ${String(g.count).padStart(5)} files  ${mb(g.bytes).padStart(8)} MB  (~${avgKb} KB each)`,
+  );
 }
 
 const totalMb = totalBytes / 1024 / 1024;

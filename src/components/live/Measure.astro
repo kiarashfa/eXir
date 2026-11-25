@@ -36,6 +36,8 @@ const { value, label } = formatMeasure(amount, unit, system);
     data-estimated={estimated ? '' : undefined}
     title={title}
   >
-    <span class="n">{estimated ? `~${value}` : value}</span><small class="u">{label}</small>
-  </span>{suffix && <small {...(suffixAttr ? { [suffixAttr]: '' } : {})}>{` ${suffix}`}</small>}
+    <span class="n">{estimated ? `~${value}` : value}</span>
+    <small class="u">{label}</small>
+  </span>
+  {suffix && <small {...(suffixAttr ? { [suffixAttr]: '' } : {})}>{` ${suffix}`}</small>}
 </span>

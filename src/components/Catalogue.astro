@@ -66,17 +66,26 @@ const menus = [
   {
     key: 'strength',
     label: 'Strength',
-    values: inOrder(present((e) => [e.strength]), ['zero-proof', 'low', 'medium', 'strong']),
+    values: inOrder(
+      present((e) => [e.strength]),
+      ['zero-proof', 'low', 'medium', 'strong'],
+    ),
   },
   {
     key: 'temp',
     label: 'Served',
-    values: inOrder(present((e) => [e.servingTemp]), ['hot', 'warm', 'room', 'chilled', 'iced', 'frozen']),
+    values: inOrder(
+      present((e) => [e.servingTemp]),
+      ['hot', 'warm', 'room', 'chilled', 'iced', 'frozen'],
+    ),
   },
   {
     key: 'diff',
     label: 'Difficulty',
-    values: inOrder(present((e) => [e.difficulty.toLowerCase()]), ['easy', 'medium', 'hard']),
+    values: inOrder(
+      present((e) => [e.difficulty.toLowerCase()]),
+      ['easy', 'medium', 'hard'],
+    ),
   },
   { key: 'spirit', label: 'Spirit', values: alphabetical(present((e) => e.baseSpirits)) },
   { key: 'diet', label: 'Diet', values: alphabetical(present((e) => e.diets)) },
@@ -142,14 +151,20 @@ const rowData = (e: CatalogEntry) => ({
   <section class="filters card glass" aria-label="Filter the catalogue">
     <div class="filters-head">
       <span class="filters-title">Filter</span>
-      <span class="aside" data-filter-count aria-live="polite">{entries.length} drinks</span>
+      <span class="aside" data-filter-count aria-live="polite">
+        {entries.length} drinks
+      </span>
       <div class="active-filters" data-active-filters hidden></div>
-      <button class="link-button" type="button" data-filter-clear hidden>Clear all</button>
+      <button class="link-button" type="button" data-filter-clear hidden>
+        Clear all
+      </button>
     </div>
     <form class="filters-body" data-catalogue-filters>
       <div class="filter-top">
         <div class="filter-search">
-          <label class="visually-hidden" for="cat-search">Find a drink</label>
+          <label class="visually-hidden" for="cat-search">
+            Find a drink
+          </label>
           <input
             class="search-input"
             id="cat-search"
@@ -176,37 +191,35 @@ const rowData = (e: CatalogEntry) => ({
             </span>
           </summary>
           <div class="dd-panel dd-panel--ranges" role="group" aria-label="Ranges">
-            {
-              ranges.map((range) => (
-                <div class="filter-range">
-                  <span class="filter-range-label">{range.label}</span>
-                  <label class="visually-hidden" for={`min-${range.key}`}>
-                    Minimum {range.label} in {range.unit}
-                  </label>
-                  <input
-                    class="range-input"
-                    id={`min-${range.key}`}
-                    type="number"
-                    inputmode="numeric"
-                    placeholder="min"
-                    data-filter-min={range.key}
-                  />
-                  <span aria-hidden="true">to</span>
-                  <label class="visually-hidden" for={`max-${range.key}`}>
-                    Maximum {range.label} in {range.unit}
-                  </label>
-                  <input
-                    class="range-input"
-                    id={`max-${range.key}`}
-                    type="number"
-                    inputmode="numeric"
-                    placeholder="max"
-                    data-filter-max={range.key}
-                  />
-                  <span class="filter-range-unit">{range.unit}</span>
-                </div>
-              ))
-            }
+            {ranges.map((range) => (
+              <div class="filter-range">
+                <span class="filter-range-label">{range.label}</span>
+                <label class="visually-hidden" for={`min-${range.key}`}>
+                  Minimum {range.label} in {range.unit}
+                </label>
+                <input
+                  class="range-input"
+                  id={`min-${range.key}`}
+                  type="number"
+                  inputmode="numeric"
+                  placeholder="min"
+                  data-filter-min={range.key}
+                />
+                <span aria-hidden="true">to</span>
+                <label class="visually-hidden" for={`max-${range.key}`}>
+                  Maximum {range.label} in {range.unit}
+                </label>
+                <input
+                  class="range-input"
+                  id={`max-${range.key}`}
+                  type="number"
+                  inputmode="numeric"
+                  placeholder="max"
+                  data-filter-max={range.key}
+                />
+                <span class="filter-range-unit">{range.unit}</span>
+              </div>
+            ))}
             <button class="dd-clear" type="button" data-dd-clear>
               Clear ranges
             </button>
@@ -214,9 +227,13 @@ const rowData = (e: CatalogEntry) => ({
         </details>
 
         <div class="filter-sort">
-          <label class="visually-hidden" for="cat-sort">Sort by</label>
+          <label class="visually-hidden" for="cat-sort">
+            Sort by
+          </label>
           <select id="cat-sort" data-filter-sort>
-            {sorts.map((s) => <option value={s.value}>Sort: {s.label}</option>)}
+            {sorts.map((s) => (
+              <option value={s.value}>Sort: {s.label}</option>
+            ))}
           </select>
           <button class="chip" type="button" data-filter-direction aria-pressed="false">
             <span data-direction-label>A–Z</span>
@@ -224,88 +241,89 @@ const rowData = (e: CatalogEntry) => ({
         </div>
 
         <div class="segmented" role="group" aria-label="Catalogue view" data-catalogue-view>
-          <button type="button" data-value="cards" aria-pressed="true">Cards</button>
-          <button type="button" data-value="table" aria-pressed="false">Table</button>
+          <button type="button" data-value="cards" aria-pressed="true">
+            Cards
+          </button>
+          <button type="button" data-value="table" aria-pressed="false">
+            Table
+          </button>
         </div>
       </div>
 
       <div class="filter-menus" style={`--menus: ${menus.length + (allergens.length > 0 ? 1 : 0)}`}>
-        {
-          menus.map((menu) => (
-            <details class="dd" data-dd>
-              <summary class="dd-button">
-                {menu.label}
-                <span class="dd-count" data-dd-count hidden />
-                <span class="dd-caret" aria-hidden="true">
-                  ▾
-                </span>
-              </summary>
-              <div class="dd-panel" role="group" aria-label={menu.label}>
-                {menu.values.length > SEARCH_FROM && (
-                  <input
-                    class="dd-search"
-                    type="search"
-                    placeholder={`Find ${menu.label.toLowerCase()}`}
-                    aria-label={`Find ${menu.label.toLowerCase()}`}
-                    data-dd-search
-                  />
-                )}
-                <ul class="dd-list">
-                  {menu.values.map((value) => (
-                    <li>
-                      <label class="dd-option">
-                        <input type="checkbox" data-filter-facet={`${menu.key}:${value}`} />
-                        <span class="dd-label">{humanise(value)}</span>
-                        <span class="dd-n" data-dd-n={`${menu.key}:${value}`} />
-                      </label>
-                    </li>
-                  ))}
-                </ul>
-                <p class="dd-none" data-dd-none hidden>
-                  Nothing matches.
-                </p>
-                <button class="dd-clear" type="button" data-dd-clear>
-                  Clear {menu.label.toLowerCase()}
-                </button>
-              </div>
-            </details>
-          ))
-        }
+        {menus.map((menu) => (
+          <details class="dd" data-dd>
+            <summary class="dd-button">
+              {menu.label}
+              <span class="dd-count" data-dd-count hidden />
+              <span class="dd-caret" aria-hidden="true">
+                ▾
+              </span>
+            </summary>
+            <div class="dd-panel" role="group" aria-label={menu.label}>
+              {menu.values.length > SEARCH_FROM && (
+                <input
+                  class="dd-search"
+                  type="search"
+                  placeholder={`Find ${menu.label.toLowerCase()}`}
+                  aria-label={`Find ${menu.label.toLowerCase()}`}
+                  data-dd-search
+                />
+              )}
+              <ul class="dd-list">
+                {menu.values.map((value) => (
+                  <li>
+                    <label class="dd-option">
+                      <input type="checkbox" data-filter-facet={`${menu.key}:${value}`} />
+                      <span class="dd-label">{humanise(value)}</span>
+                      <span class="dd-n" data-dd-n={`${menu.key}:${value}`} />
+                    </label>
+                  </li>
+                ))}
+              </ul>
+              <p class="dd-none" data-dd-none hidden>
+                Nothing matches.
+              </p>
+              <button class="dd-clear" type="button" data-dd-clear>
+                Clear {menu.label.toLowerCase()}
+              </button>
+            </div>
+          </details>
+        ))}
 
-        {
-          allergens.length > 0 && (
-            <details class="dd dd--exclude" data-dd>
-              <summary class="dd-button">
-                Exclude
-                <span class="dd-count" data-dd-count hidden />
-                <span class="dd-caret" aria-hidden="true">
-                  ▾
-                </span>
-              </summary>
-              <div class="dd-panel" role="group" aria-label="Exclude allergens">
-                <ul class="dd-list">
-                  {allergens.map((value) => (
-                    <li>
-                      <label class="dd-option">
-                        <input type="checkbox" data-filter-exclude={`allergen:${value}`} />
-                        <span class="dd-label">{humanise(value)}</span>
-                        <span class="dd-n" data-dd-n={`allergen:${value}`} />
-                      </label>
-                    </li>
-                  ))}
-                </ul>
-                {/* The disclaimer travels with the only control it qualifies. */}
-                <p class="dd-note">
-                  Computed from the ingredients listed on each page and nothing else. It cannot account
-                  for cross-contamination or the product you buy, and it is not medical advice.
-                </p>
-                <button class="dd-clear" type="button" data-dd-clear>
-                  Clear exclusions
-                </button>
-              </div>
-            </details>
-          )
-        }
+        {allergens.length > 0 && (
+          <details class="dd dd--exclude" data-dd>
+            <summary class="dd-button">
+              Exclude
+              <span class="dd-count" data-dd-count hidden />
+              <span class="dd-caret" aria-hidden="true">
+                ▾
+              </span>
+            </summary>
+            <div class="dd-panel" role="group" aria-label="Exclude allergens">
+              <ul class="dd-list">
+                {allergens.map((value) => (
+                  <li>
+                    <label class="dd-option">
+                      <input type="checkbox" data-filter-exclude={`allergen:${value}`} />
+                      <span class="dd-label">{humanise(value)}</span>
+                      <span class="dd-n" data-dd-n={`allergen:${value}`} />
+                    </label>
+                  </li>
+                ))}
+              </ul>
+              {/* The disclaimer travels with the only control it qualifies. */}
+              <p class="dd-note">
+                Computed from the ingredients listed on each page and nothing else. It cannot
+                account for cross-contamination or the product you buy, and it is not medical
+                advice.
+              </p>
+              <button class="dd-clear" type="button" data-dd-clear>
+                Clear exclusions
+              </button>
+            </div>
+          </details>
+        )}
       </div>
     </form>
   </section>
@@ -313,7 +331,9 @@ const rowData = (e: CatalogEntry) => ({
 
 <div class="wrap" data-catalogue-panel="cards" data-pagefind-ignore>
   <div class="card-grid" data-filter-list>
-    {entries.map((e) => <DrinkCard entry={e} {...rowData(e)} />)}
+    {entries.map((e) => (
+      <DrinkCard entry={e} {...rowData(e)} />
+    ))}
   </div>
 </div>
 
@@ -326,7 +346,12 @@ const rowData = (e: CatalogEntry) => ({
       <thead>
         <tr>
           {columns.map((c) => (
-            <th scope="col" class={c.num ? 'num' : undefined} aria-sort={c.key === 'title' ? 'ascending' : 'none'} data-sort-column={c.key}>
+            <th
+              scope="col"
+              class={c.num ? 'num' : undefined}
+              aria-sort={c.key === 'title' ? 'ascending' : 'none'}
+              data-sort-column={c.key}
+            >
               <button type="button" class="th-sort" data-sort-key={c.key}>
                 {c.label}
                 <span class="th-dir" aria-hidden="true" />
@@ -336,24 +361,22 @@ const rowData = (e: CatalogEntry) => ({
         </tr>
       </thead>
       <tbody data-filter-list>
-        {
-          entries.map((e) => (
-            <tr {...rowData(e)}>
-              <th scope="row">
-                <a href={`${base}/drinks/${e.slug}/`}>{e.title}</a>
-              </th>
-              <td>{e.category.map(humanise).join(', ')}</td>
-              <td>{e.origin.map(humanise).join(', ')}</td>
-              <td>{e.method.map(humanise).join(', ')}</td>
-              <td>{humanise(e.strength)}</td>
-              <td class="num">{e.abvPercent > 0 ? e.abvPercent.toFixed(1) : '—'}</td>
-              <td>{humanise(e.servingTemp)}</td>
-              <td class="num">{e.totalTime}</td>
-              <td class="num">{e.kcal}</td>
-              <td>{e.difficulty}</td>
-            </tr>
-          ))
-        }
+        {entries.map((e) => (
+          <tr {...rowData(e)}>
+            <th scope="row">
+              <a href={`${base}/drinks/${e.slug}/`}>{e.title}</a>
+            </th>
+            <td>{e.category.map(humanise).join(', ')}</td>
+            <td>{e.origin.map(humanise).join(', ')}</td>
+            <td>{e.method.map(humanise).join(', ')}</td>
+            <td>{humanise(e.strength)}</td>
+            <td class="num">{e.abvPercent > 0 ? e.abvPercent.toFixed(1) : '—'}</td>
+            <td>{humanise(e.servingTemp)}</td>
+            <td class="num">{e.totalTime}</td>
+            <td class="num">{e.kcal}</td>
+            <td>{e.difficulty}</td>
+          </tr>
+        ))}
       </tbody>
     </table>
   </div>
@@ -364,7 +387,9 @@ const rowData = (e: CatalogEntry) => ({
     Nothing matches all of those at once. Clearing one filter is usually enough.
   </p>
   <div class="catalogue-more" data-filter-more hidden>
-    <button class="catalogue-more-button" type="button" data-filter-more-button>Show more</button>
+    <button class="catalogue-more-button" type="button" data-filter-more-button>
+      Show more
+    </button>
     <span class="aside" data-filter-more-note></span>
   </div>
 </div>

@@ -130,7 +130,5 @@ export function matchAll(entries: CatalogEntry[], options: MatchOptions): DrinkM
 }
 
 /** The display slice: close enough to be worth showing. */
-export const withinReach = (
-  matches: DrinkMatch[],
-  threshold = MATCH_THRESHOLD,
-): DrinkMatch[] => matches.filter((m) => m.percent >= threshold);
+export const withinReach = (matches: DrinkMatch[], threshold = MATCH_THRESHOLD): DrinkMatch[] =>
+  matches.filter((m) => m.percent >= threshold);

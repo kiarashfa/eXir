@@ -55,7 +55,6 @@ const searchOnly = (fm['names'] as { searchOnly?: string[] } | undefined)?.searc
 
 <BaseLayout title={`${drink.name} · eXir`} description={description} current="drinks">
   <script type="application/ld+json" slot="head" set:html={jsonLd} is:inline />
-
   <DrinkPage
     slug={drink.slug}
     name={drink.name}
@@ -71,7 +70,5 @@ const searchOnly = (fm['names'] as { searchOnly?: string[] } | undefined)?.searc
     name has to reach the document to be findable at all. Off-screen rather
     than display:none, because a hidden node is not indexed.
   */}
-  {searchOnly.length > 0 && (
-    <div class="visually-hidden">{searchOnly.join(' ')}</div>
-  )}
+  {searchOnly.length > 0 && <div class="visually-hidden">{searchOnly.join(' ')}</div>}
 </BaseLayout>

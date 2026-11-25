@@ -42,13 +42,21 @@ const label = humanise(id);
   <section class="wrap page-head" data-pagefind-ignore>
     <nav class="breadcrumb" aria-label="Breadcrumb">
       <ol>
-        <li><a href={`${base}/`}>Drinks</a></li>
-        <li><a href={`${base}/methods/`}>Methods</a></li>
-        <li><span aria-current="page">{label}</span></li>
+        <li>
+          <a href={`${base}/`}>Drinks</a>
+        </li>
+        <li>
+          <a href={`${base}/methods/`}>Methods</a>
+        </li>
+        <li>
+          <span aria-current="page">{label}</span>
+        </li>
       </ol>
     </nav>
     <h1>{label}</h1>
-    <p class="lede">How the drink is made, which is also what decides how much water it takes on.</p>
+    <p class="lede">
+      How the drink is made, which is also what decides how much water it takes on.
+    </p>
   </section>
 
   <Catalogue entries={entries} />

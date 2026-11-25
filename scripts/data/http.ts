@@ -53,7 +53,8 @@ const sleep = (ms: number): Promise<void> => new Promise((r) => setTimeout(r, ms
  * costs nothing to send on every request, and identifying a script honestly to
  * the service it is reading is right anyway.
  */
-const USER_AGENT = 'eXir/0.1 (https://kiarashfa.github.io/eXir/; a non-commercial drinks reference)';
+const USER_AGENT =
+  'eXir/0.1 (https://kiarashfa.github.io/eXir/; a non-commercial drinks reference)';
 
 const withAgent = (init: RequestInit = {}): RequestInit => ({
   ...init,

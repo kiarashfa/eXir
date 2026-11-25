@@ -54,7 +54,7 @@ export function deriveBaseSpirits(lines: ResolvedLine[]): SpiritContribution[] {
         : form.densityGPerMl && form.densityGPerMl > 0
           ? line.amount / form.densityGPerMl
           : 0;
-    const alcoholMl = (volumeMl * form.abvPercent) / 100 * (line.consumedFraction ?? 1);
+    const alcoholMl = ((volumeMl * form.abvPercent) / 100) * (line.consumedFraction ?? 1);
     if (alcoholMl <= 0) continue;
 
     totals.set(spirit, (totals.get(spirit) ?? 0) + alcoholMl);

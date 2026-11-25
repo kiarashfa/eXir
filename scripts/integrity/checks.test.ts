@@ -41,10 +41,12 @@ of its generation did not, and that continuity is why it reads as canonical now
 rather than as a revival.
 `.trim();
 
-function siteWith(about: {
-  frontmatter: Record<string, unknown>;
-  body: string;
-} | null): ResolvedSite {
+function siteWith(
+  about: {
+    frontmatter: Record<string, unknown>;
+    body: string;
+  } | null,
+): ResolvedSite {
   return {
     drinks: [
       {
@@ -132,7 +134,10 @@ test('a citation naming no declared source is an error', () => {
     }),
   );
 
-  assert.equal(report.errors.some((f) => f.check === 'c15-cite-refs'), true);
+  assert.equal(
+    report.errors.some((f) => f.check === 'c15-cite-refs'),
+    true,
+  );
 });
 
 test('a declared source nobody cites warns', () => {
@@ -152,7 +157,10 @@ test('a declared source nobody cites warns', () => {
 
 test('an About outside the word range warns in both directions', () => {
   const short = runAboutChecks(
-    siteWith({ frontmatter: goodFrontmatter, body: 'Too short <Cite ref="guide"/> <Cite ref="history"/>.' }),
+    siteWith({
+      frontmatter: goodFrontmatter,
+      body: 'Too short <Cite ref="guide"/> <Cite ref="history"/>.',
+    }),
   );
   assert.match(
     short.warnings.find((f) => f.check === 'c24-about-length')?.message ?? '',
@@ -192,7 +200,10 @@ test('a century and a percentage are treated as checkable too', () => {
       body: `${GOOD_ABOUT_BODY}\n\nIt spread widely in the 19th century.`,
     }),
   );
-  assert.equal(century.warnings.some((f) => f.check === 'c25-uncited-claims'), true);
+  assert.equal(
+    century.warnings.some((f) => f.check === 'c25-uncited-claims'),
+    true,
+  );
 
   const percent = runAboutChecks(
     siteWith({
@@ -200,7 +211,10 @@ test('a century and a percentage are treated as checkable too', () => {
       body: `${GOOD_ABOUT_BODY}\n\nRoughly 40% of bars carried it.`,
     }),
   );
-  assert.equal(percent.warnings.some((f) => f.check === 'c25-uncited-claims'), true);
+  assert.equal(
+    percent.warnings.some((f) => f.check === 'c25-uncited-claims'),
+    true,
+  );
 });
 
 test('a cited claim in the same paragraph does not warn', () => {
@@ -211,7 +225,10 @@ test('a cited claim in the same paragraph does not warn', () => {
     }),
   );
 
-  assert.equal(report.warnings.some((f) => f.check === 'c25-uncited-claims'), false);
+  assert.equal(
+    report.warnings.some((f) => f.check === 'c25-uncited-claims'),
+    false,
+  );
 });
 
 test('every registered check has a distinct id and a description', () => {

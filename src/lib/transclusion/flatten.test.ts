@@ -130,7 +130,13 @@ test("a drink's own two lines of one ingredient stay apart", () => {
   );
 
   assert.equal(result.lines.length, 2);
-  assert.deepEqual(result.lines.map((l) => [l.id, l.amount]), [['water', 50], ['top', 120]]);
+  assert.deepEqual(
+    result.lines.map((l) => [l.id, l.amount]),
+    [
+      ['water', 50],
+      ['top', 120],
+    ],
+  );
   assert.equal(result.lines[1]?.addedAfterDilution, true);
 });
 
@@ -228,10 +234,7 @@ test('a parallel anchor written inside a component is rewritten with it', () => 
     id: 'bundle',
     name: 'Bundle',
     lines: [],
-    steps: [
-      { ...step('long', '', 60) },
-      { ...step('short', '', 20), type: 'parallel-with:long' },
-    ],
+    steps: [{ ...step('long', '', 60) }, { ...step('short', '', 20), type: 'parallel-with:long' }],
   };
 
   const result = flatten(
@@ -281,7 +284,9 @@ test('sources disagreeing on partial use warn, and the parent wins', () => {
 
 test('extractQtyRefs finds refs and ignores everything else', () => {
   assert.deepEqual(
-    extractQtyRefs('Combine <Qty ref="gin"/> and <Qty ref="lime" fraction={0.5}/>, then <Temp c={4}/>.'),
+    extractQtyRefs(
+      'Combine <Qty ref="gin"/> and <Qty ref="lime" fraction={0.5}/>, then <Temp c={4}/>.',
+    ),
     ['gin', 'lime'],
   );
 });

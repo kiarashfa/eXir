@@ -38,7 +38,9 @@ export function recipeJsonLd({ drink, version, url, imageUrl }: JsonLdInput): st
     defaultDrinks: version.version.defaultDrinks,
   };
   const render = (prose: string): string =>
-    stripTags(renderProse(prose, { source, drinks: version.version.defaultDrinks, system: 'metric' }));
+    stripTags(
+      renderProse(prose, { source, drinks: version.version.defaultDrinks, system: 'metric' }),
+    );
 
   const names = version.frontmatter['names'] as
     | {
@@ -87,9 +89,7 @@ export function recipeJsonLd({ drink, version, url, imageUrl }: JsonLdInput): st
     ...(version.timing.totalSec ? { totalTime: iso(version.timing.totalSec) } : {}),
     // The same name the page uses mid-sentence, so a brand keeps its capital
     // and a generic does not.
-    recipeIngredient: version.lines.map(
-      (r) => `${r.line.amount} ${r.line.unit} ${proseName(r)}`,
-    ),
+    recipeIngredient: version.lines.map((r) => `${r.line.amount} ${r.line.unit} ${proseName(r)}`),
     recipeInstructions: version.version.steps.map((step, i) => ({
       '@type': 'HowToStep',
       position: i + 1,

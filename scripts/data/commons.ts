@@ -54,7 +54,12 @@ interface ApiPage {
 }
 
 const stripHtml = (value: string | undefined): string | null =>
-  value === undefined ? null : value.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim() || null;
+  value === undefined
+    ? null
+    : value
+        .replace(/<[^>]+>/g, '')
+        .replace(/\s+/g, ' ')
+        .trim() || null;
 
 function toCandidate(page: ApiPage): Candidate | null {
   const info = page.imageinfo?.[0];
@@ -93,13 +98,15 @@ export async function search(query: string, limit = 12): Promise<Candidate[]> {
     onRetry: (n, why) => console.error(`  retry ${n}: ${why}`),
   });
 
-  return Object.values(result.query?.pages ?? {})
-    .map(toCandidate)
-    .filter((c): c is Candidate => c !== null)
-    // A thumbnail of a thumbnail is not worth grading. The hero rendition is
-    // 1600px wide, so anything below it is being enlarged to fill the frame.
-    .filter((c) => c.width >= 1000)
-    .sort((a, b) => b.width * b.height - a.width * a.height);
+  return (
+    Object.values(result.query?.pages ?? {})
+      .map(toCandidate)
+      .filter((c): c is Candidate => c !== null)
+      // A thumbnail of a thumbnail is not worth grading. The hero rendition is
+      // 1600px wide, so anything below it is being enlarged to fill the frame.
+      .filter((c) => c.width >= 1000)
+      .sort((a, b) => b.width * b.height - a.width * a.height)
+  );
 }
 
 export async function byTitle(title: string): Promise<Candidate | null> {
@@ -133,7 +140,8 @@ export function attribution(candidate: Candidate): Record<string, string> {
     sourceUrl: candidate.descriptionUrl,
   };
   if (candidate.artist) record['author'] = candidate.artist;
-  if (candidate.credit && candidate.credit !== candidate.artist) record['credit'] = candidate.credit;
+  if (candidate.credit && candidate.credit !== candidate.artist)
+    record['credit'] = candidate.credit;
   if (candidate.licenseShortName) record['license'] = candidate.licenseShortName;
   if (candidate.licenseUrl) record['licenseUrl'] = candidate.licenseUrl;
   // Required by ShareAlike, and honest under every other licence too.

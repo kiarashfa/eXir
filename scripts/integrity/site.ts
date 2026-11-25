@@ -150,7 +150,11 @@ for (const page of pages) {
       continue;
     }
     if (!fileExists(file)) {
-      report.error(kind === 'image' ? 'images' : 'links', page, `"${url}" resolves to nothing (${file}).`);
+      report.error(
+        kind === 'image' ? 'images' : 'links',
+        page,
+        `"${url}" resolves to nothing (${file}).`,
+      );
     }
   }
 }
@@ -161,7 +165,12 @@ for (const page of pages) {
 // static host looks for when it cannot resolve a path.
 const ROOTS = new Set(['/', '/404/', '/404.html/']);
 for (const page of pages) {
-  const route = '/' + page.split(path.sep).join('/').replace(/index\.html$/, '');
+  const route =
+    '/' +
+    page
+      .split(path.sep)
+      .join('/')
+      .replace(/index\.html$/, '');
   const normalised = route.endsWith('/') ? route : route + '/';
   if (ROOTS.has(normalised) || linkedTo.has(normalised)) continue;
   report.error(

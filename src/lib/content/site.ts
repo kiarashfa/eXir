@@ -13,7 +13,12 @@
 import path from 'node:path';
 
 import { loadContent } from './disk.ts';
-import { resolveSite, type ResolvedDrink, type ResolvedSite, type ResolvedVersion } from './resolve.ts';
+import {
+  resolveSite,
+  type ResolvedDrink,
+  type ResolvedSite,
+  type ResolvedVersion,
+} from './resolve.ts';
 import { formatDuration } from '../math/units.ts';
 import type { CatalogEntry } from '../catalog.ts';
 import type { Allergen, Diet, Ingredient } from '../math/types.ts';
@@ -45,10 +50,7 @@ export const defaultVersion = (drink: ResolvedDrink): ResolvedVersion =>
  * non-default version gets no row of its own. Everything here is either
  * authored once or computed by the engine; nothing is restated.
  */
-type Manifest = Record<
-  string,
-  { alt: string; renditions: Record<string, { file: string }> }
->;
+type Manifest = Record<string, { alt: string; renditions: Record<string, { file: string }> }>;
 
 const tagList = (v: ResolvedVersion, key: string): string[] => {
   const tags = v.frontmatter['tags'] as Record<string, string[]> | undefined;

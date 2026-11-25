@@ -31,7 +31,12 @@ test('the same check reported twice counts once', () => {
 });
 
 test('parseArgs reads valued flags and bare flags', () => {
-  const args = parseArgs(['--content', 'test-fixtures/broken-content', '--expect-failure', '--strict']);
+  const args = parseArgs([
+    '--content',
+    'test-fixtures/broken-content',
+    '--expect-failure',
+    '--strict',
+  ]);
 
   assert.equal(args.get('content'), 'test-fixtures/broken-content');
   assert.equal(args.get('expect-failure'), true);

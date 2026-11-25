@@ -311,7 +311,10 @@ test('a ferment that develops alcohol is never labelled zero-proof', () => {
   assert.equal(spec.alcohol.finalAbvPercent, 0);
   assert.equal(spec.facets.strength, 'low');
   // The standard-drinks figure stays out of it: a range cannot produce one.
-  assert.equal(spec.alcohol.standardDrinks.every((d) => d.drinks === 0), true);
+  assert.equal(
+    spec.alcohol.standardDrinks.every((d) => d.drinks === 0),
+    true,
+  );
 });
 
 // ---------------------------------------------------------------------------
@@ -336,7 +339,11 @@ test('every fixture fits the glass it names', () => {
         : {}),
     });
 
-    assert.equal(fit.unmodelledIce, false, `${file.slug}: ice style "${fit.iceStyle}" has no figure`);
+    assert.equal(
+      fit.unmodelledIce,
+      false,
+      `${file.slug}: ice style "${fit.iceStyle}" has no figure`,
+    );
     assert.ok(
       fit.fits,
       `${file.slug}: needs ${fit.neededMl.toFixed(0)} ml but ${String(glass['name'])} holds ${fit.capacityMl} ml`,

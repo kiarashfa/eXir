@@ -30,7 +30,8 @@ const num = (v: number, places = 1): string => v.toFixed(places);
 /** The band a figure is expected to sit in, and a mark where it does not. */
 function flag(label: string, value: number, low: number, high: number): string {
   if (value < low) return `  ← ${label} is low; check the dilution class and the bottle strengths`;
-  if (value > high) return `  ← ${label} is high; check the dilution class and the bottle strengths`;
+  if (value > high)
+    return `  ← ${label} is high; check the dilution class and the bottle strengths`;
   return '';
 }
 
@@ -105,7 +106,9 @@ async function main(): Promise<void> {
       console.log(`  sugar             ${num(s.composition.sugarG)} g · ${Math.round(sugar)} g/L`);
       console.log(`  acid              ${num(s.acidPercentFinal, 2)}% of final volume`);
       console.log(`  energy            ${Math.round(s.nutrition.kcal)} kcal`);
-      console.log(`  base spirit       ${s.facets.baseSpirits.map((b) => b.spirit).join(' · ') || '—'}`);
+      console.log(
+        `  base spirit       ${s.facets.baseSpirits.map((b) => b.spirit).join(' · ') || '—'}`,
+      );
       console.log(`  diet              ${s.facets.diet.diets.join(' · ') || '—'}`);
       console.log(`  allergens         ${s.facets.diet.allergens.join(' · ') || '—'}`);
       console.log(

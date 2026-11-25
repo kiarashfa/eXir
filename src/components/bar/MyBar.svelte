@@ -13,7 +13,14 @@
    */
   import { onMount } from 'svelte';
 
-  import { add, barStore, remove, starterSet, toggle, type BarState } from '../../lib/bar/inventory.ts';
+  import {
+    add,
+    barStore,
+    remove,
+    starterSet,
+    toggle,
+    type BarState,
+  } from '../../lib/bar/inventory.ts';
   import { matchAll, withinReach, type DrinkMatch } from '../../lib/bar/match.ts';
   import { unlockRanking } from '../../lib/bar/set-cover.ts';
   import { loadCatalog, loadIngredients, base } from '../../lib/client/data.ts';
@@ -128,8 +135,8 @@
 {:else if status === 'failed'}
   <div class="wrap">
     <p class="callout">
-      The catalogue could not be loaded, so nothing can be matched against your shelf. Reloading
-      the page is usually enough.
+      The catalogue could not be loaded, so nothing can be matched against your shelf. Reloading the
+      page is usually enough.
     </p>
   </div>
 {:else}
@@ -207,8 +214,8 @@
 
       {#if !persistent}
         <p class="disclaimer">
-          <strong>Not saved.</strong> This browser is not letting the site store anything, so your
-          shelf will be gone when you close the tab. Everything on this page still works.
+          <strong>Not saved.</strong> This browser is not letting the site store anything, so your shelf
+          will be gone when you close the tab. Everything on this page still works.
         </p>
       {/if}
     </section>
@@ -234,7 +241,9 @@
                   <a class="match-title" href={`${base()}/drinks/${match.entry.slug}/`}>
                     {match.entry.title}
                   </a>
-                  <span class="match-pct" class:is-complete={match.complete}>{pct(match.percent)}</span>
+                  <span class="match-pct" class:is-complete={match.complete}
+                    >{pct(match.percent)}</span
+                  >
                 </div>
                 <p class="match-meta">
                   {match.entry.style}
@@ -256,7 +265,9 @@
                   </p>
                 {/each}
                 {#if match.alsoWant.length}
-                  <p class="match-also">You'll also want: {match.alsoWant.map(nameOf).join(', ')}</p>
+                  <p class="match-also">
+                    You'll also want: {match.alsoWant.map(nameOf).join(', ')}
+                  </p>
                 {/if}
 
                 {#if match.complete}
@@ -280,9 +291,7 @@
         <h2 class="card-title" id="unlock-head">What one more bottle unlocks</h2>
 
         {#if unlocks.length === 0}
-          <p class="empty-lede">
-            Nothing on the site is one bottle away from your shelf yet.
-          </p>
+          <p class="empty-lede">Nothing on the site is one bottle away from your shelf yet.</p>
         {:else}
           <ul class="unlock-list">
             {#each unlocks as unlock (unlock.id)}

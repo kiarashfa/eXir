@@ -149,7 +149,8 @@ export function defineStore<T>(definition: StoreDefinition<T>): Store<T> {
               }
             : {
                 kind: 'unreadable',
-                message: 'Saved data here was in a format the site no longer recognises. Starting empty.',
+                message:
+                  'Saved data here was in a format the site no longer recognises. Starting empty.',
               },
         persistent: true,
       };
@@ -161,7 +162,8 @@ export function defineStore<T>(definition: StoreDefinition<T>): Store<T> {
         value: empty(),
         notice: {
           kind: 'unreadable',
-          message: 'Saved data here did not have the expected shape and has been left alone. Starting empty.',
+          message:
+            'Saved data here did not have the expected shape and has been left alone. Starting empty.',
         },
         persistent: true,
       };

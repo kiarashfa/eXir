@@ -169,7 +169,9 @@ function initFilters(): void {
   const directionLabel = form.querySelector<HTMLElement>('[data-direction-label]');
   const facetInputs = [...form.querySelectorAll<HTMLInputElement>('[data-filter-facet]')];
   const excludeInputs = [...form.querySelectorAll<HTMLInputElement>('[data-filter-exclude]')];
-  const rangeInputs = [...form.querySelectorAll<HTMLInputElement>('[data-filter-min],[data-filter-max]')];
+  const rangeInputs = [
+    ...form.querySelectorAll<HTMLInputElement>('[data-filter-min],[data-filter-max]'),
+  ];
   const count = document.querySelector<HTMLElement>('[data-filter-count]');
   const empty = document.querySelector<HTMLElement>('[data-filter-empty]');
   const clear = document.querySelector<HTMLButtonElement>('[data-filter-clear]');
@@ -236,7 +238,10 @@ function initFilters(): void {
     if (sort.key === 'title') return a.title.localeCompare(b.title);
     // Ties fall back to the name so the order is stable and reproducible.
     if (TEXT_KEYS.includes(sort.key))
-      return (a.texts[sort.key] ?? '').localeCompare(b.texts[sort.key] ?? '') || a.title.localeCompare(b.title);
+      return (
+        (a.texts[sort.key] ?? '').localeCompare(b.texts[sort.key] ?? '') ||
+        a.title.localeCompare(b.title)
+      );
     return (a.values[sort.key] ?? 0) - (b.values[sort.key] ?? 0) || a.title.localeCompare(b.title);
   };
 
@@ -254,7 +259,9 @@ function initFilters(): void {
       const ranged = menu.querySelector('[data-filter-min]');
       const n = ranged
         ? rangeCount()
-        : [...menu.querySelectorAll<HTMLInputElement>('input[type="checkbox"]')].filter((i) => i.checked).length;
+        : [...menu.querySelectorAll<HTMLInputElement>('input[type="checkbox"]')].filter(
+            (i) => i.checked,
+          ).length;
       if (badge) {
         badge.hidden = n === 0;
         badge.textContent = String(n);
@@ -262,12 +269,16 @@ function initFilters(): void {
       menu.classList.toggle('is-on', n > 0);
     }
 
-    const axes = new Set([...facetInputs.map((i) => axisOf(i.dataset['filterFacet'] ?? '')), 'allergen']);
+    const axes = new Set([
+      ...facetInputs.map((i) => axisOf(i.dataset['filterFacet'] ?? '')),
+      'allergen',
+    ]);
     for (const axis of axes) {
       const tally = new Map<string, number>();
       for (const row of rows) {
         if (!matches(row, axis)) continue;
-        for (const token of row.facets) if (token.startsWith(`${axis}:`)) tally.set(token, (tally.get(token) ?? 0) + 1);
+        for (const token of row.facets)
+          if (token.startsWith(`${axis}:`)) tally.set(token, (tally.get(token) ?? 0) + 1);
       }
       for (const cell of form.querySelectorAll<HTMLElement>(`[data-dd-n^="${axis}:"]`)) {
         const n = tally.get(cell.dataset['ddN'] ?? '') ?? 0;
@@ -283,11 +294,20 @@ function initFilters(): void {
     const chips: { label: string; clear: () => void; exclude?: boolean }[] = [];
     const query = search?.value.trim() ?? '';
     if (query) chips.push({ label: `“${query}”`, clear: () => search && (search.value = '') });
-    if (zeroProof?.checked) chips.push({ label: 'Zero-proof', clear: () => zeroProof && (zeroProof.checked = false) });
-    for (const input of facetInputs) if (input.checked) chips.push({ label: labelOf(input), clear: () => (input.checked = false) });
+    if (zeroProof?.checked)
+      chips.push({ label: 'Zero-proof', clear: () => zeroProof && (zeroProof.checked = false) });
+    for (const input of facetInputs)
+      if (input.checked)
+        chips.push({ label: labelOf(input), clear: () => (input.checked = false) });
     for (const input of excludeInputs)
-      if (input.checked) chips.push({ label: `No ${labelOf(input).toLowerCase()}`, clear: () => (input.checked = false), exclude: true });
-    if (rangeCount() > 0) chips.push({ label: 'Ranges', clear: () => rangeInputs.forEach((i) => (i.value = '')) });
+      if (input.checked)
+        chips.push({
+          label: `No ${labelOf(input).toLowerCase()}`,
+          clear: () => (input.checked = false),
+          exclude: true,
+        });
+    if (rangeCount() > 0)
+      chips.push({ label: 'Ranges', clear: () => rangeInputs.forEach((i) => (i.value = '')) });
 
     active.replaceChildren(
       ...chips.map((chip) => {
@@ -315,18 +335,27 @@ function initFilters(): void {
     if (zeroProof?.checked) p.set('zero', '1');
     const facets = facetInputs.filter((i) => i.checked).map((i) => i.dataset['filterFacet']);
     if (facets.length) p.set('f', facets.join(','));
-    const excludes = excludeInputs.filter((i) => i.checked).map((i) => (i.dataset['filterExclude'] ?? '').slice(9));
+    const excludes = excludeInputs
+      .filter((i) => i.checked)
+      .map((i) => (i.dataset['filterExclude'] ?? '').slice(9));
     if (excludes.length) p.set('exclude', excludes.join(','));
     for (const input of rangeInputs) {
       const n = numberOf(input);
-      if (n !== null) p.set(input.dataset['filterMin'] ? `${input.dataset['filterMin']}_min` : `${input.dataset['filterMax']}_max`, String(n));
+      if (n !== null)
+        p.set(
+          input.dataset['filterMin']
+            ? `${input.dataset['filterMin']}_min`
+            : `${input.dataset['filterMax']}_max`,
+          String(n),
+        );
     }
     if (sort.key !== 'title') p.set('sort', sort.key);
     if (sort.descending) p.set('dir', 'desc');
     if (currentView === 'table') p.set('view', 'table');
     const qs = p.toString();
     const next = `${location.pathname}${qs ? `?${qs}` : ''}${location.hash}`;
-    if (next !== `${location.pathname}${location.search}${location.hash}`) history.replaceState(null, '', next);
+    if (next !== `${location.pathname}${location.search}${location.hash}`)
+      history.replaceState(null, '', next);
   };
 
   const readUrl = (): void => {
@@ -335,14 +364,25 @@ function initFilters(): void {
     if (zeroProof) zeroProof.checked = p.get('zero') === '1';
     const facets = new Set((p.get('f') ?? '').split(',').filter(Boolean));
     for (const input of facetInputs) input.checked = facets.has(input.dataset['filterFacet'] ?? '');
-    const excludes = new Set((p.get('exclude') ?? '').split(',').filter(Boolean).map((a) => `allergen:${a}`));
-    for (const input of excludeInputs) input.checked = excludes.has(input.dataset['filterExclude'] ?? '');
+    const excludes = new Set(
+      (p.get('exclude') ?? '')
+        .split(',')
+        .filter(Boolean)
+        .map((a) => `allergen:${a}`),
+    );
+    for (const input of excludeInputs)
+      input.checked = excludes.has(input.dataset['filterExclude'] ?? '');
     for (const input of rangeInputs) {
-      const key = input.dataset['filterMin'] ? `${input.dataset['filterMin']}_min` : `${input.dataset['filterMax']}_max`;
+      const key = input.dataset['filterMin']
+        ? `${input.dataset['filterMin']}_min`
+        : `${input.dataset['filterMax']}_max`;
       input.value = p.get(key) ?? '';
     }
     const key = p.get('sort');
-    sort = { key: key && sortSelect?.querySelector(`option[value="${key}"]`) ? key : 'title', descending: p.get('dir') === 'desc' };
+    sort = {
+      key: key && sortSelect?.querySelector(`option[value="${key}"]`) ? key : 'title',
+      descending: p.get('dir') === 'desc',
+    };
     if (sortSelect) sortSelect.value = sort.key;
   };
 
@@ -365,12 +405,15 @@ function initFilters(): void {
     const total = rows.length;
     if (count) {
       count.textContent =
-        matching.length === total ? `${total} drinks` : `${matching.length} of ${total} ${total === 1 ? 'drink' : 'drinks'}`;
+        matching.length === total
+          ? `${total} drinks`
+          : `${matching.length} of ${total} ${total === 1 ? 'drink' : 'drinks'}`;
     }
     if (empty) empty.hidden = matching.length > 0;
     if (more) more.hidden = matching.length <= limit;
     if (moreButton) moreButton.textContent = `Show ${Math.min(PAGE, matching.length - limit)} more`;
-    if (moreNote) moreNote.textContent = `${Math.min(limit, matching.length)} of ${matching.length} shown`;
+    if (moreNote)
+      moreNote.textContent = `${Math.min(limit, matching.length)} of ${matching.length} shown`;
 
     const chips = paintActive();
     if (clear) clear.hidden = chips === 0;
@@ -389,8 +432,17 @@ function initFilters(): void {
     direction.setAttribute('aria-pressed', String(sort.descending));
     // The label names the ORDER, not the button's next state.
     directionLabel.textContent =
-      sort.key === 'title' || TEXT_KEYS.includes(sort.key) ? (sort.descending ? 'Z–A' : 'A–Z') : sort.descending ? 'High first' : 'Low first';
-    direction.setAttribute('aria-label', sort.descending ? 'Sorted highest first' : 'Sorted lowest first');
+      sort.key === 'title' || TEXT_KEYS.includes(sort.key)
+        ? sort.descending
+          ? 'Z–A'
+          : 'A–Z'
+        : sort.descending
+          ? 'High first'
+          : 'Low first';
+    direction.setAttribute(
+      'aria-label',
+      sort.descending ? 'Sorted highest first' : 'Sorted lowest first',
+    );
     // The table's own headers show the same sort.
     for (const th of document.querySelectorAll<HTMLElement>('[data-sort-column]')) {
       const on = th.dataset['sortColumn'] === sort.key;
@@ -411,7 +463,8 @@ function initFilters(): void {
 
   form.addEventListener('input', reset);
   form.addEventListener('change', (event) => {
-    if (event.target === sortSelect) sort = { key: sortSelect?.value ?? 'title', descending: sort.descending };
+    if (event.target === sortSelect)
+      sort = { key: sortSelect?.value ?? 'title', descending: sort.descending };
     paintDirection();
     reset();
   });

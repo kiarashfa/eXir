@@ -31,7 +31,11 @@ const counts = [
 ];
 
 const contact = [
-  { label: 'Personal site', href: 'https://kiarashfa.github.io/website/', note: 'kiarashfa.github.io' },
+  {
+    label: 'Personal site',
+    href: 'https://kiarashfa.github.io/website/',
+    note: 'kiarashfa.github.io',
+  },
   { label: 'Email', href: 'mailto:kiarashfa@gmail.com', note: 'kiarashfa@gmail.com' },
   { label: 'GitHub', href: 'https://github.com/kiarashfa', note: 'github.com/kiarashfa' },
 ];
@@ -68,8 +72,8 @@ const contact = [
             </div>
           </div>
           <p class="author-bio">
-            I kept doing the same arithmetic on the back of an envelope: how strong is this once
-            the ice has done its work, how much water does a batch of twelve need, how much of that
+            I kept doing the same arithmetic on the back of an envelope: how strong is this once the
+            ice has done its work, how much water does a batch of twelve need, how much of that
             bottle am I actually going to use. eXir is what I wanted instead: one page per drink
             that does its own sums and cannot contradict itself. I build it in the open, on my own
             time, and I would genuinely like to hear when something here is wrong.
@@ -84,7 +88,9 @@ const contact = [
                 {item.href.startsWith('mailto:') ? (
                   <a href={item.href}>{item.label}</a>
                 ) : (
-                  <a href={item.href} target="_blank" rel="noopener">{item.label}</a>
+                  <a href={item.href} target="_blank" rel="noopener">
+                    {item.label}
+                  </a>
                 )}
                 <span class="ing-meta">{item.note}</span>
               </li>
@@ -152,8 +158,8 @@ const contact = [
           <p class="support-note">
             There is no backend, no account and nothing to sign in to. Whatever the site remembers
             (your shelf in <a href={`${base}/my-bar/`}>My&nbsp;Bar</a>, your{' '}
-            <a href={`${base}/plan/`}>plan</a>, your units, your theme) stays in your own browser and
-            never leaves it. That also means it lives in one browser on one device, and the site
+            <a href={`${base}/plan/`}>plan</a>, your units, your theme) stays in your own browser
+            and never leaves it. That also means it lives in one browser on one device, and the site
             cannot move it for you.
           </p>
         </div>
@@ -217,9 +223,9 @@ const contact = [
           <p>
             Roughly half of what eXir documents contains alcohol, and the site states how much: in
             grams of pure alcohol, and in the standard-drink measures used in the United States and
-            the United Kingdom. Those figures are here because a drink's strength is a fact about the
-            drink, and a reference work that computes everything else while staying quiet about that
-            one would be making a choice.
+            the United Kingdom. Those figures are here because a drink's strength is a fact about
+            the drink, and a reference work that computes everything else while staying quiet about
+            that one would be making a choice.
           </p>
           <p>
             They are calculations, not measurements. Each is derived from the stated strength of the
@@ -230,14 +236,15 @@ const contact = [
           <p>
             eXir does not recommend drinking, does not suggest quantities, and holds no view on what
             anyone's limit should be. Guidance on that comes from health authorities in your own
-            country, who publish it freely and revise it as the evidence changes. Legal drinking ages
-            differ too, and the site assumes nothing about where you are. Every drink here that can be
-            made without alcohol says so, and a large part of the catalogue never contained any.
+            country, who publish it freely and revise it as the evidence changes. Legal drinking
+            ages differ too, and the site assumes nothing about where you are. Every drink here that
+            can be made without alcohol says so, and a large part of the catalogue never contained
+            any.
           </p>
           <p>
-            If alcohol is causing harm to you or to someone close to you, help exists and it is local.
-            National health services and support organisations in your own country are the place to
-            start.
+            If alcohol is causing harm to you or to someone close to you, help exists and it is
+            local. National health services and support organisations in your own country are the
+            place to start.
           </p>
         </div>
       </div>

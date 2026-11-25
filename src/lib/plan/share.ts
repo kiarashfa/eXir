@@ -129,8 +129,8 @@ export function shoppingText(list: ShoppingLine[], options: TextOptions): string
   const amountWidth = Math.max(0, ...rows.map((r) => r.amount.length));
   const unitWidth = Math.max(0, ...rows.map((r) => r.unit.length));
 
-  const body = rows.map(
-    (r) => `- ${r.amount.padStart(amountWidth)} ${r.unit.padEnd(unitWidth)}  ${r.name}`.trimEnd(),
+  const body = rows.map((r) =>
+    `- ${r.amount.padStart(amountWidth)} ${r.unit.padEnd(unitWidth)}  ${r.name}`.trimEnd(),
   );
 
   const forLine = options.items
@@ -150,7 +150,10 @@ export function shoppingText(list: ShoppingLine[], options: TextOptions): string
  * the fallback rather than the other way round, because a share sheet that is
  * dismissed leaves the reader with nothing while a copy always lands somewhere.
  */
-export async function shareText(text: string, title = 'Shopping list · eXir'): Promise<'shared' | 'copied' | 'failed'> {
+export async function shareText(
+  text: string,
+  title = 'Shopping list · eXir',
+): Promise<'shared' | 'copied' | 'failed'> {
   const nav = globalThis.navigator as Navigator | undefined;
   if (nav && typeof nav.share === 'function') {
     try {

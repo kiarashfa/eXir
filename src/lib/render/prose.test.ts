@@ -44,9 +44,7 @@ const lines: ResolvedLine[] = [
   ),
 ];
 
-const steps: Step[] = [
-  { id: 'stir', durationSec: 25, type: 'active', phase: 'make', prose: '' },
-];
+const steps: Step[] = [{ id: 'stir', durationSec: 25, type: 'active', phase: 'make', prose: '' }];
 
 const source: ProseSource = { lines, steps, defaultDrinks: 1 };
 const ctx = { source, drinks: 1, system: 'metric' as const };
@@ -74,7 +72,9 @@ test('a proprietary product keeps its capitals', () => {
     ...ctx,
     source: {
       ...source,
-      lines: [resolved({ id: 'campari', ingredientRef: 'campari', amount: 30, unit: 'ml' }, campari)],
+      lines: [
+        resolved({ id: 'campari', ingredientRef: 'campari', amount: 30, unit: 'ml' }, campari),
+      ],
     },
   });
 
@@ -107,7 +107,10 @@ test('a counted ingredient leads with its count and keeps the base measure', () 
  */
 test('a counted ingredient is still named', () => {
   const html = renderProse('Add <Qty ref="bitters"/>.', ctx);
-  assert.match(html, /<span class="q-noun">dashes<\/span> <span class="q-name">angostura bitters<\/span>/);
+  assert.match(
+    html,
+    /<span class="q-noun">dashes<\/span> <span class="q-name">angostura bitters<\/span>/,
+  );
 });
 
 test('a count noun that IS the ingredient name is not printed twice', () => {

@@ -111,11 +111,7 @@ export interface IndexedForm {
  * plural inside it: `white` + `whites` + "egg white" gives "egg whites", which
  * is both correct English and the thing a shop sells.
  */
-export function countedName(
-  countUnit: CountUnit,
-  count: number,
-  proseName?: string,
-): string {
+export function countedName(countUnit: CountUnit, count: number, proseName?: string): string {
   const word = count === 1 ? countUnit.singular : countUnit.plural;
   if (!proseName) return word;
   const at = proseName.toLowerCase().lastIndexOf(countUnit.singular.toLowerCase());
@@ -245,7 +241,10 @@ const CATEGORY_LABELS: [string, string][] = [
   ['zero-proof', 'Zero-proof'],
 ];
 
-const LABELS = new Map<string, string>([...origins.terms.map((t) => [t.id, t.label] as [string, string]), ...CATEGORY_LABELS]);
+const LABELS = new Map<string, string>([
+  ...origins.terms.map((t) => [t.id, t.label] as [string, string]),
+  ...CATEGORY_LABELS,
+]);
 
 export const humanise = (id: string): string =>
   LABELS.get(id) ?? id.replace(/-/g, ' ').replace(/^./, (c) => c.toUpperCase());

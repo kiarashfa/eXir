@@ -203,8 +203,12 @@ const factRows = built.map(({ v, spec }) => ({
     <div class="wrap">
       <nav class="breadcrumb" aria-label="Breadcrumb">
         <ol>
-          <li><a href={`${base}/`}>Drinks</a></li>
-          <li><span aria-current="page">{name}</span></li>
+          <li>
+            <a href={`${base}/`}>Drinks</a>
+          </li>
+          <li>
+            <span aria-current="page">{name}</span>
+          </li>
         </ol>
       </nav>
 
@@ -270,7 +274,11 @@ const factRows = built.map(({ v, spec }) => ({
         {hero && media && (
           <HeroFigure
             src={`${base}${hero.file}`}
-            srcset={media.renditions['card'] ? `${base}${media.renditions['card'].file} ${media.renditions['card'].width}w, ${base}${hero.file} ${hero.width}w` : undefined}
+            srcset={
+              media.renditions['card']
+                ? `${base}${media.renditions['card'].file} ${media.renditions['card'].width}w, ${base}${hero.file} ${hero.width}w`
+                : undefined
+            }
             sizes="(min-width: 64rem) 30rem, 100vw"
             alt={media.alt}
             width={hero.width}
@@ -313,30 +321,41 @@ const factRows = built.map(({ v, spec }) => ({
     <div class="body-grid">
       <div class="col-stack">
         <div class="left-col">
-            {/* ---- serving ----
+          {/* ---- serving ----
                  One card for the page. There is one drink count, one service
                  mode and one unit system, and a second copy of the controls
                  would be a second copy that nothing is listening to. What
                  varies by version is read off the version block instead. */}
-            <div class="card glass">
-              <h2 class="card-title">Serving</h2>
+          <div class="card glass">
+            <h2 class="card-title">Serving</h2>
 
-              {/* The default version decides which of the two ships visible, so a
+            {/* The default version decides which of the two ships visible, so a
                    brewed drink never renders a drink stepper — not for a frame,
                    and not at all with no script running. The client only ever
                    swaps them on a version change, which is an interaction. */}
-              <div class="control-row" data-drinks-row hidden={Boolean(one.v.brew)}>
-                <span class="control-label" id="drinks-label">Drinks</span>
-                <div class="stepper">
-                  <button class="step-btn" type="button" data-drinks-minus aria-label="Fewer drinks">−</button>
-                  <span class="step-count" data-drink-count aria-live="polite" aria-labelledby="drinks-label">
-                    {primary.version.defaultDrinks}
-                  </span>
-                  <button class="step-btn" type="button" data-drinks-plus aria-label="More drinks">+</button>
-                </div>
+            <div class="control-row" data-drinks-row hidden={Boolean(one.v.brew)}>
+              <span class="control-label" id="drinks-label">
+                Drinks
+              </span>
+              <div class="stepper">
+                <button class="step-btn" type="button" data-drinks-minus aria-label="Fewer drinks">
+                  −
+                </button>
+                <span
+                  class="step-count"
+                  data-drink-count
+                  aria-live="polite"
+                  aria-labelledby="drinks-label"
+                >
+                  {primary.version.defaultDrinks}
+                </span>
+                <button class="step-btn" type="button" data-drinks-plus aria-label="More drinks">
+                  +
+                </button>
               </div>
+            </div>
 
-              {/* ---- brew scale ----
+            {/* ---- brew scale ----
                    A cocktail scales by drink count and a brew scales by ratio,
                    and this is the one place that difference is visible. The
                    ratio is the fixed thing: set the dose or set the yield and
@@ -348,75 +367,103 @@ const factRows = built.map(({ v, spec }) => ({
                    Rendered whenever any version brews, shown when the version on
                    screen does. A drink whose versions differ on this shows one
                    control or the other, never both. */}
-              {built.some(({ v }) => v.brew) && (
-                <div class="control-row" data-brew-row hidden={!one.v.brew}>
-                  {/* Values are rendered, not left to hydration, so the fields
+            {built.some(({ v }) => v.brew) && (
+              <div class="control-row" data-brew-row hidden={!one.v.brew}>
+                {/* Values are rendered, not left to hydration, so the fields
                       carry the recipe's own figures with no script running. */}
-                  <span class="control-label" id="brew-label">Brew</span>
-                  <div class="brew-scale" role="group" aria-labelledby="brew-label">
-                    <label>
-                      <span class="brew-scale-key">Dose</span>
-                      <input type="number" min="1" step="0.5" inputmode="decimal"
-                             value={one.v.brew ? roundedBase(one.v.brew.doseG) : ''}
-                             data-brew-dose-input aria-label="Dose in grams" />
-                      <span class="brew-scale-unit">g</span>
-                    </label>
-                    <label>
-                      <span class="brew-scale-key">Yield</span>
-                      <input type="number" min="1" step="10" inputmode="decimal"
-                             value={one.v.brew ? roundedBase(one.v.brew.yieldMl) : ''}
-                             data-brew-yield-input aria-label="Yield in millilitres" />
-                      <span class="brew-scale-unit">ml</span>
-                    </label>
-                  </div>
-                </div>
-              )}
-              <span class="control-reason" data-brew-reason hidden={!one.v.brew}>
-                The ratio between them is locked (it is in the Extraction panel below and
-                does not move), so setting either of these moves the other. Water
-                temperature, grind and contact time do not scale with it, and a larger brew is
-                still one brew rather than several. The spec below stays per serving: brewing
-                more makes more servings rather than a bigger drink.
-              </span>
-
-              <div class="control-row" data-service-row>
-                <span class="control-label">Service</span>
-                <div class="segmented" role="group" aria-label="Service mode" data-service-control>
-                  <button type="button" data-value="order" aria-pressed="true">Made to order</button>
-                  <button type="button" data-value="batch" aria-pressed="false">Batched ahead</button>
+                <span class="control-label" id="brew-label">
+                  Brew
+                </span>
+                <div class="brew-scale" role="group" aria-labelledby="brew-label">
+                  <label>
+                    <span class="brew-scale-key">Dose</span>
+                    <input
+                      type="number"
+                      min="1"
+                      step="0.5"
+                      inputmode="decimal"
+                      value={one.v.brew ? roundedBase(one.v.brew.doseG) : ''}
+                      data-brew-dose-input
+                      aria-label="Dose in grams"
+                    />
+                    <span class="brew-scale-unit">g</span>
+                  </label>
+                  <label>
+                    <span class="brew-scale-key">Yield</span>
+                    <input
+                      type="number"
+                      min="1"
+                      step="10"
+                      inputmode="decimal"
+                      value={one.v.brew ? roundedBase(one.v.brew.yieldMl) : ''}
+                      data-brew-yield-input
+                      aria-label="Yield in millilitres"
+                    />
+                    <span class="brew-scale-unit">ml</span>
+                  </label>
                 </div>
               </div>
-              <span class="control-reason" data-service-reason hidden></span>
+            )}
+            <span class="control-reason" data-brew-reason hidden={!one.v.brew}>
+              The ratio between them is locked (it is in the Extraction panel below and does not
+              move), so setting either of these moves the other. Water temperature, grind and
+              contact time do not scale with it, and a larger brew is still one brew rather than
+              several. The spec below stays per serving: brewing more makes more servings rather
+              than a bigger drink.
+            </span>
 
-              {/* A drink that never meets ice has no ice to choose. */}
-              <div class="control-row" data-ice-row hidden={one.fit?.iceMl === 0}>
-                <span class="control-label">Ice</span>
-                <div class="segmented" role="group" aria-label="Ice style" data-ice>
-                  <button type="button" data-value="cubed" aria-pressed="true">Cubed</button>
-                  <button type="button" data-value="block" aria-pressed="false">Block</button>
-                </div>
+            <div class="control-row" data-service-row>
+              <span class="control-label">Service</span>
+              <div class="segmented" role="group" aria-label="Service mode" data-service-control>
+                <button type="button" data-value="order" aria-pressed="true">
+                  Made to order
+                </button>
+                <button type="button" data-value="batch" aria-pressed="false">
+                  Batched ahead
+                </button>
               </div>
-              <span class="control-reason" data-ice-reason hidden={true}>
-                Nothing meets ice at service in a batch, so the ice choice does not apply.
-              </span>
+            </div>
+            <span class="control-reason" data-service-reason hidden></span>
 
-              <div class="control-row">
-                <span class="control-label">Units</span>
-                <div class="segmented" role="group" aria-label="Unit system" data-units>
-                  <button type="button" data-value="metric" aria-pressed="true">ml</button>
-                  <button type="button" data-value="us" aria-pressed="false">oz</button>
-                </div>
+            {/* A drink that never meets ice has no ice to choose. */}
+            <div class="control-row" data-ice-row hidden={one.fit?.iceMl === 0}>
+              <span class="control-label">Ice</span>
+              <div class="segmented" role="group" aria-label="Ice style" data-ice>
+                <button type="button" data-value="cubed" aria-pressed="true">
+                  Cubed
+                </button>
+                <button type="button" data-value="block" aria-pressed="false">
+                  Block
+                </button>
               </div>
-              <span class="control-reason" data-units-note hidden>
-                US measures are rounded to the nearest ⅛ oz, as a jigger is. Metric stays exact.
-              </span>
+            </div>
+            <span class="control-reason" data-ice-reason hidden={true}>
+              Nothing meets ice at service in a batch, so the ice choice does not apply.
+            </span>
 
-              {/* The way into the Plan. It carries the count and the mode that
+            <div class="control-row">
+              <span class="control-label">Units</span>
+              <div class="segmented" role="group" aria-label="Unit system" data-units>
+                <button type="button" data-value="metric" aria-pressed="true">
+                  ml
+                </button>
+                <button type="button" data-value="us" aria-pressed="false">
+                  oz
+                </button>
+              </div>
+            </div>
+            <span class="control-reason" data-units-note hidden>
+              US measures are rounded to the nearest ⅛ oz, as a jigger is. Metric stays exact.
+            </span>
+
+            {/* The way into the Plan. It carries the count and the mode that
                   are set here rather than opening the planner on a blank row,
                   because the reader has already answered both questions. */}
-              <button class="btn-wide" type="button" data-add-to-plan>Add to the plan</button>
-              <span class="control-reason" data-plan-added hidden></span>
-            </div>
+            <button class="btn-wide" type="button" data-add-to-plan>
+              Add to the plan
+            </button>
+            <span class="control-reason" data-plan-added hidden></span>
+          </div>
         </div>
 
         {built.map(({ v, spec, batch, fit, orderLines, batchLines, subs }, index) => (
@@ -430,407 +477,451 @@ const factRows = built.map(({ v, spec }) => ({
             data-brew-yield={v.brew ? v.brew.yieldMl : undefined}
             hidden={index > 0}
           >
-          {/* Data, not code. `is:inline` keeps the bundler from treating a
+            {/* Data, not code. `is:inline` keeps the bundler from treating a
               JSON island as a module to process. A JSX comment cannot be the
               first thing inside `cond && ( … )` — the parenthesis then opens an
               object literal — so it sits outside the guard. */}
-          {subs && (
-            <script type="application/json" data-sub-payload set:html={JSON.stringify(subs)} is:inline />
-          )}
-          <div class="left-col">
-            {/* ---- the drink spec ---- */}
-            <div class="card glass" data-spec-card>
-              <h2 class="card-title">Drink spec, per drink</h2>
+            {subs && (
+              <script
+                type="application/json"
+                data-sub-payload
+                set:html={JSON.stringify(subs)}
+                is:inline
+              />
+            )}
+            <div class="left-col">
+              {/* ---- the drink spec ---- */}
+              <div class="card glass" data-spec-card>
+                <h2 class="card-title">Drink spec, per drink</h2>
 
-              {subs && (
-                <p class="sub-banner" data-sub-banner hidden>
-                  <b>Substituted</b>
-                  Recomputed with <span data-sub-names></span> in place of what the recipe names.
-                  <button class="link-button" type="button" data-sub-reset hidden>
-                    Back to as written
-                  </button>
+                {subs && (
+                  <p class="sub-banner" data-sub-banner hidden>
+                    <b>Substituted</b>
+                    Recomputed with <span data-sub-names></span> in place of what the recipe names.
+                    <button class="link-button" type="button" data-sub-reset hidden>
+                      Back to as written
+                    </button>
+                  </p>
+                )}
+
+                <div class="spec-grid">
+                  <div class="spec-cell" data-spec="final-volume">
+                    <span class="spec-key">Final volume</span>
+                    <Measure
+                      amount={spec.finalVolumeMl}
+                      unit="ml"
+                      system={system}
+                      estimated={spec.finalVolumeEstimated}
+                      title={
+                        v.brew
+                          ? 'What reaches the cup, after the bed and the filter hold the rest back.'
+                          : spec.dilution.note
+                      }
+                    />
+                  </div>
+
+                  {spec.panels.alcohol && (
+                    <div class="spec-cell spec-cell--alcohol" data-spec="abv">
+                      <span class="spec-key">Strength</span>
+                      <span class="spec-val">
+                        <span
+                          class={spec.alcohol.abvEstimated ? 'est' : ''}
+                          data-abv-figure
+                          title={DILUTION_DENOMINATOR_NOTE}
+                        >
+                          {spec.alcohol.abvEstimated && '~'}
+                          {spec.alcohol.finalAbvPercent.toFixed(1)}
+                        </span>
+                        <small>% ABV</small>
+                      </span>
+                    </div>
+                  )}
+
+                  {spec.panels.alcohol && (
+                    <div class="spec-cell spec-cell--alcohol" data-spec="pure-alcohol">
+                      <span class="spec-key">Pure alcohol</span>
+                      <Measure amount={spec.alcohol.pureAlcoholG} unit="g" system={system} />
+                    </div>
+                  )}
+
+                  {spec.panels.alcohol && (
+                    <div class="spec-cell" data-spec="standard-drinks">
+                      <span class="spec-key">Std. drinks</span>
+                      <span class="spec-val">
+                        <span data-std-us>{spec.alcohol.standardDrinks[0]?.drinks.toFixed(1)}</span>
+                        <small>
+                          US ·{' '}
+                          <span data-std-uk>
+                            {spec.alcohol.standardDrinks[1]?.drinks.toFixed(1)}
+                          </span>{' '}
+                          UK
+                        </small>
+                      </span>
+                    </div>
+                  )}
+
+                  <div class="spec-cell" data-spec="sugar">
+                    <span class="spec-key">Sugar</span>
+                    <Measure
+                      amount={spec.composition.sugarG}
+                      unit="g"
+                      system={system}
+                      suffix={`· ${Math.round(spec.sugarGPerL)} g/L`}
+                      suffixAttr="data-sugar-per-litre"
+                    />
+                  </div>
+
+                  <div class="spec-cell" data-spec="energy">
+                    <span class="spec-key">Energy</span>
+                    <span class="spec-val">
+                      <span data-energy-figure>{Math.round(spec.nutrition.kcal)}</span>
+                      <small>kcal</small>
+                    </span>
+                  </div>
+                </div>
+
+                <div class="balance">
+                  {spec.bars.map((bar) => (
+                    <div
+                      class={bar.computed ? 'bar-row' : 'bar-row bar-row--editorial'}
+                      data-bar={bar.key}
+                    >
+                      <span class="bar-name">{bar.label}</span>
+                      <span class="bar-track">
+                        <span
+                          class={bar.key === 'strong' ? 'bar-fill bar-fill--alcohol' : 'bar-fill'}
+                          style={`width:${bar.fillPercent.toFixed(0)}%`}
+                        ></span>
+                      </span>
+                      <span class="bar-num">{bar.display}</span>
+                    </div>
+                  ))}
+                </div>
+
+                {batch.available && (
+                  <div class="yield-line" data-when-service="batch" hidden>
+                    <span class="spec-key">Batch yield</span>
+                    <span class="spec-val">
+                      <span data-per-drink={(batch.yieldMl / 12).toFixed(3)} data-unit="ml">
+                        {Math.round((batch.yieldMl / 12) * v.version.defaultDrinks)} ml
+                      </span>
+                    </span>
+                  </div>
+                )}
+
+                <p class="disclaimer">
+                  Every figure above is <strong>per drink</strong> and does not move with the count,
+                  which is what makes the two service modes comparable. Sugar per litre, strength
+                  and standard drinks stay in the units their own authorities publish, because they
+                  are figures for comparing rather than for pouring.
+                  {spec.dilution.fraction > 0 && (
+                    <>
+                      {' '}
+                      Dilution is modelled rather than measured, as a fraction of the poured volume
+                      before any ice; dotted figures descend from that estimate.
+                    </>
+                  )}
                 </p>
-              )}
 
-              <div class="spec-grid">
-                <div class="spec-cell" data-spec="final-volume">
-                  <span class="spec-key">Final volume</span>
-                  <Measure
-                    amount={spec.finalVolumeMl}
-                    unit="ml"
-                    system={system}
-                    estimated={spec.finalVolumeEstimated}
-                    title={v.brew
-                      ? 'What reaches the cup, after the bed and the filter hold the rest back.'
-                      : spec.dilution.note}
-                  />
-                </div>
-
-                {spec.panels.alcohol && (
-                  <div class="spec-cell spec-cell--alcohol" data-spec="abv">
-                    <span class="spec-key">Strength</span>
-                    <span class="spec-val">
-                      <span
-                        class={spec.alcohol.abvEstimated ? 'est' : ''}
-                        data-abv-figure
-                        title={DILUTION_DENOMINATOR_NOTE}
-                      >
-                        {spec.alcohol.abvEstimated && '~'}{spec.alcohol.finalAbvPercent.toFixed(1)}
-                      </span><small>% ABV</small>
-                    </span>
-                  </div>
-                )}
-
-                {spec.panels.alcohol && (
-                  <div class="spec-cell spec-cell--alcohol" data-spec="pure-alcohol">
-                    <span class="spec-key">Pure alcohol</span>
-                    <Measure amount={spec.alcohol.pureAlcoholG} unit="g" system={system} />
-                  </div>
-                )}
-
-                {spec.panels.alcohol && (
-                  <div class="spec-cell" data-spec="standard-drinks">
-                    <span class="spec-key">Std. drinks</span>
-                    <span class="spec-val">
-                      <span data-std-us>{spec.alcohol.standardDrinks[0]?.drinks.toFixed(1)}</span>
-                      <small>
-                        US · <span data-std-uk>{spec.alcohol.standardDrinks[1]?.drinks.toFixed(1)}</span> UK
-                      </small>
-                    </span>
-                  </div>
-                )}
-
-                <div class="spec-cell" data-spec="sugar">
-                  <span class="spec-key">Sugar</span>
-                  <Measure
-                    amount={spec.composition.sugarG}
-                    unit="g"
-                    system={system}
-                    suffix={`· ${Math.round(spec.sugarGPerL)} g/L`}
-                    suffixAttr="data-sugar-per-litre"
-                  />
-                </div>
-
-                <div class="spec-cell" data-spec="energy">
-                  <span class="spec-key">Energy</span>
-                  <span class="spec-val"><span data-energy-figure>{Math.round(spec.nutrition.kcal)}</span><small>kcal</small></span>
-                </div>
-              </div>
-
-              <div class="balance">
-                {spec.bars.map((bar) => (
-                  <div class={bar.computed ? 'bar-row' : 'bar-row bar-row--editorial'} data-bar={bar.key}>
-                    <span class="bar-name">{bar.label}</span>
-                    <span class="bar-track">
-                      <span
-                        class={bar.key === 'strong' ? 'bar-fill bar-fill--alcohol' : 'bar-fill'}
-                        style={`width:${bar.fillPercent.toFixed(0)}%`}
-                      ></span>
-                    </span>
-                    <span class="bar-num">{bar.display}</span>
-                  </div>
-                ))}
-              </div>
-
-              {batch.available && (
-                <div class="yield-line" data-when-service="batch" hidden>
-                  <span class="spec-key">Batch yield</span>
-                  <span class="spec-val">
-                    <span data-per-drink={(batch.yieldMl / 12).toFixed(3)} data-unit="ml">
-                      {Math.round(batch.yieldMl / 12 * v.version.defaultDrinks)} ml
-                    </span>
-                  </span>
-                </div>
-              )}
-
-              <p class="disclaimer">
-                Every figure above is <strong>per drink</strong> and does not move with the
-                count, which is what makes the two service modes comparable. Sugar per litre,
-                strength and standard drinks stay in the units their own authorities publish,
-                because they are figures for comparing rather than for pouring.
-                {spec.dilution.fraction > 0 && (
-                  <> Dilution is modelled rather than measured, as a fraction of the poured
-                  volume before any ice; dotted figures descend from that estimate.</>
-                )}
-              </p>
-
-              {/* Diet and allergens are the same derivation read two ways — both
+                {/* Diet and allergens are the same derivation read two ways — both
                   come out of the ingredients' declared properties, and neither is
                   ever tagged on the drink. They share one box because they share
                   one disclaimer: a label computed from a listed ingredient cannot
                   know which bottle a reader buys. A diet label absent from the
                   row means the site declines to claim it, which is not the same
                   as a claim to the contrary — the note says which. */}
-              {(spec.facets.diet.diets.length > 0
-                || spec.facets.diet.allergens.length > 0
-                || spec.facets.diet.animalOriginNotes.length > 0) && (
-                <div class="allergen-box">
-                  {spec.facets.diet.diets.length > 0 && (
-                    <>
-                      <b>Diet</b>
-                      {spec.facets.diet.diets.join(' · ')}
-                    </>
-                  )}
-                  {spec.facets.diet.allergens.length > 0 && (
-                    <>
-                      <b>Allergens</b>
-                      {spec.facets.diet.allergens.join(' · ')}
-                    </>
-                  )}
-                  {spec.facets.diet.animalOriginNotes.map((n) => (
-                    <p class="disclaimer">{n.note}</p>
-                  ))}
-                  {spec.facets.diet.undeclaredAnimalOrigin.length > 0 && (
-                    <p class="disclaimer">
-                      Vegan and vegetarian are withheld here because at least one ingredient
-                      record does not state whether it has an animal input. Withholding the
-                      label is the honest answer to an unanswered question.
-                    </p>
-                  )}
-                  <p class="disclaimer">{ALLERGEN_DISCLAIMER}</p>
-                </div>
-              )}
-            </div>
-
-            {/* ---- extraction ----
-                 Shown instead of a dilution figure, because a brewed drink
-                 gains no water from ice: it loses some to the bed. */}
-            {v.brew && (
-              <div class="card glass">
-                <h2 class="card-title">Extraction</h2>
-
-                <div class="spec-grid">
-                  <div class="spec-cell">
-                    <span class="spec-key">Ratio</span>
-                    <span class="spec-val">{v.brew.ratioDisplay}<small>water : coffee</small></span>
-                  </div>
-                  <div class="spec-cell">
-                    <span class="spec-key">Water</span>
-                    <span class="spec-val">
-                      {Math.round(v.brew.waterTempC)}<small>°C · {formatDuration(v.brew.contactSec)}</small>
-                    </span>
-                  </div>
-                  <div class="spec-cell">
-                    <span class="spec-key">Retention</span>
-                    <Measure
-                      amount={v.brew.retentionMl}
-                      unit="ml"
-                      system={system}
-                      suffix="held back"
-                    />
-                  </div>
-                  {v.version.brew?.grind && (
-                    <div class="spec-cell">
-                      <span class="spec-key">Grind</span>
-                      <span class="spec-val spec-val--word">{v.version.brew.grind}</span>
-                    </div>
-                  )}
-                </div>
-
-                {v.brew.infusions.length > 0 && (
-                  <ul class="infusions">
-                    {v.brew.infusions.map((inf) => (
-                      <li>
-                        <span class="control-label">Infusion {inf.n}</span>
-                        <span class="value">{formatDuration(inf.contactSec)}</span>
-                      </li>
+                {(spec.facets.diet.diets.length > 0 ||
+                  spec.facets.diet.allergens.length > 0 ||
+                  spec.facets.diet.animalOriginNotes.length > 0) && (
+                  <div class="allergen-box">
+                    {spec.facets.diet.diets.length > 0 && (
+                      <>
+                        <b>Diet</b>
+                        {spec.facets.diet.diets.join(' · ')}
+                      </>
+                    )}
+                    {spec.facets.diet.allergens.length > 0 && (
+                      <>
+                        <b>Allergens</b>
+                        {spec.facets.diet.allergens.join(' · ')}
+                      </>
+                    )}
+                    {spec.facets.diet.animalOriginNotes.map((n) => (
+                      <p class="disclaimer">{n.note}</p>
                     ))}
-                  </ul>
-                )}
-
-                {v.brew.standard && (
-                  <>
-                    <div class="control-row">
-                      <span class="control-label">{v.brew.standard.label}</span>
-                      <span class="value">{v.brew.standard.ratioDisplay}</span>
-                    </div>
-                    <p class="disclaimer">
-                      This brew works out at {v.brew.standard.gPerLitre.toFixed(1)} g of coffee
-                      per litre of water, against the {v.brew.standard.gPerLitreRange[0].toFixed(1)}
-                      {' '}to {v.brew.standard.gPerLitreRange[1].toFixed(1)} g/L the standard allows,
-                      {v.brew.standard.direction === 'within'
-                        ? ' so it sits inside it.'
-                        : v.brew.standard.direction === 'strong'
-                          ? ' so it is stronger than it.'
-                          : ' so it is weaker than it.'}
-                      {' '}The comparison is made in grams per litre and not on the ratio, because a
-                      ratio is the reciprocal of a strength and a symmetric band on one is an
-                      asymmetric band on the other.
-                      {!v.brew.standard.waterTempWithinTolerance &&
-                        ' The water temperature also sits outside the standard.'}
-                      {' '}Source: {v.brew.standard.source.title}, {v.brew.standard.source.publisher}.
-                    </p>
-                  </>
-                )}
-
-                {v.brew.extractionYieldPercent === null && (
-                  <p class="disclaimer">
-                    No extraction yield is shown. It needs a measured dissolved-solids figure from
-                    the finished cup, nothing on a bag of coffee supplies one, and estimating it
-                    from the method would be inventing the single number the calculation exists to
-                    establish.
-                  </p>
+                    {spec.facets.diet.undeclaredAnimalOrigin.length > 0 && (
+                      <p class="disclaimer">
+                        Vegan and vegetarian are withheld here because at least one ingredient
+                        record does not state whether it has an animal input. Withholding the label
+                        is the honest answer to an unanswered question.
+                      </p>
+                    )}
+                    <p class="disclaimer">{ALLERGEN_DISCLAIMER}</p>
+                  </div>
                 )}
               </div>
-            )}
 
-            {/* ---- ingredients ---- */}
-            <div class="card glass">
-              <h2 class="card-title">Ingredients</h2>
+              {/* ---- extraction ----
+                 Shown instead of a dilution figure, because a brewed drink
+                 gains no water from ice: it loses some to the bed. */}
+              {v.brew && (
+                <div class="card glass">
+                  <h2 class="card-title">Extraction</h2>
 
-              {(
-                [
-                  ['order', orderLines],
-                  ['batch', batchLines],
-                ] as const
-              ).map(([mode, rows]) => (
-                <ul class="ing-list" data-when-service={mode} hidden={mode === 'batch'}>
-                  {rows.map((r) => (
-                    <li class={r.line.computed ? 'ing-item is-computed' : 'ing-item'}>
-                      <input class="tick" type="checkbox" aria-label={r.ingredient.name} />
-                      {r.line.computed ? (
-                        <span class="swatch"></span>
-                      ) : (
-                        <a
-                          class="swatch-link"
-                          href={`${base}/${r.ingredient.kind === 'preparation' ? 'preparations' : 'ingredients'}/${r.ingredient.id}/`}
-                          aria-label={r.ingredient.name}
-                        >
-                          {thumbFor(r.ingredient) ? (
-                            <img class="swatch" src={`${base}${thumbFor(r.ingredient)}`} alt="" width="96" height="96" loading="lazy" />
-                          ) : (
-                            <span class="swatch"></span>
-                          )}
-                        </a>
-                      )}
-                      <span class="ing-body">
-                        <Qty
-                          data={{
-                            amount: r.line.amount,
-                            unit: r.line.unit,
-                            defaultDrinks: v.version.defaultDrinks,
-                            name: proseName(r),
-                            countUnit: r.form.countUnit,
-                            estimated: r.line.computed === true,
-                          }}
-                          drinks={v.version.defaultDrinks}
-                          system={system}
-                        />
-                        {r.ingredient.proprietary && <span class="brandmark">Proprietary</span>}
-                        <span class="ing-meta">
-                          {r.form.abvPercent > 0 && <>{formatAbv(r.form.abvPercent)}</>}
-                          {r.line.note && <> · {r.line.note}</>}
-                        </span>
+                  <div class="spec-grid">
+                    <div class="spec-cell">
+                      <span class="spec-key">Ratio</span>
+                      <span class="spec-val">
+                        {v.brew.ratioDisplay}
+                        <small>water : coffee</small>
+                      </span>
+                    </div>
+                    <div class="spec-cell">
+                      <span class="spec-key">Water</span>
+                      <span class="spec-val">
+                        {Math.round(v.brew.waterTempC)}
+                        <small>°C · {formatDuration(v.brew.contactSec)}</small>
+                      </span>
+                    </div>
+                    <div class="spec-cell">
+                      <span class="spec-key">Retention</span>
+                      <Measure
+                        amount={v.brew.retentionMl}
+                        unit="ml"
+                        system={system}
+                        suffix="held back"
+                      />
+                    </div>
+                    {v.version.brew?.grind && (
+                      <div class="spec-cell">
+                        <span class="spec-key">Grind</span>
+                        <span class="spec-val spec-val--word">{v.version.brew.grind}</span>
+                      </div>
+                    )}
+                  </div>
 
-                        {/* Collapsed and opt-in per row, never expanded by
+                  {v.brew.infusions.length > 0 && (
+                    <ul class="infusions">
+                      {v.brew.infusions.map((inf) => (
+                        <li>
+                          <span class="control-label">Infusion {inf.n}</span>
+                          <span class="value">{formatDuration(inf.contactSec)}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  )}
+
+                  {v.brew.standard && (
+                    <>
+                      <div class="control-row">
+                        <span class="control-label">{v.brew.standard.label}</span>
+                        <span class="value">{v.brew.standard.ratioDisplay}</span>
+                      </div>
+                      <p class="disclaimer">
+                        This brew works out at {v.brew.standard.gPerLitre.toFixed(1)} g of coffee
+                        per litre of water, against the{' '}
+                        {v.brew.standard.gPerLitreRange[0].toFixed(1)} to{' '}
+                        {v.brew.standard.gPerLitreRange[1].toFixed(1)} g/L the standard allows,
+                        {v.brew.standard.direction === 'within'
+                          ? ' so it sits inside it.'
+                          : v.brew.standard.direction === 'strong'
+                            ? ' so it is stronger than it.'
+                            : ' so it is weaker than it.'}{' '}
+                        The comparison is made in grams per litre and not on the ratio, because a
+                        ratio is the reciprocal of a strength and a symmetric band on one is an
+                        asymmetric band on the other.
+                        {!v.brew.standard.waterTempWithinTolerance &&
+                          ' The water temperature also sits outside the standard.'}{' '}
+                        Source: {v.brew.standard.source.title}, {v.brew.standard.source.publisher}.
+                      </p>
+                    </>
+                  )}
+
+                  {v.brew.extractionYieldPercent === null && (
+                    <p class="disclaimer">
+                      No extraction yield is shown. It needs a measured dissolved-solids figure from
+                      the finished cup, nothing on a bag of coffee supplies one, and estimating it
+                      from the method would be inventing the single number the calculation exists to
+                      establish.
+                    </p>
+                  )}
+                </div>
+              )}
+
+              {/* ---- ingredients ---- */}
+              <div class="card glass">
+                <h2 class="card-title">Ingredients</h2>
+
+                {(
+                  [
+                    ['order', orderLines],
+                    ['batch', batchLines],
+                  ] as const
+                ).map(([mode, rows]) => (
+                  <ul class="ing-list" data-when-service={mode} hidden={mode === 'batch'}>
+                    {rows.map((r) => (
+                      <li class={r.line.computed ? 'ing-item is-computed' : 'ing-item'}>
+                        <input class="tick" type="checkbox" aria-label={r.ingredient.name} />
+                        {r.line.computed ? (
+                          <span class="swatch"></span>
+                        ) : (
+                          <a
+                            class="swatch-link"
+                            href={`${base}/${r.ingredient.kind === 'preparation' ? 'preparations' : 'ingredients'}/${r.ingredient.id}/`}
+                            aria-label={r.ingredient.name}
+                          >
+                            {thumbFor(r.ingredient) ? (
+                              <img
+                                class="swatch"
+                                src={`${base}${thumbFor(r.ingredient)}`}
+                                alt=""
+                                width="96"
+                                height="96"
+                                loading="lazy"
+                              />
+                            ) : (
+                              <span class="swatch"></span>
+                            )}
+                          </a>
+                        )}
+                        <span class="ing-body">
+                          <Qty
+                            data={{
+                              amount: r.line.amount,
+                              unit: r.line.unit,
+                              defaultDrinks: v.version.defaultDrinks,
+                              name: proseName(r),
+                              countUnit: r.form.countUnit,
+                              estimated: r.line.computed === true,
+                            }}
+                            drinks={v.version.defaultDrinks}
+                            system={system}
+                          />
+                          {r.ingredient.proprietary && <span class="brandmark">Proprietary</span>}
+                          <span class="ing-meta">
+                            {r.form.abvPercent > 0 && <>{formatAbv(r.form.abvPercent)}</>}
+                            {r.line.note && <> · {r.line.note}</>}
+                          </span>
+
+                          {/* Collapsed and opt-in per row, never expanded by
                             default. Choosing one recomputes the spec above:
                             a substitute here has its own strength and its own
                             sugar, so the arithmetic genuinely moves, and that
                             is what makes this different from a note. */}
-                        {mode === 'order' && subs?.options[r.line.id] && (
-                          <span class="subs">
-                            <button class="sub-toggle" type="button" data-sub-toggle aria-expanded="false">
-                              {subs.options[r.line.id]!.length === 1
-                                ? '1 substitution'
-                                : `${subs.options[r.line.id]!.length} substitutions`}
-                            </button>
-                            <span class="subs-body" hidden>
-                              <label class="sub-option">
-                                <input
-                                  type="radio"
-                                  name={`sub-${v.version.id}-${r.line.id}`}
-                                  value=""
-                                  data-sub-choice
-                                  data-line={r.line.id}
-                                  checked
-                                />
-                                <span>As written: {r.ingredient.name}</span>
-                              </label>
-                              {subs.options[r.line.id]!.map((option) => (
-                                <span class="sub-choice">
-                                  <label class="sub-option">
-                                    <input
-                                      type="radio"
-                                      name={`sub-${v.version.id}-${r.line.id}`}
-                                      value={option.id}
-                                      data-sub-choice
-                                      data-line={r.line.id}
-                                      data-name={option.name}
-                                    />
-                                    <span>
-                                      {option.name}
-                                      {option.ratio && option.ratio !== '1:1' && (
-                                        <em class="sub-ratio">{option.ratio}</em>
-                                      )}
-                                    </span>
-                                  </label>
-                                  <span class="sub-note">{option.note}</span>
-                                  {option.impact && (
-                                    <span class="sub-impact">
-                                      {Object.entries(option.impact)
-                                        .filter(([, value]) => value)
-                                        .map(([key, value]) => `${key}: ${value}`)
-                                        .join(' · ')}
-                                    </span>
-                                  )}
-                                </span>
-                              ))}
+                          {mode === 'order' && subs?.options[r.line.id] && (
+                            <span class="subs">
+                              <button
+                                class="sub-toggle"
+                                type="button"
+                                data-sub-toggle
+                                aria-expanded="false"
+                              >
+                                {subs.options[r.line.id]!.length === 1
+                                  ? '1 substitution'
+                                  : `${subs.options[r.line.id]!.length} substitutions`}
+                              </button>
+                              <span class="subs-body" hidden>
+                                <label class="sub-option">
+                                  <input
+                                    type="radio"
+                                    name={`sub-${v.version.id}-${r.line.id}`}
+                                    value=""
+                                    data-sub-choice
+                                    data-line={r.line.id}
+                                    checked
+                                  />
+                                  <span>As written: {r.ingredient.name}</span>
+                                </label>
+                                {subs.options[r.line.id]!.map((option) => (
+                                  <span class="sub-choice">
+                                    <label class="sub-option">
+                                      <input
+                                        type="radio"
+                                        name={`sub-${v.version.id}-${r.line.id}`}
+                                        value={option.id}
+                                        data-sub-choice
+                                        data-line={r.line.id}
+                                        data-name={option.name}
+                                      />
+                                      <span>
+                                        {option.name}
+                                        {option.ratio && option.ratio !== '1:1' && (
+                                          <em class="sub-ratio">{option.ratio}</em>
+                                        )}
+                                      </span>
+                                    </label>
+                                    <span class="sub-note">{option.note}</span>
+                                    {option.impact && (
+                                      <span class="sub-impact">
+                                        {Object.entries(option.impact)
+                                          .filter(([, value]) => value)
+                                          .map(([key, value]) => `${key}: ${value}`)
+                                          .join(' · ')}
+                                      </span>
+                                    )}
+                                  </span>
+                                ))}
+                              </span>
                             </span>
-                          </span>
-                        )}
-                      </span>
-                    </li>
-                  ))}
-                </ul>
-              ))}
-            </div>
-
-            {/* ---- glass / vessel ---- */}
-            {fit && v.glass && (
-              <div class="card glass">
-                <h2 class="card-title" data-when-service="order">Glass</h2>
-                <h2 class="card-title" data-when-service="batch" hidden>Vessel</h2>
-
-                <div class="control-row" data-when-service="order">
-                  <span class="control-label">{v.glass.name}</span>
-                  <Measure amount={v.glass.capacityMl} unit="ml" system={system} />
-                </div>
-                <div class="control-row" data-when-service="batch" hidden>
-                  <span class="control-label">Bottle or sealed jug</span>
-                  <Measure
-                    amount={Math.ceil(batch.yieldMl / 250) * 250}
-                    unit="ml"
-                    system={system}
-                  />
-                </div>
-
-                <p class="disclaimer" data-when-service="order">
-                  {fit.iceMl > 0 && fit.iceTopped ? (
-                    <>
-                      {Math.round(fit.liquidMl)} ml of liquid leaves room for at least {fit.iceMl} ml of
-                      {' '}{fit.iceStyle} ice topped in after it, inside the
-                      {' '}{v.glass.capacityMl} ml the glass holds.
-                    </>
-                  ) : fit.iceMl > 0 ? (
-                    <>
-                      {Math.round(fit.liquidMl)} ml of liquid floats {fit.iceMl} ml of {fit.iceStyle}
-                      {' '}ice, about {fit.submergedIceMl} ml of it below the surface: about
-                      {' '}{Math.round(fit.neededMl)} ml to the brim, inside the
-                      {' '}{v.glass.capacityMl} ml the glass holds.
-                    </>
-                  ) : (
-                    <>
-                      {Math.round(fit.liquidMl)} ml of liquid, served without ice, inside the
-                      {' '}{v.glass.capacityMl} ml the glass holds.
-                    </>
-                  )} The build fails if a recipe ever exceeds its stated vessel.
-                </p>
-                <p class="disclaimer" data-when-service="batch" hidden>
-                  A batch needs a vessel that closes and fits a fridge shelf.
-                </p>
+                          )}
+                        </span>
+                      </li>
+                    ))}
+                  </ul>
+                ))}
               </div>
-            )}
-          </div>
+
+              {/* ---- glass / vessel ---- */}
+              {fit && v.glass && (
+                <div class="card glass">
+                  <h2 class="card-title" data-when-service="order">
+                    Glass
+                  </h2>
+                  <h2 class="card-title" data-when-service="batch" hidden>
+                    Vessel
+                  </h2>
+
+                  <div class="control-row" data-when-service="order">
+                    <span class="control-label">{v.glass.name}</span>
+                    <Measure amount={v.glass.capacityMl} unit="ml" system={system} />
+                  </div>
+                  <div class="control-row" data-when-service="batch" hidden>
+                    <span class="control-label">Bottle or sealed jug</span>
+                    <Measure
+                      amount={Math.ceil(batch.yieldMl / 250) * 250}
+                      unit="ml"
+                      system={system}
+                    />
+                  </div>
+
+                  <p class="disclaimer" data-when-service="order">
+                    {fit.iceMl > 0 && fit.iceTopped ? (
+                      <>
+                        {Math.round(fit.liquidMl)} ml of liquid leaves room for at least {fit.iceMl}{' '}
+                        ml of {fit.iceStyle} ice topped in after it, inside the {v.glass.capacityMl}{' '}
+                        ml the glass holds.
+                      </>
+                    ) : fit.iceMl > 0 ? (
+                      <>
+                        {Math.round(fit.liquidMl)} ml of liquid floats {fit.iceMl} ml of{' '}
+                        {fit.iceStyle} ice, about {fit.submergedIceMl} ml of it below the surface:
+                        about {Math.round(fit.neededMl)} ml to the brim, inside the{' '}
+                        {v.glass.capacityMl} ml the glass holds.
+                      </>
+                    ) : (
+                      <>
+                        {Math.round(fit.liquidMl)} ml of liquid, served without ice, inside the{' '}
+                        {v.glass.capacityMl} ml the glass holds.
+                      </>
+                    )}{' '}
+                    The build fails if a recipe ever exceeds its stated vessel.
+                  </p>
+                  <p class="disclaimer" data-when-service="batch" hidden>
+                    A batch needs a vessel that closes and fits a fridge shelf.
+                  </p>
+                </div>
+              )}
+            </div>
           </div>
         ))}
 
@@ -850,115 +941,121 @@ const factRows = built.map(({ v, spec }) => ({
             drink's method is short, so a switch between the two left the
             column far shorter than the controls beside it. */}
         <div>
-        {built.map(({ v, batch, steps }, index) => (
-          <div data-version={v.version.id} hidden={index > 0}>
-          <div class="right-col">
-            <div class="section-head">
-              <h2>Method</h2>
-              <span class="aside">
-                {v.version.steps.length} steps · {formatDuration(v.timing.totalSec)}
-              </span>
-            </div>
+          {built.map(({ v, batch, steps }, index) => (
+            <div data-version={v.version.id} hidden={index > 0}>
+              <div class="right-col">
+                <div class="section-head">
+                  <h2>Method</h2>
+                  <span class="aside">
+                    {v.version.steps.length} steps · {formatDuration(v.timing.totalSec)}
+                  </span>
+                </div>
 
-            <ol class="steps">
-              {steps.map(({ step, html }) => (
-                <li class="step">
-                  <button
-                    class="step-mark"
-                    type="button"
-                    data-step-mark
-                    aria-pressed="false"
-                    aria-label="Mark this step done"
-                  ></button>
-                  <div>
-                    <div class="step-meta">
-                      {step.phase} · {formatDuration(step.durationSec)}
-                    </div>
-                    <p class="step-body" set:html={html} />
-                    {/* A technique note explains one step and belongs beside it. */}
-                    {v.notes
-                      .filter((n) => n.kind === 'technique' && n.stepRef === step.id)
-                      .map((n) => <p class="callout" set:html={n.html} />)}
-                  </div>
-                </li>
-              ))}
-            </ol>
+                <ol class="steps">
+                  {steps.map(({ step, html }) => (
+                    <li class="step">
+                      <button
+                        class="step-mark"
+                        type="button"
+                        data-step-mark
+                        aria-pressed="false"
+                        aria-label="Mark this step done"
+                      ></button>
+                      <div>
+                        <div class="step-meta">
+                          {step.phase} · {formatDuration(step.durationSec)}
+                        </div>
+                        <p class="step-body" set:html={html} />
+                        {/* A technique note explains one step and belongs beside it. */}
+                        {v.notes
+                          .filter((n) => n.kind === 'technique' && n.stepRef === step.id)
+                          .map((n) => (
+                            <p class="callout" set:html={n.html} />
+                          ))}
+                      </div>
+                    </li>
+                  ))}
+                </ol>
 
-            {v.notes
-              .filter((n) => n.kind === 'technique' && !n.stepRef)
-              .map((n) => <p class="callout" set:html={n.html} />)}
+                {v.notes
+                  .filter((n) => n.kind === 'technique' && !n.stepRef)
+                  .map((n) => (
+                    <p class="callout" set:html={n.html} />
+                  ))}
 
-            {v.notes
-              .filter((n) => n.kind === 'pitfall')
-              .map((n) => (
-                <p class="callout callout--pitfall">
-                  <b>Common pitfall</b>
-                  <span set:html={n.html} />
-                </p>
-              ))}
+                {v.notes
+                  .filter((n) => n.kind === 'pitfall')
+                  .map((n) => (
+                    <p class="callout callout--pitfall">
+                      <b>Common pitfall</b>
+                      <span set:html={n.html} />
+                    </p>
+                  ))}
 
-            {v.version.ferment?.safetyNote && (
-              <p class="callout callout--safety">
-                <b>Safety</b>
-                {v.version.ferment.safetyNote}
-              </p>
-            )}
-
-            <details class="keeping">
-              <summary>Keeping and make-ahead</summary>
-              <div class="keeping-body">
-                {batch.available ? (
-                  <p>
-                    Batched ahead, this keeps sealed and cold. The water line the engine adds is
-                    the dilution figure from the spec panel, not a rule of thumb.
+                {v.version.ferment?.safetyNote && (
+                  <p class="callout callout--safety">
+                    <b>Safety</b>
+                    {v.version.ferment.safetyNote}
                   </p>
-                ) : (
-                  <p>{v.version.batchNote ?? 'This drink is made to order.'}</p>
                 )}
+
+                <details class="keeping">
+                  <summary>Keeping and make-ahead</summary>
+                  <div class="keeping-body">
+                    {batch.available ? (
+                      <p>
+                        Batched ahead, this keeps sealed and cold. The water line the engine adds is
+                        the dilution figure from the spec panel, not a rule of thumb.
+                      </p>
+                    ) : (
+                      <p>{v.version.batchNote ?? 'This drink is made to order.'}</p>
+                    )}
+                  </div>
+                </details>
               </div>
-            </details>
-          </div>
-          </div>
-        ))}
+            </div>
+          ))}
         </div>
 
         {/* One About for the drink, not one per version: where a drink comes
             from does not change because its ratio does. */}
         <div class="right-col drink-about" id="about">
-        <div class="section-head"><h2>About</h2></div>
-        {aboutRendered ? (
-          <>
-            {aboutSummary && <p class="subtitle">{aboutSummary}</p>}
-            <div class="about-body" set:html={aboutRendered.html} />
+          <div class="section-head">
+            <h2>About</h2>
+          </div>
+          {aboutRendered ? (
+            <>
+              {aboutSummary && <p class="subtitle">{aboutSummary}</p>}
+              <div class="about-body" set:html={aboutRendered.html} />
 
-            {/* Numbered where the reader met them, so the list reads in the
+              {/* Numbered where the reader met them, so the list reads in the
                 order the prose asks for it. */}
-            <ol class="sources">
-              {aboutRendered.cited.map(({ n, source }) => (
-                <li id={`source-${source.id}`}>
-                  <span class="source-n">{n}</span>
-                  <span>
-                    <em>{source.title}</em>
-                    <span class="source-meta">
-                      {source.publisher}
-                      {source.year && <> · {source.year}</>}
+              <ol class="sources">
+                {aboutRendered.cited.map(({ n, source }) => (
+                  <li id={`source-${source.id}`}>
+                    <span class="source-n">{n}</span>
+                    <span>
+                      <em>{source.title}</em>
+                      <span class="source-meta">
+                        {source.publisher}
+                        {source.year && <> · {source.year}</>}
+                      </span>
+                      {source.url && (
+                        <a class="source-link" href={source.url} rel="nofollow noopener">
+                          {new URL(source.url).hostname.replace(/^www\./, '')}
+                        </a>
+                      )}
                     </span>
-                    {source.url && (
-                      <a class="source-link" href={source.url} rel="nofollow noopener">
-                        {new URL(source.url).hostname.replace(/^www\./, '')}
-                      </a>
-                    )}
-                  </span>
-                </li>
-              ))}
-            </ol>
-          </>
-        ) : (
-          <p class="step-body">
-            No sourced reference prose has been written for this drink yet. A shorter About
-            section is not a failure; an invented one is.
-          </p>
-        )}
+                  </li>
+                ))}
+              </ol>
+            </>
+          ) : (
+            <p class="step-body">
+              No sourced reference prose has been written for this drink yet. A shorter About
+              section is not a failure; an invented one is.
+            </p>
+          )}
         </div>
       </div>
     </div>

@@ -20,8 +20,9 @@ import type { ServiceMode } from '../math/types.ts';
 
 const MIN_BATCH_DRINKS = 2;
 
-const all = <T extends HTMLElement>(selector: string, root: ParentNode = document): T[] =>
-  [...root.querySelectorAll<T>(selector)];
+const all = <T extends HTMLElement>(selector: string, root: ParentNode = document): T[] => [
+  ...root.querySelectorAll<T>(selector),
+];
 
 function pressOne(group: HTMLElement | null, value: string): void {
   if (!group) return;
@@ -80,9 +81,9 @@ function paintService(root: HTMLElement, mode: ServiceMode, count: number): void
   if (reason) {
     reason.textContent =
       batchable === 'none'
-        ? (version?.dataset['batchNote'] ||
-           root.dataset['batchNote'] ||
-           'This drink takes no dilution from ice, so there is nothing to batch.')
+        ? version?.dataset['batchNote'] ||
+          root.dataset['batchNote'] ||
+          'This drink takes no dilution from ice, so there is nothing to batch.'
         : count < MIN_BATCH_DRINKS
           ? `Batching starts at ${MIN_BATCH_DRINKS} drinks.`
           : '';
@@ -267,7 +268,9 @@ export function initDrink(): void {
 
     const note = document.querySelector<HTMLElement>('[data-plan-added]');
     if (!note) return;
-    const roundedNote = rounded ? ` Rounded up to ${planned}, because the plan counts servings.` : '';
+    const roundedNote = rounded
+      ? ` Rounded up to ${planned}, because the plan counts servings.`
+      : '';
     note.innerHTML = saved
       ? `Added.${roundedNote} <a href="${base()}/plan/">Open the plan</a>.`
       : 'Added for this visit only. This browser is not letting the site store anything.';

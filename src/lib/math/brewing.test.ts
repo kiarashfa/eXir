@@ -135,10 +135,7 @@ test('multiple infusions total their contact time', () => {
 });
 
 test('a hot brew derives a hot serving temperature', () => {
-  assert.equal(
-    deriveServingTemp({ dilutionClass: 'none', brewWaterTempC: 94 }),
-    'hot',
-  );
+  assert.equal(deriveServingTemp({ dilutionClass: 'none', brewWaterTempC: 94 }), 'hot');
 });
 
 test('the same leaf served over ice derives as iced', () => {

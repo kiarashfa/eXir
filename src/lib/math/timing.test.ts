@@ -4,12 +4,13 @@ import assert from 'node:assert/strict';
 import { computeScaledTiming, computeTiming, scaleSteps, timingPhases } from './timing.ts';
 import type { Step } from './types.ts';
 
-const step = (
-  id: string,
-  durationSec: number,
-  type: Step['type'],
-  phase: Step['phase'],
-): Step => ({ id, durationSec, type, phase, prose: '' });
+const step = (id: string, durationSec: number, type: Step['type'], phase: Step['phase']): Step => ({
+  id,
+  durationSec,
+  type,
+  phase,
+  prose: '',
+});
 
 const stirred: Step[] = [
   step('chill-glass', 30, 'active', 'prep'),
@@ -47,16 +48,10 @@ test('a parallel step contributes only what it overruns its anchor by', () => {
 });
 
 test('a parallel pair totals the longer of the two, stated as arithmetic', () => {
-  const pair: Step[] = [
-    step('a', 60, 'active', 'make'),
-    step('b', 90, 'parallel-with:a', 'make'),
-  ];
+  const pair: Step[] = [step('a', 60, 'active', 'make'), step('b', 90, 'parallel-with:a', 'make')];
   assert.equal(computeTiming(pair).totalSec, 90);
 
-  const other: Step[] = [
-    step('a', 90, 'active', 'make'),
-    step('b', 60, 'parallel-with:a', 'make'),
-  ];
+  const other: Step[] = [step('a', 90, 'active', 'make'), step('b', 60, 'parallel-with:a', 'make')];
   assert.equal(computeTiming(other).totalSec, 90);
 });
 

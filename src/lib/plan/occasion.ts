@@ -151,8 +151,7 @@ export function buildOccasion(
   const subtotal = chillingG + mixingG + servingG;
   const meltG = subtotal * ICE.meltAllowance;
   const totalG = subtotal + meltG;
-  const allToOrder =
-    (toOrderChillingG + toOrderMixingG + servingG) * (1 + ICE.meltAllowance);
+  const allToOrder = (toOrderChillingG + toOrderMixingG + servingG) * (1 + ICE.meltAllowance);
 
   // ---- glasses ------------------------------------------------------------
   const glassMap = new Map<string, GlassCount>();

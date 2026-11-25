@@ -45,20 +45,57 @@ export interface Licence {
  */
 const FREE: Array<{ match: RegExp; licence: Licence }> = [
   // Public domain, in the several ways sources word it.
-  { match: /^(cc0|cc[- ]?0 1\.0|creative commons zero)/i, licence: { name: 'CC0 1.0', shareAlike: false, attributionRequired: false } },
-  { match: /^(public domain|pd|pd-old|pd-us|no known copyright restrictions|public domain mark)/i, licence: { name: 'Public domain', shareAlike: false, attributionRequired: false } },
+  {
+    match: /^(cc0|cc[- ]?0 1\.0|creative commons zero)/i,
+    licence: { name: 'CC0 1.0', shareAlike: false, attributionRequired: false },
+  },
+  {
+    match: /^(public domain|pd|pd-old|pd-us|no known copyright restrictions|public domain mark)/i,
+    licence: { name: 'Public domain', shareAlike: false, attributionRequired: false },
+  },
   // Attribution, any version.
-  { match: /^cc[- ]?by(?![- ]?(nc|nd|sa))[- ]?\d?(\.\d)?$/i, licence: { name: 'CC BY', shareAlike: false, attributionRequired: true } },
+  {
+    match: /^cc[- ]?by(?![- ]?(nc|nd|sa))[- ]?\d?(\.\d)?$/i,
+    licence: { name: 'CC BY', shareAlike: false, attributionRequired: true },
+  },
   // Attribution-ShareAlike, any version.
-  { match: /^cc[- ]?by[- ]?sa[- ]?\d?(\.\d)?$/i, licence: { name: 'CC BY-SA', shareAlike: true, attributionRequired: true } },
+  {
+    match: /^cc[- ]?by[- ]?sa[- ]?\d?(\.\d)?$/i,
+    licence: { name: 'CC BY-SA', shareAlike: true, attributionRequired: true },
+  },
   // Platform terms. Named exactly; nothing looser matches.
-  { match: /^unsplash( licen[cs]e)?$/i, licence: { name: 'Unsplash License', shareAlike: false, attributionRequired: false, platform: true } },
-  { match: /^pexels( licen[cs]e)?$/i, licence: { name: 'Pexels License', shareAlike: false, attributionRequired: false, platform: true } },
-  { match: /^pixabay( content)?( licen[cs]e)?$/i, licence: { name: 'Pixabay Content License', shareAlike: false, attributionRequired: false, platform: true } },
+  {
+    match: /^unsplash( licen[cs]e)?$/i,
+    licence: {
+      name: 'Unsplash License',
+      shareAlike: false,
+      attributionRequired: false,
+      platform: true,
+    },
+  },
+  {
+    match: /^pexels( licen[cs]e)?$/i,
+    licence: {
+      name: 'Pexels License',
+      shareAlike: false,
+      attributionRequired: false,
+      platform: true,
+    },
+  },
+  {
+    match: /^pixabay( content)?( licen[cs]e)?$/i,
+    licence: {
+      name: 'Pixabay Content License',
+      shareAlike: false,
+      attributionRequired: false,
+      platform: true,
+    },
+  },
 ];
 
 /** Wordings that are refused before anything else is considered. */
-const NEVER = /\b(nc|noncommercial|non-commercial|nd|noderiv|no derivatives|fair use|educational use only|all rights reserved|rights[- ]managed|royalty[- ]free|free to use|unknown|unclear|editorial use)\b/i;
+const NEVER =
+  /\b(nc|noncommercial|non-commercial|nd|noderiv|no derivatives|fair use|educational use only|all rights reserved|rights[- ]managed|royalty[- ]free|free to use|unknown|unclear|editorial use)\b/i;
 
 export interface LicenceVerdict {
   ok: boolean;
@@ -89,7 +126,10 @@ export function readLicence(stated: string | undefined): LicenceVerdict {
     .replace(/\b(int(ernational)?|generic|unported|[a-z]{2})\b$/i, '')
     .trim();
   const version = cleaned.match(/\d(\.\d)?/)?.[0];
-  const family = cleaned.replace(/\d(\.\d)?/, '').replace(/\s+/g, ' ').trim();
+  const family = cleaned
+    .replace(/\d(\.\d)?/, '')
+    .replace(/\s+/g, ' ')
+    .trim();
 
   for (const { match, licence } of FREE) {
     if (match.test(cleaned) || match.test(family)) {

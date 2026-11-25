@@ -26,9 +26,15 @@ const rendered = body ? renderAbout(body, about?.sources ?? []) : null;
     <div class="wrap">
       <nav class="breadcrumb" aria-label="Breadcrumb">
         <ol>
-          <li><a href={`${base}/`}>Drinks</a></li>
-          <li><a href={`${base}/techniques/`}>Techniques</a></li>
-          <li><span aria-current="page">{String(technique['name'])}</span></li>
+          <li>
+            <a href={`${base}/`}>Drinks</a>
+          </li>
+          <li>
+            <a href={`${base}/techniques/`}>Techniques</a>
+          </li>
+          <li>
+            <span aria-current="page">{String(technique['name'])}</span>
+          </li>
         </ol>
       </nav>
       <div class="hero-grid hero-grid--text-only">

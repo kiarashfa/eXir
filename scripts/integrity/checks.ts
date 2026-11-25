@@ -251,11 +251,7 @@ const namingRefs: Check = {
   run({ site, report }) {
     const drinkSlugs = new Set(site.drinks.map((d) => d.slug));
 
-    const checkNames = (
-      names: unknown,
-      at: string,
-      formIds: Set<string> | null,
-    ): void => {
+    const checkNames = (names: unknown, at: string, formIds: Set<string> | null): void => {
       const parsed = S.names.safeParse(names);
       if (!parsed.success) {
         // Shape problems, including a missing note, are the schema's to report.
@@ -299,7 +295,8 @@ const idCollisions: Check = {
   description: 'Transclusion produces no colliding ids.',
   run({ site, report }) {
     for (const issue of site.issues) {
-      if (issue.kind !== 'id-collision' && issue.kind !== 'authored-id-contains-separator') continue;
+      if (issue.kind !== 'id-collision' && issue.kind !== 'authored-id-contains-separator')
+        continue;
       report.error('c8-id-collisions', issue.where, issue.message);
     }
     for (const v of site.versions) {
@@ -521,7 +518,11 @@ const familyRefs: Check = {
       }
       if (typeof from === 'string') {
         if (!familyOf.has(from)) {
-          report.error('c18-families', where(v), `derivedFrom "${from}" is not a drink on the site.`);
+          report.error(
+            'c18-families',
+            where(v),
+            `derivedFrom "${from}" is not a drink on the site.`,
+          );
         } else if (familyOf.get(from) !== fam) {
           // Descent is recorded within a family. A chain that leaves one is a
           // resemblance, and resemblance is an ordinary cross-link.
@@ -547,7 +548,11 @@ const originVocabulary: Check = {
       const tags = v.frontmatter['tags'] as { origin?: string[] } | undefined;
       for (const id of tags?.origin ?? []) {
         if (!known.has(id)) {
-          report.error('c31-origin-vocab', where(v), `origin "${id}" is not in src/data/taxonomy/origins.json.`);
+          report.error(
+            'c31-origin-vocab',
+            where(v),
+            `origin "${id}" is not in src/data/taxonomy/origins.json.`,
+          );
         }
       }
     }
@@ -720,9 +725,8 @@ const uncitedClaims: Check = {
       for (const para of drink.about.body.split(/\n\s*\n/)) {
         const text = para.trim();
         if (!text) continue;
-        const checkable = /\b(1[5-9]\d{2}|20\d{2})\b|\b\d{1,2}(?:st|nd|rd|th) century\b|\d+(?:\.\d+)?%/.exec(
-          text,
-        );
+        const checkable =
+          /\b(1[5-9]\d{2}|20\d{2})\b|\b\d{1,2}(?:st|nd|rd|th) century\b|\d+(?:\.\d+)?%/.exec(text);
         if (!checkable) continue;
         if (!/<Cite\b/.test(para)) {
           report.warn(
@@ -751,7 +755,8 @@ const compositionSanity: Check = {
 
 const balanceSanity: Check = {
   id: 'c27-balance-sanity',
-  description: 'The four balance bars are not all in one quartile because a sugar figure is missing.',
+  description:
+    'The four balance bars are not all in one quartile because a sugar figure is missing.',
   // Flat bars alone are not a finding: an ayran, a kefir or a peppermint tisane
   // IS low on all four, and warning on them taught everyone to read past the
   // check. What the check exists to catch is the missing figure, so it names
@@ -762,7 +767,10 @@ const balanceSanity: Check = {
       if (!quartile) continue;
       const unknown = v.lines
         // A line strained out (consumedFraction 0) reaches the glass as nothing.
-        .filter((l) => !l.line.garnish && l.line.consumedFraction !== 0 && l.form.sugarGPer100 === undefined)
+        .filter(
+          (l) =>
+            !l.line.garnish && l.line.consumedFraction !== 0 && l.form.sugarGPer100 === undefined,
+        )
         .map((l) => l.ingredient.id);
       if (unknown.length === 0) continue;
       report.warn(

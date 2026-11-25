@@ -60,9 +60,15 @@ const card = media?.renditions['card'];
     <div class="wrap">
       <nav class="breadcrumb" aria-label="Breadcrumb">
         <ol>
-          <li><a href={`${base}/`}>Drinks</a></li>
-          <li><a href={`${base}/glassware/`}>Glassware</a></li>
-          <li><span aria-current="page">{glass.name}</span></li>
+          <li>
+            <a href={`${base}/`}>Drinks</a>
+          </li>
+          <li>
+            <a href={`${base}/glassware/`}>Glassware</a>
+          </li>
+          <li>
+            <span aria-current="page">{glass.name}</span>
+          </li>
         </ol>
       </nav>
       <div class={card ? 'hero-grid hero-grid--square' : 'hero-grid hero-grid--text-only'}>
@@ -106,8 +112,8 @@ const card = media?.renditions['card'];
               ))}
             {iceNote && <p class="disclaimer">{iceNote}</p>}
             <p class="disclaimer">
-              Every drink below was checked against this figure at build time. A recipe that
-              does not fit its stated vessel fails the build rather than shipping.
+              Every drink below was checked against this figure at build time. A recipe that does
+              not fit its stated vessel fails the build rather than shipping.
             </p>
           </div>
         </div>

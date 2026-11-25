@@ -72,7 +72,10 @@ test('the inventory deduplicates and sorts, so storage diffs cleanly', () => {
 
 test('the starter set is the non-staple ingredients the most drinks name', () => {
   const entries = [
-    { ingredients: ['gin', 'campari', 'sweet-vermouth', 'granulated-sugar'], garnishes: ['orange'] },
+    {
+      ingredients: ['gin', 'campari', 'sweet-vermouth', 'granulated-sugar'],
+      garnishes: ['orange'],
+    },
     { ingredients: ['gin', 'campari', 'prosecco'], garnishes: [] },
     { ingredients: ['gin', 'lemon-juice'], garnishes: [] },
   ];
@@ -156,10 +159,16 @@ test('matchAll returns everything and the threshold is a display filter over it'
 
   const all = matchAll(entries, { owned: owned('gin', 'campari', 'cynar'), isStaple });
   assert.equal(all.length, 3, 'the set-cover needs the far-off drinks too');
-  assert.deepEqual(all.map((m) => m.entry.slug), ['have-all', 'close', 'hopeless']);
+  assert.deepEqual(
+    all.map((m) => m.entry.slug),
+    ['have-all', 'close', 'hopeless'],
+  );
 
   const shown = withinReach(all);
-  assert.deepEqual(shown.map((m) => m.entry.slug), ['have-all', 'close']);
+  assert.deepEqual(
+    shown.map((m) => m.entry.slug),
+    ['have-all', 'close'],
+  );
   assert.ok(shown[1]!.percent >= MATCH_THRESHOLD);
 });
 
@@ -169,7 +178,10 @@ test('an outright match outranks a substituted one at the same percentage', () =
     entry({ slug: 'outright', ingredients: ['bourbon', 'x'] }),
   ];
   const ranked = matchAll(entries, { owned: owned('bourbon', 'x'), isStaple });
-  assert.deepEqual(ranked.map((m) => m.entry.slug), ['outright', 'substituted']);
+  assert.deepEqual(
+    ranked.map((m) => m.entry.slug),
+    ['outright', 'substituted'],
+  );
 });
 
 // ---------------------------------------------------------------------------
@@ -177,9 +189,21 @@ test('an outright match outranks a substituted one at the same percentage', () =
 // ---------------------------------------------------------------------------
 
 const shelf = [
-  entry({ slug: 'negroni', ingredients: ['gin', 'campari', 'sweet-vermouth'], family: 'old-fashioned' }),
-  entry({ slug: 'americano', ingredients: ['campari', 'sweet-vermouth', 'soda'], family: 'highball' }),
-  entry({ slug: 'boulevardier', ingredients: ['bourbon', 'campari', 'sweet-vermouth'], family: 'old-fashioned' }),
+  entry({
+    slug: 'negroni',
+    ingredients: ['gin', 'campari', 'sweet-vermouth'],
+    family: 'old-fashioned',
+  }),
+  entry({
+    slug: 'americano',
+    ingredients: ['campari', 'sweet-vermouth', 'soda'],
+    family: 'highball',
+  }),
+  entry({
+    slug: 'boulevardier',
+    ingredients: ['bourbon', 'campari', 'sweet-vermouth'],
+    family: 'old-fashioned',
+  }),
   entry({ slug: 'martini', ingredients: ['gin', 'dry-vermouth'], family: 'martini' }),
 ];
 
