@@ -6,6 +6,7 @@
 import '../styles/global.css';
 import SiteHeader from '../components/SiteHeader.astro';
 import SiteFooter from '../components/SiteFooter.astro';
+import ConsentBar from '../components/ConsentBar.astro';
 
 interface Props {
   title: string;
@@ -22,9 +23,6 @@ const { title, description, noindex = false, current, ambient = true } = Astro.p
 
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
-
-/** Site analytics. The measurement ID is public by design, and this is the only place it is written. */
-const GA_ID = 'G-4LSS274FZ6';
 
 /*
  * The link-preview card, drawn by `npm run brand` from the site's own mark and
@@ -104,17 +102,6 @@ const themeColorSync = `(()=>{const m=document.querySelector('meta[name="theme-c
     </script>
     <meta name="theme-color" content={THEME_COLOR.dark} />
     <script is:inline set:html={themeColorSync} />
-    {import.meta.env.PROD && (
-      <>
-        <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`} />
-        {/* The path only: a query string or hash can carry what a reader shared, and it stays theirs. */}
-        <script
-          is:inline
-          set:html={`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config',${JSON.stringify(GA_ID)},{page_location:location.origin+location.pathname});`}
-        />
-      </>
-    )}
-
     <slot name="head" />
   </head>
   <body>
@@ -162,6 +149,8 @@ const themeColorSync = `(()=>{const m=document.querySelector('meta[name="theme-c
       </main>
       <SiteFooter />
     </div>
+
+    <ConsentBar />
 
     <script>
       import { initChrome } from '../lib/client/chrome.ts';

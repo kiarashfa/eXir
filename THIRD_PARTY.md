@@ -41,7 +41,7 @@ The Fontsource packages `@fontsource/bodoni-moda` and `@fontsource/archivo` are 
 | [FDA Daily Value on the Nutrition and Supplement Facts Labels](https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels) | reference amounts any share of a daily value is stated against | public domain (work of the United States federal government) |
 | [Directive 2007/45/EC](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32007L0045) and [27 CFR 5.203](https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-5/subpart-I/section-5.203) | standards of fill (700 ml in the EU, 750 ml in the US), the bottle sizes the party planner divides by | legislation and federal regulation |
 | Wikipedia and other web sources | cited on each drink, ingredient and technique page under its sources (228 distinct Wikipedia pages; 570 cited source links in all) | cited, not reproduced |
-| Google Analytics (loaded from `www.googletagmanager.com`) | page-view statistics in the published site only; the page address is sent without query string or fragment | Google's terms apply |
+| Google Analytics (loaded from `www.googletagmanager.com`) | page-view statistics in the published site only, and only after the visitor accepts analytics in the cookie bar; the page address is sent without query string or fragment | Google's terms apply |
 
 The site makes no other runtime call to a third party. Everything else it fetches comes from its own origin.
 
