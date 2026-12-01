@@ -21,7 +21,7 @@ Software that is delivered to visitors, either as script or as the generated sty
 | --- | --- | --- |
 | Bodoni Moda (display; variable, normal 400 to 700, italic 400 to 600; latin and latin-ext subsets) | SIL OFL 1.1 | Google Fonts, fetched once by `scripts/data/fonts.ts` and self-hosted in `src/assets/fonts/`. Copyright 2020 The Bodoni Moda Project Authors (https://github.com/indestructible-type/Bodoni) |
 | Archivo (body and interface; variable, 400 to 600; latin and latin-ext subsets) | SIL OFL 1.1 | Google Fonts, fetched once by `scripts/data/fonts.ts` and self-hosted in `src/assets/fonts/`. Copyright 2020 The Archivo Project Authors (https://github.com/Omnibus-Type/Archivo) |
-| IBM Plex Mono (measurements; 400, 500, 600; latin and latin-ext subsets) | SIL OFL 1.1 | Google Fonts, fetched once by `scripts/data/fonts.ts` and self-hosted in `src/assets/fonts/` |
+| IBM Plex Mono (measurements; 400, 500, 600; latin and latin-ext subsets) | SIL OFL 1.1 | Google Fonts, fetched once by `scripts/data/fonts.ts` and self-hosted in `src/assets/fonts/`. Copyright 2017 IBM Corp. All rights reserved. |
 
 The Fontsource packages `@fontsource/bodoni-moda` and `@fontsource/archivo` are used to draw the social preview card (`public/og-image.jpg`) at build time. Their license text is kept in `scripts/brand/fonts/FONT-LICENSES.txt`.
 
@@ -107,6 +107,7 @@ SOFTWARE.
 ```
 Bodoni Moda: Copyright 2020 The Bodoni Moda Project Authors (https://github.com/indestructible-type/Bodoni)
 Archivo: Copyright 2020 The Archivo Project Authors (https://github.com/Omnibus-Type/Archivo)
+IBM Plex Mono: Copyright 2017 IBM Corp. All rights reserved.
 
 -----------------------------------------------------------
 SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
