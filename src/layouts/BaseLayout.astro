@@ -22,6 +22,8 @@ interface Props {
 const { title, description, noindex = false, current, ambient = true } = Astro.props;
 
 const canonical = new URL(Astro.url.pathname, Astro.site);
+// The 404 is the one noindex page with no canonical: every other page carries exactly one.
+const isNotFound = /\/404(\.html)?\/?$/.test(Astro.url.pathname);
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 
 /*
@@ -48,7 +50,7 @@ const themeColorSync = `(()=>{const m=document.querySelector('meta[name="theme-c
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={description} />
-    <link rel="canonical" href={canonical.href} />
+    {!isNotFound && <link rel="canonical" href={canonical.href} />}
 
     {/*
       One SVG, served as the favicon and used again beside the wordmark, so the
@@ -60,7 +62,7 @@ const themeColorSync = `(()=>{const m=document.querySelector('meta[name="theme-c
     <link rel="icon" type="image/svg+xml" href={`${base}/favicon.svg`} />
     <link rel="apple-touch-icon" href={`${base}/apple-touch-icon.png`} />
     <link rel="manifest" href={`${base}/site.webmanifest`} />
-    {noindex && <meta name="robots" content="noindex, follow" />}
+    {noindex && <meta name="robots" content="noindex" />}
 
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="eXir" />
