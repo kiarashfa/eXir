@@ -46,3 +46,5 @@ image-review/
 # integrity checks still behave, so they belong to the build, not to scratch.
 !test-fixtures/
 !test-fixtures/**
+tests/e2e/.results/
+tests/e2e/.report/
