@@ -1,0 +1,46 @@
+{
+  "id": "ale",
+  "name": "Ale",
+  "kind": "ingredient",
+  "category": "beer",
+  "proprietary": false,
+  "pantryStaple": false,
+  "names": {
+    "notToBeConfusedWith": [
+      {
+        "name": "Beer",
+        "note": "The lager-strength generic record on this site; ale is a top-fermented style and is treated separately here."
+      }
+    ]
+  },
+  "generalSubstitutes": [],
+  "forms": [
+    {
+      "id": "pale",
+      "label": "Ale, regular strength",
+      "proseName": "ale",
+      "abvPercent": 5,
+      "densityGPerMl": 1.0043,
+      "densitySource": "measured",
+      "sugarGPer100": 0,
+      "nutritionPer100g": {
+        "kcal": 43,
+        "carbohydrateG": 3.55,
+        "sugarsG": 0,
+        "proteinG": 0.46,
+        "fatG": 0,
+        "fibreG": 0,
+        "sodiumMg": 4
+      },
+      "animalOrigin": "varies",
+      "animalOriginNote": "Many beers are fined with isinglass, made from fish swim bladders, for clarity; unfiltered and vegan-labelled beers are not, and the label is the only way to tell for a given bottle.",
+      "allergenTags": [
+        "gluten"
+      ],
+      "containsCaffeine": false,
+      "sourceDataset": "USDA FoodData Central (SR Legacy)",
+      "sourceId": "168746",
+      "sourceNote": "Alcoholic beverage, beer, regular, all. Public domain. USDA has no separate ale record, so the generic regular-beer figures stand in, as they do for the lager Form on the beer record; a darker or maltier ale would carry more residual sugar than this shows, which is a stated limitation. Density from the record's liquid portion. acidPercent left off for want of a source."
+    }
+  ]
+}

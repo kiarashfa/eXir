@@ -1,0 +1,96 @@
+---
+id: classic
+label: Classic
+name: Bicicletta
+subtitle: Campari and dry white wine over ice, topped with soda water and an orange wheel.
+defaultDrinks: 1
+method: built-over-ice
+dilutionClass: built-over-ice
+glasswareRef: highball
+iceStyle: cubed
+servedOverIce: true
+bitterness: medium
+batchable: none
+batchNote: >-
+  The wine and the soda are both added to order, since the soda is there for its
+  bubbles and the wine is kept cold, not diluted, until the glass is built.
+zeroProof: false
+family: highball
+familyRole: riff
+difficulty: Easy
+tags:
+  category: [cocktail]
+  origin: [italy]
+  method: [built-over-ice]
+  occasion: [aperitivo]
+names:
+  notToBeConfusedWith:
+    - name: Spritz Veneziano
+      note: Close in build, with the same Campari, white wine and soda water. The Spritz Veneziano uses less Campari and finishes with an olive, where the Bicicletta uses a larger measure and an orange wheel.
+ingredients:
+  - id: campari
+    ingredientRef: campari
+    formRef: standard
+    amount: 60
+    unit: ml
+  - id: wine
+    ingredientRef: white-wine
+    formRef: standard
+    amount: 60
+    unit: ml
+    addedAfterDilution: true
+  - id: soda
+    ingredientRef: water
+    formRef: soda
+    amount: 40
+    unit: ml
+    addedAfterDilution: true
+  - id: wheel
+    ingredientRef: orange
+    formRef: standard
+    amount: 30
+    unit: g
+    garnish: true
+    consumedFraction: 0
+    consumedFractionNote: >-
+      A wheel is set on the rim for its colour and aroma. It is bought whole and
+      cut, but not squeezed, so it is left out of the composition.
+steps:
+  - { id: fill, durationSec: 30, type: active, phase: make }
+  - { id: pour, durationSec: 20, type: active, phase: make }
+  - { id: top, durationSec: 20, type: active, phase: make }
+  - { id: stir, durationSec: 10, type: active, phase: make }
+  - { id: garnish, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: stir
+    text: >-
+      The drink is stirred gently, and only once through, after the soda has gone
+      in. Stirring is there to combine the Campari and wine with the soda, and a
+      longer or harder stir spends the bubbles the soda is added for.
+  - kind: pitfall
+    text: >-
+      Soda water poured in before the ice is in, or into a glass that is not
+      cold, loses its bubbles early. The glass is filled with ice first, and the
+      soda goes in only once the Campari and wine are sitting on it.
+---
+
+<Step id="fill">
+  Fill a highball glass with cubed ice.
+</Step>
+
+<Step id="pour">
+  Pour the <Qty ref="campari"/> over the ice, then add the <Qty ref="wine"/>.
+</Step>
+
+<Step id="top">
+  Top with the <Qty ref="soda"/>, poured down the side of the glass.
+</Step>
+
+<Step id="stir">
+  Stir gently for <Dur step="stir"/>, once through.
+</Step>
+
+<Step id="garnish">
+  Set the <Qty ref="wheel"/> on the rim.
+</Step>

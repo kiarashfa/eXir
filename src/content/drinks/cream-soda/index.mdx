@@ -1,0 +1,57 @@
+---
+id: classic
+label: Classic
+name: Cream Soda
+subtitle: A vanilla-flavoured soda, sweet and smooth, served very cold from the bottle.
+defaultDrinks: 1
+method: built
+dilutionClass: none
+glasswareRef: highball
+iceStyle: none
+servedOverIce: false
+bitterness: none
+batchable: none
+batchNote: >-
+  A bottled soda is poured at service, since the gas is lost within minutes of opening.
+zeroProof: true
+tags:
+  category: [soft-traditional, zero-proof]
+  origin: [united-states]
+  method: [built]
+difficulty: Easy
+names:
+  notToBeConfusedWith:
+    - name: Ice cream soda
+      note: Soda poured over ice cream with syrup, a fountain dessert, where cream soda is a bottled drink with no ice cream.
+    - name: Egg cream
+      note: A New York fountain drink of milk, seltzer and chocolate syrup, with no egg and no cream soda in it.
+ingredients:
+  - id: soda
+    ingredientRef: cream-soda
+    formRef: standard
+    amount: 250
+    unit: ml
+steps:
+  - { id: chill, durationSec: 1800, type: passive, phase: rest }
+  - { id: pour, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: pour
+    text: >-
+      Vanilla soda foams more than most, because the sugar and flavouring stabilise the bubbles.
+      Pouring the <Qty ref="soda"/> in two stages, letting the head settle between them, fills the
+      glass without overflow.
+  - kind: pitfall
+    text: >-
+      Served warm, cream soda turns cloying, because cold is what holds the sweetness back. The
+      bottle goes in the refrigerator, not over a glass of ice that will water it down.
+---
+
+<Step id="chill">
+  Chill the bottle for <Dur step="chill"/> until it is cold to the hand.
+</Step>
+
+<Step id="pour">
+  Tilt a highball glass and pour the <Qty ref="soda"/> in two stages over <Dur step="pour"/>,
+  letting the foam subside before the glass is filled.
+</Step>

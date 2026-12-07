@@ -1,0 +1,66 @@
+---
+id: classic
+label: Classic
+name: Yuja-cha
+subtitle: Korean yuzu preserve stirred into hot water, served in a mug as a caffeine-free winter tea.
+defaultDrinks: 1
+method: heated
+dilutionClass: none
+glasswareRef: mug
+iceStyle: none
+servedOverIce: false
+serveTempC: 70
+bitterness: low
+batchable: none
+batchNote: >-
+  The preserve is stirred into freshly heated water for each cup, so there is nothing to make
+  ahead.
+zeroProof: true
+tags:
+  category: [tea, hot-drink]
+  origin: [korea]
+  method: [heated]
+  occasion: [holiday]
+difficulty: Easy
+names:
+  alsoKnownAs:
+    - name: Yuja tea
+    - name: Citron tea
+      note: The common English name, though the fruit is yuja and not citron.
+  searchOnly: ["yuzu tea", "yujacha", "korean citron tea", "honey citron tea"]
+ingredients:
+  - id: preserve
+    ingredientRef: yuja-preserve
+    formRef: cheong
+    amount: 30
+    unit: g
+  - id: water
+    ingredientRef: water
+    formRef: standard
+    amount: 220
+    unit: ml
+steps:
+  - { id: heat, durationSec: 180, type: active, phase: prep }
+  - { id: stir, durationSec: 30, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: stir
+    text: >-
+      The water is taken off the boil before the <Qty ref="preserve"/> goes in, so the peel
+      keeps its fragrance and the honey in the preserve is not scorched. The thick syrup is
+      worked loose from the spoon against the side of the mug.
+  - kind: pitfall
+    text: >-
+      The preserve settles into a layer of syrup at the base with peel strands on top. Left
+      unstirred, the first sips are watery and the last are cloying.
+---
+
+<Step id="heat">
+  Heat the <Qty ref="water"/> until it steams and small bubbles rise, about <Dur step="heat"/>
+  in a kettle or pot. It should be hot, not at a full boil.
+</Step>
+
+<Step id="stir">
+  Spoon the <Qty ref="preserve"/> into a mug, pour the hot water over it and stir for
+  <Dur step="stir"/> until the syrup has dissolved and the peel strands drift freely.
+</Step>

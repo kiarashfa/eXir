@@ -1,0 +1,60 @@
+---
+id: classic
+label: Classic
+name: Italian Soda
+subtitle: A flavoured syrup stirred into soda water over ice, here with raspberry.
+defaultDrinks: 1
+method: built
+dilutionClass: built-over-ice
+glasswareRef: collins
+iceStyle: cubed
+servedOverIce: true
+bitterness: none
+batchable: partial
+batchNote: >-
+  The syrup can be kept ready, but the soda water is poured at the glass so it still carries
+  its bubbles when drunk.
+zeroProof: true
+tags:
+  category: [soft-traditional, zero-proof]
+  origin: [united-states]
+  method: [built]
+difficulty: Easy
+names:
+  notToBeConfusedWith:
+    - name: Italian cream soda
+      note: The same drink with cream or half and half poured on top, which turns it opaque and rich.
+ingredients:
+  - id: syrup
+    ingredientRef: raspberry-syrup
+    formRef: standard
+    amount: 30
+    unit: ml
+  - id: soda
+    ingredientRef: water
+    formRef: soda
+    amount: 150
+    unit: ml
+steps:
+  - { id: syrup, durationSec: 20, type: active, phase: make }
+  - { id: top, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: syrup
+    text: >-
+      The <Qty ref="syrup"/> goes into the glass first and the ice on top of it. Syrup is dense
+      and sinks, and pouring it over a full glass of ice leaves it in a band at the base.
+  - kind: pitfall
+    text: >-
+      Stirring hard after the soda is added knocks out the gas. One slow lift with a long spoon
+      mixes the syrup through without flattening the drink.
+---
+
+<Step id="syrup">
+  Pour the <Qty ref="syrup"/> into a collins glass, then fill the glass with cubed ice.
+</Step>
+
+<Step id="top">
+  Pour the <Qty ref="soda"/> slowly down the inside of the glass and lift the syrup through the
+  drink once with a long spoon, taking <Dur step="top"/> in all.
+</Step>

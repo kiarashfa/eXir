@@ -1,0 +1,49 @@
+{
+  "id": "brown-sugar",
+  "name": "Brown Sugar",
+  "kind": "ingredient",
+  "category": "sweetener",
+  "proprietary": false,
+  "pantryStaple": true,
+  "names": {
+    "notToBeConfusedWith": [
+      {
+        "name": "Demerara sugar",
+        "note": "A coarse, partly refined cane sugar; brown sugar is white sugar with molasses added back."
+      }
+    ]
+  },
+  "generalSubstitutes": [
+    {
+      "substitute": "demerara-sugar",
+      "note": "Close in sweetness and sugar content, with a drier crystal and a lighter molasses flavour."
+    }
+  ],
+  "forms": [
+    {
+      "id": "standard",
+      "label": "Brown sugar",
+      "proseName": "brown sugar",
+      "abvPercent": 0,
+      "densityGPerMl": 1.587,
+      "densitySource": "estimated",
+      "sugarGPer100": 97.02,
+      "nutritionPer100g": {
+        "kcal": 380,
+        "carbohydrateG": 98.09,
+        "sugarsG": 97.02,
+        "proteinG": 0.12,
+        "fatG": 0,
+        "saturatedFatG": 0,
+        "fibreG": 0,
+        "sodiumMg": 28
+      },
+      "animalOrigin": "none",
+      "allergenTags": [],
+      "containsCaffeine": false,
+      "sourceDataset": "USDA FoodData Central (SR Legacy)",
+      "sourceId": "168833",
+      "sourceNote": "Sugars, brown. Public domain. USDA reports no liquid density; the crystal density of sucrose is taken from the solid-sugar class in density-classes.json, as on the granulated sugar record, marked estimated, because the sugar dissolves into the drink and adds the volume of its crystal. A packed cup would be the wrong figure. acidPercent left off."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "cream-soda",
+  "name": "Cream soda",
+  "kind": "ingredient",
+  "category": "mixer",
+  "proprietary": false,
+  "pantryStaple": false,
+  "names": {
+    "notToBeConfusedWith": [
+      { "name": "Egg cream", "note": "A New York fountain drink of milk, seltzer and chocolate syrup, containing no egg and no cream soda." }
+    ]
+  },
+  "generalSubstitutes": [
+    { "substitute": "lemon-soda", "note": "A sweet clear soda without the vanilla note; the drink loses its character." }
+  ],
+  "forms": [
+    {
+      "id": "standard",
+      "label": "Bottled, vanilla-flavoured",
+      "proseName": "cream soda",
+      "abvPercent": 0,
+      "densityGPerMl": 1.0449,
+      "densitySource": "measured",
+      "sugarGPer100": 13.3,
+      "nutritionPer100g": {
+        "kcal": 51,
+        "carbohydrateG": 13.3,
+        "sugarsG": 13.3,
+        "proteinG": 0,
+        "fatG": 0,
+        "saturatedFatG": 0,
+        "fibreG": 0,
+        "sodiumMg": 12
+      },
+      "animalOrigin": "none",
+      "allergenTags": [],
+      "containsCaffeine": false,
+      "sourceDataset": "USDA FoodData Central (SR Legacy)",
+      "sourceId": "173199",
+      "sourceNote": "Carbonated beverage, cream soda. Public domain. Density is from the record's liquid fluid-ounce portion. Modern cream soda is a vanilla-flavoured soft drink with no dairy in it, so animalOrigin is none; a bottle sold as an ice cream soda or a cream soda with milk would differ and is not this record. Caffeine is stated as absent for the plain style; some brands add it and the label is the check. acidPercent is left off: USDA reports none and no other source was found."
+    }
+  ]
+}

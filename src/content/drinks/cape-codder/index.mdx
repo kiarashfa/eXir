@@ -1,0 +1,92 @@
+---
+id: classic
+label: Classic
+name: Cape Codder
+subtitle: Vodka and cranberry juice over ice, with lime and a wedge on the rim.
+defaultDrinks: 1
+method: built-over-ice
+dilutionClass: built-over-ice
+glasswareRef: collins
+iceStyle: cubed
+servedOverIce: true
+bitterness: low
+batchable: partial
+batchNote: >-
+  The vodka, the cranberry juice and the lime can be measured out and chilled
+  ahead, since none of them carbonates. The ice goes in to order, so each drink
+  is poured over fresh ice rather than over a jug that has been diluting in
+  the fridge.
+zeroProof: false
+family: highball
+familyRole: canonical
+difficulty: Easy
+tags:
+  category: [cocktail]
+  origin: [united-states]
+  method: [built-over-ice]
+  occasion: [party]
+names:
+  alsoKnownAs:
+    - name: Red Devil
+      note: The name the drink carried in its 1945 printed recipe, for the same vodka, cranberry juice and lime build.
+  notToBeConfusedWith:
+    - name: Sea Breeze
+      note: The same vodka and cranberry base with grapefruit juice added, which is a different drink on the same foundation.
+ingredients:
+  - id: vodka
+    ingredientRef: vodka
+    formRef: standard
+    amount: 45
+    unit: ml
+  - id: cranberry
+    ingredientRef: cranberry-juice
+    formRef: bottled
+    amount: 120
+    unit: ml
+  - id: lime
+    ingredientRef: lime-juice
+    formRef: fresh
+    amount: 10
+    unit: ml
+  - id: wedge
+    ingredientRef: lime
+    formRef: standard
+    amount: 8
+    unit: g
+    garnish: true
+    consumedFraction: 0
+    consumedFractionNote: >-
+      The wedge is set on the rim and not squeezed. The juice comes from the
+      lime line, so none of the wedge enters the drink and it is left out of
+      the composition.
+steps:
+  - { id: fill, durationSec: 30, type: active, phase: make }
+  - { id: pour, durationSec: 20, type: active, phase: make }
+  - { id: garnish, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: pour
+    text: >-
+      The lime goes in as juice, not only as a garnish: the earliest printed recipe
+      put fresh lime into the cranberry, and the juice is what sharpens it. The
+      glass is built over ice and not shaken, so the cranberry keeps its colour.
+  - kind: pitfall
+    text: >-
+      Bottled cranberry juice cocktail is sweetened, and pure cranberry juice
+      is very tart. The sweetened product is the one this page is written for;
+      swapping in the pure juice without changing the lime leaves a drink that
+      reads sour and thin.
+---
+
+<Step id="fill">
+  Fill a highball glass with cubed ice.
+</Step>
+
+<Step id="pour">
+  Pour in the <Qty ref="vodka"/>, then the <Qty ref="cranberry"/> and the
+  <Qty ref="lime"/>, over the ice.
+</Step>
+
+<Step id="garnish">
+  Set the <Qty ref="wedge"/> of lime on the rim.
+</Step>

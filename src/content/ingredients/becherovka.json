@@ -1,0 +1,28 @@
+{
+  "id": "becherovka",
+  "name": "Becherovka",
+  "kind": "ingredient",
+  "category": "herbal-liqueur",
+  "proprietary": true,
+  "producer": "Jan Becher (Karlsbader Becherbitter)",
+  "countryOfOrigin": "Czechia",
+  "pantryStaple": false,
+  "generalSubstitutes": [],
+  "forms": [
+    {
+      "id": "standard",
+      "label": "Standard",
+      "proseName": "Becherovka",
+      "abvPercent": 38,
+      "densityGPerMl": 1.09,
+      "densitySource": "estimated",
+      "animalOrigin": "varies",
+      "animalOriginNote": "The herb and spice recipe is a producer secret, described as more than twenty herbs and spices, and the full formula is not published, so no animal input can be ruled out from the sources.",
+      "allergenTags": [],
+      "containsCaffeine": false,
+      "sourceDataset": "Open Food Facts",
+      "sourceId": "8594405101049",
+      "sourceNote": "The Open Food Facts listing for Becherovka records 38% ABV. The strength is cross-checked against the Wikipedia article on Becherovka, which gives 38% ABV (76 proof). Neither source gives a sugar figure, so sugarGPer100 is omitted rather than estimated, and the sweetness of the liqueur is not shown. The density is taken from the sweetened-liqueur class because no measured density is on file and the product is a sweetened herbal liqueur; it is marked estimated. acidPercent is left off: no source."
+    }
+  ]
+}

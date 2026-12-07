@@ -1,0 +1,31 @@
+{
+  "id": "select-aperitivo",
+  "name": "Select",
+  "kind": "ingredient",
+  "category": "bitter-aperitivo",
+  "proprietary": true,
+  "producer": "Gruppo Montenegro",
+  "countryOfOrigin": "Italy",
+  "pantryStaple": false,
+  "names": {
+    "searchOnly": ["select aperitif", "select aperitivo", "select apéritif"]
+  },
+  "generalSubstitutes": [],
+  "forms": [
+    {
+      "id": "standard",
+      "label": "Standard",
+      "proseName": "Select",
+      "abvPercent": 17.5,
+      "densityGPerMl": 1.03,
+      "densitySource": "estimated",
+      "animalOrigin": "varies",
+      "animalOriginNote": "The producer describes a secret recipe of around thirty botanicals and does not publish its fining agents, so the bottling cannot be confirmed as free of animal finings.",
+      "allergenTags": [],
+      "containsCaffeine": false,
+      "sourceDataset": "Wikipedia (Select, apéritif)",
+      "sourceId": "Select (apéritif)",
+      "sourceNote": "The Wikipedia article on Select states 17.5% ABV and records production by Fratelli Pilla & C. in Venice in 1920, now made by Gruppo Montenegro to the original recipe. No sugar figure is published in the sources read, so sugarGPer100 is omitted; the bitter-sweet balance of the product is therefore not shown. The density is taken from the fortified-wine class near 16 to 18% ABV because no measured density is on file, and is marked estimated. acidPercent is left off: no source."
+    }
+  ]
+}

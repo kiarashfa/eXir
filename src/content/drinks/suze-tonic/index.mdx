@@ -1,0 +1,65 @@
+---
+id: classic
+label: Classic
+name: Suze Tonic
+subtitle: Suze over ice, topped with tonic water in a Collins glass.
+defaultDrinks: 1
+method: built-over-ice
+dilutionClass: built-over-ice
+glasswareRef: collins
+iceStyle: cubed
+servedOverIce: true
+bitterness: medium
+batchable: partial
+batchNote: >-
+  The Suze can be measured out ahead. The tonic is poured to order, since it is
+  the only fizz in the glass, and the Collins is built over fresh ice for each
+  drink.
+zeroProof: false
+family: highball
+familyRole: riff
+difficulty: Easy
+tags:
+  category: [cocktail]
+  origin: [france]
+  method: [built-over-ice]
+  occasion: [aperitivo]
+ingredients:
+  - id: suze
+    ingredientRef: suze
+    formRef: standard
+    amount: 45
+    unit: ml
+  - id: tonic
+    ingredientRef: tonic-water
+    formRef: standard
+    amount: 120
+    unit: ml
+steps:
+  - { id: fill, durationSec: 30, type: active, phase: make }
+  - { id: pour, durationSec: 15, type: active, phase: make }
+  - { id: top, durationSec: 20, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: top
+    text: >-
+      The drink is built and not stirred. The tonic is the drink's only source of
+      lift, and a stir spends the carbonation that the glass depends on.
+  - kind: pitfall
+    text: >-
+      Tonic water left open goes flat, and a flat tonic leaves a glass of Suze
+      that tastes of nothing but its own bitterness. The tonic is opened for each
+      drink and poured down the side of the glass.
+---
+
+<Step id="fill">
+  Fill a Collins glass with cubed ice.
+</Step>
+
+<Step id="pour">
+  Pour the <Qty ref="suze"/> over the ice.
+</Step>
+
+<Step id="top">
+  Top with the <Qty ref="tonic"/>, poured down the side of the glass.
+</Step>

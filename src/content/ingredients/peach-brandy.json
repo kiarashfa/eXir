@@ -1,0 +1,41 @@
+{
+  "id": "peach-brandy",
+  "name": "Peach Brandy",
+  "kind": "ingredient",
+  "category": "liqueur",
+  "proprietary": false,
+  "pantryStaple": false,
+  "names": {
+    "notToBeConfusedWith": [
+      {
+        "name": "Peach schnapps",
+        "note": "A lighter, sweeter, grain-spirit peach liqueur; the peach brandy of older punch recipes is a brandy-based product."
+      }
+    ],
+    "searchOnly": [
+      "peach liqueur"
+    ]
+  },
+  "generalSubstitutes": [
+    {
+      "substitute": "orange-liqueur",
+      "note": "Used in the club recipe as an alternative cordial; it loses the peach and makes the punch drier and more orange."
+    }
+  ],
+  "forms": [
+    {
+      "id": "standard",
+      "label": "Peach brandy liqueur",
+      "proseName": "peach brandy",
+      "abvPercent": 30,
+      "densityGPerMl": 1.09,
+      "densitySource": "estimated",
+      "animalOrigin": "none",
+      "allergenTags": [],
+      "containsCaffeine": false,
+      "sourceDataset": "Producer figure (Difford's Guide listing)",
+      "sourceId": "diffordsguide.com/beer-wine-spirits/3654/peach-jack",
+      "sourceNote": "Peach brandy is a loose category and USDA carries no record. The 30% strength is taken from one US producer's listed peach brandy liqueur, steeped in aged applejack, as a representative figure; bottlings vary and some are weaker. That listing states a residual sugar of nil, which is not credible as a generic for a sweetened liqueur and is not adopted, so no sugar or energy figure is stated and a drink using this record understates both. The density is the sweetened-liqueur class from density-classes.json, marked estimated. acidPercent left off."
+    }
+  ]
+}

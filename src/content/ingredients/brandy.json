@@ -1,0 +1,53 @@
+{
+  "id": "brandy",
+  "name": "Brandy",
+  "kind": "ingredient",
+  "category": "brandy",
+  "proprietary": false,
+  "pantryStaple": false,
+  "names": {
+    "notToBeConfusedWith": [
+      {
+        "name": "Cognac",
+        "note": "Brandy from the Cognac region of France under its own legal designation; this record is the general, undesignated category and Cognac is filed separately."
+      }
+    ],
+    "searchOnly": [
+      "grape brandy",
+      "VS brandy"
+    ]
+  },
+  "generalSubstitutes": [
+    {
+      "substitute": "cognac",
+      "note": "The designated French brandy; usually drier and more refined, and interchangeable by volume."
+    }
+  ],
+  "forms": [
+    {
+      "id": "standard",
+      "label": "Standard strength",
+      "proseName": "brandy",
+      "abvPercent": 40,
+      "densityGPerMl": 0.95,
+      "densitySource": "estimated",
+      "sugarGPer100": 0,
+      "nutritionPer100g": {
+        "kcal": 231,
+        "carbohydrateG": 0,
+        "sugarsG": 0,
+        "proteinG": 0,
+        "fatG": 0,
+        "saturatedFatG": 0,
+        "fibreG": 0,
+        "sodiumMg": 1
+      },
+      "animalOrigin": "none",
+      "allergenTags": [],
+      "containsCaffeine": false,
+      "sourceDataset": "USDA FoodData Central (Survey (FNDDS))",
+      "sourceId": "2710699",
+      "sourceNote": "USDA Survey (FNDDS) record for brandy: 231 kcal per 100 g, no carbohydrate, with 33.4 g alcohol per 100 g but no usable liquid density, so the strength is stated at the usual 40% bottling strength and not derived. Public domain. Density is the spirit-40 class from density-classes.json, marked estimated."
+    }
+  ]
+}

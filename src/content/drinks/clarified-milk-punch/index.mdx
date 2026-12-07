@@ -1,0 +1,115 @@
+---
+id: classic
+label: Franklin's recipe
+name: Clarified Milk Punch
+subtitle: Brandy, lemon and nutmeg punch curdled with hot milk and strained until clear, after Franklin.
+defaultDrinks: 22
+method: infused
+dilutionClass: none
+glasswareRef: punch-bowl
+iceStyle: none
+servedOverIce: false
+bitterness: low
+batchable: full
+zeroProof: false
+tags:
+  category: [punch-large-format]
+  origin: [british-isles]
+  method: [infused]
+  occasion: [holiday]
+difficulty: Hard
+names:
+  notToBeConfusedWith:
+    - name: New Orleans milk punch
+      note: A cold, rich brunch drink of milk, bourbon or brandy and vanilla, served at once and not clarified.
+ingredients:
+  - id: brandy
+    ingredientRef: brandy
+    formRef: standard
+    amount: 946
+    unit: ml
+  - id: peels
+    ingredientRef: lemon
+    formRef: standard
+    amount: 406
+    unit: g
+    consumedFraction: 0
+    consumedFractionNote: >-
+      Only the rinds are used, steeped in the brandy and strained out, so the fruit contributes
+      flavour and no measurable volume or sugar. The rest of the lemon is still bought.
+  - id: water
+    ingredientRef: water
+    formRef: standard
+    amount: 631
+    unit: ml
+  - id: nutmeg
+    ingredientRef: nutmeg
+    formRef: ground
+    amount: 3.3
+    unit: g
+  - id: lemon
+    ingredientRef: lemon-juice
+    formRef: fresh
+    amount: 315
+    unit: ml
+  - id: sugar
+    ingredientRef: granulated-sugar
+    formRef: standard
+    amount: 151
+    unit: g
+  - id: milk
+    ingredientRef: milk
+    formRef: whole
+    amount: 473
+    unit: ml
+    consumedFraction: 0.8
+    consumedFractionNote: >-
+      The curds hold back the casein and much of the fat, and the whey that runs through is most
+      of the milk's volume. The share that reaches the finished punch is an estimate, not a
+      measurement.
+steps:
+  - { id: steep, durationSec: 86400, type: passive, phase: rest }
+  - { id: mix, durationSec: 300, type: active, phase: make }
+  - { id: curdle, durationSec: 7200, type: passive, phase: rest }
+  - { id: strain, durationSec: 1800, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: curdle
+    text: >-
+      The acid of the <Qty ref="lemon"/> and the heat of the milk curdle the casein, and as the
+      curds settle they carry down the cloudiness, colour and rougher tannins from the lemon
+      peel and spirit. What drains through is clear, softer and, though made with milk, no
+      longer white.
+  - kind: pitfall
+    text: >-
+      Pouring through a cloth too soon passes the curds along and leaves the punch cloudy. It is
+      allowed to stand until the curds have formed and sunk, then strained again as the cloth
+      clogs, and the bag is not squeezed.
+makeAhead:
+  aheadInstructions: >-
+    The finished punch keeps sealed and refrigerated in bottles, and is described as a drink that
+    can be aged.
+  batchKeepDays: 90
+  batchStorage: sealed and refrigerated
+  freezable: false
+---
+
+<Step id="steep">
+  Peel the <Qty ref="peels"/> thinly and steep the rinds in the <Qty ref="brandy"/> for
+  <Dur step="steep"/>, covered. Strain out the rinds.
+</Step>
+
+<Step id="mix">
+  Add the <Qty ref="water"/>, the <Qty ref="lemon"/>, the <Qty ref="nutmeg"/> grated fresh and the
+  <Qty ref="sugar"/>, stirring for <Dur step="mix"/> until the sugar has dissolved.
+</Step>
+
+<Step id="curdle">
+  Bring the <Qty ref="milk"/> to a boil and pour it in hot. The mixture curdles at once, which is
+  intended. Leave it undisturbed for <Dur step="curdle"/>.
+</Step>
+
+<Step id="strain">
+  Strain through a jelly bag or tightly woven cloth, replacing it as it clogs, over
+  <Dur step="strain"/>, until the liquid runs clear, then bottle it.
+</Step>

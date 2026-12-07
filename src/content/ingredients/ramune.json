@@ -1,0 +1,43 @@
+{
+  "id": "ramune",
+  "name": "Ramune",
+  "kind": "ingredient",
+  "category": "mixer",
+  "proprietary": false,
+  "pantryStaple": false,
+  "names": {
+    "notToBeConfusedWith": [
+      { "name": "Lemon soda", "note": "Any fizzy lemon drink; ramune is the Japanese marble-stoppered soda, whose standard flavour is a sweet lemon-lime." }
+    ]
+  },
+  "generalSubstitutes": [
+    { "substitute": "lemon-soda", "note": "A comparable sweetened citrus soda without the marble bottle that makes ramune what it is." }
+  ],
+  "forms": [
+    {
+      "id": "original",
+      "label": "Original (lemon-lime)",
+      "proseName": "ramune",
+      "per100Basis": "ml",
+      "abvPercent": 0,
+      "densityGPerMl": 1.0,
+      "densitySource": "estimated",
+      "sugarGPer100": 9.5,
+      "nutritionPer100g": {
+        "kcal": 40,
+        "carbohydrateG": 10.5,
+        "sugarsG": 9.5,
+        "proteinG": 0,
+        "fatG": 0,
+        "saturatedFatG": 0,
+        "sodiumMg": 0
+      },
+      "animalOrigin": "none",
+      "allergenTags": [],
+      "containsCaffeine": false,
+      "sourceDataset": "Open Food Facts",
+      "sourceId": "4902494008004",
+      "sourceNote": "Hata Ramune Soda, 200 ml bottle (Open Food Facts, ODbL), whose listed ingredients are carbonated water, high fructose corn syrup and flavouring. Figures are per 100 ml. Cross-checked against three other Open Food Facts ramune records (Hata 9, Kimura 9.4, Hanabi 9.4 g sugar per 100 ml); the producer's own label was not loaded. Fibre was dropped because the record's 1 g is not credible for a clear soda. Density has no liquid measurement, so the water-like class stands in, marked estimated. acidPercent is left off: no source gives a titratable acidity."
+    }
+  ]
+}

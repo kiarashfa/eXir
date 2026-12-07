@@ -1,0 +1,58 @@
+{
+  "id": "cider",
+  "name": "Hard cider",
+  "kind": "ingredient",
+  "category": "cider",
+  "proprietary": false,
+  "pantryStaple": false,
+  "names": {
+    "alsoKnownAs": [
+      {
+        "name": "Cider",
+        "region": "United Kingdom",
+        "note": "The ordinary British and Irish word for the fermented drink."
+      }
+    ],
+    "notToBeConfusedWith": [
+      {
+        "name": "Apple cider",
+        "note": "In the United States and Canada, unfermented and non-alcoholic pressed apple juice; the apple record holds that one."
+      }
+    ],
+    "searchOnly": [
+      "hard apple cider",
+      "fermented cider"
+    ]
+  },
+  "generalSubstitutes": [],
+  "forms": [
+    {
+      "id": "dry",
+      "label": "Hard cider, dry to medium",
+      "proseName": "hard cider",
+      "abvPercent": 5.1,
+      "densityGPerMl": 1.0003,
+      "densitySource": "measured",
+      "sugarGPer100": 5.92,
+      "nutritionPer100g": {
+        "kcal": 56,
+        "carbohydrateG": 5.92,
+        "sugarsG": 5.92,
+        "proteinG": 0,
+        "fatG": 0,
+        "saturatedFatG": 0,
+        "fibreG": 0,
+        "sodiumMg": 4
+      },
+      "animalOrigin": "varies",
+      "animalOriginNote": "Some ciders are fined with gelatine or isinglass for clarity; the label or the maker is the only way to tell for a given bottle.",
+      "allergenTags": [
+        "sulphites"
+      ],
+      "containsCaffeine": false,
+      "sourceDataset": "USDA FoodData Central (SR Legacy)",
+      "sourceId": "174146",
+      "sourceNote": "Beverages, AMBER, hard cider. Public domain. The density is from the record's liquid fluid-ounce portion, and the 5.1% ABV is derived from its alcohol mass over that density. Strength and sweetness vary widely between ciders, and this record is one commercial type rather than an average. Sulphites are tagged because they are commonly added to cider, though not every bottle contains them. acidPercent is left off: USDA reports no titratable acidity and no other source was found."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "bison-grass-vodka",
+  "name": "Bison grass vodka",
+  "kind": "ingredient",
+  "category": "vodka",
+  "proprietary": true,
+  "producer": "Polmos Białystok (Maspex Group)",
+  "countryOfOrigin": "Poland",
+  "pantryStaple": false,
+  "names": {
+    "searchOnly": ["zubrowka", "zubrówka", "zubrovka", "bison grass vodka zubrowka"]
+  },
+  "generalSubstitutes": [
+    {
+      "substitute": "vodka",
+      "note": "A neutral spirit with no grass in it. A drink built on this bottle loses the bison grass note, which is the whole reason the bottle is used; the substitution changes the drink's character, not just its strength."
+    }
+  ],
+  "forms": [
+    {
+      "id": "standard",
+      "label": "Standard",
+      "proseName": "bison grass vodka",
+      "abvPercent": 37.5,
+      "densityGPerMl": 0.95,
+      "densitySource": "estimated",
+      "animalOrigin": "none",
+      "allergenTags": [],
+      "containsCaffeine": false,
+      "sourceDataset": "Open Food Facts",
+      "sourceId": "5900343010146",
+      "sourceNote": "Open Food Facts lists the Zubrówka bison grass vodka at 37.5% ABV, as do other listings for the Polish bottling. The Wikipedia article on Żubrówka gives 40% for the US bottling, which is stated as 80 US proof; a stronger bottle moves every figure this record touches, so the Polish figure is used and the US one is noted here. Sugar is omitted: no sugar figure is on the record, and the one listing with a sugar entry is not used. The density is taken from the spirit-near-40% class and marked estimated because no measured figure is on file. Bison grass (Hierochloe odorata) is the flavouring; the Wikipedia article notes that coumarin in the grass kept the bottling out of the US market before 2010. acidPercent is left off: no source."
+    }
+  ]
+}

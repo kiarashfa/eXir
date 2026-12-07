@@ -1,0 +1,110 @@
+---
+id: tom-and-jerry-batter
+name: Tom and Jerry Batter
+kind: preparation
+category: batter
+names:
+  searchOnly:
+    - tom and jerry mix
+    - egg batter
+purchasable: true
+purchaseNote: >-
+  Pre-made batter is sold in the weeks before Christmas in Wisconsin, Minnesota, the Dakotas
+  and Montana. It is a different recipe from the one here.
+yieldMl: 837
+shelfLife:
+  days: 1
+  storage: refrigerated and covered
+forms:
+  - id: standard
+    label: Whipped spiced egg batter
+    proseName: Tom and Jerry batter
+    per100Basis: ml
+    abvPercent: 0.18
+    densityGPerMl: 1.11
+    densitySource: estimated
+    sugarGPer100: 24.39
+    acidPercent: 0.0
+    nutritionPer100g:
+      kcal: 297.77
+      carbohydrateG: 25.79
+      sugarsG: 24.39
+      proteinG: 9.28
+      fatG: 17.73
+      saturatedFatG: 9.22
+      fibreG: 0.3
+      sodiumMg: 93.15
+    animalOrigin: egg
+    animalOriginNote: Made with eggs and butter, so it is egg and dairy.
+    allergenTags: [egg, dairy]
+    containsCaffeine: false
+    sourceDataset: Derived from the ingredient records
+    sourceNote: >-
+      Every per-100-ml figure is the lines' totals over the summed line volume (837 ml), and the
+      density falls out of the mass and volume. The figures describe the batter before it is
+      whipped: air is not modelled, so a measured spoonful of the real foam weighs much less
+      than the same volume here. The 0.18% strength is the alcohol of the vanilla extract
+      carried through the batch. The density is marked estimated because it is a derivation.
+ingredients:
+  - id: yolks
+    ingredientRef: egg
+    formRef: yolk
+    amount: 204
+    unit: ml
+  - id: sugar
+    ingredientRef: granulated-sugar
+    formRef: standard
+    amount: 200
+    unit: g
+  - id: butter
+    ingredientRef: butter
+    formRef: unsalted
+    amount: 113
+    unit: g
+  - id: whites
+    ingredientRef: egg
+    formRef: white
+    amount: 385.2
+    unit: ml
+  - id: allspice
+    ingredientRef: allspice
+    formRef: whole
+    amount: 2.1
+    unit: g
+  - id: cinnamon
+    ingredientRef: cinnamon
+    formRef: stick
+    amount: 2.6
+    unit: g
+  - id: cloves
+    ingredientRef: cloves
+    formRef: whole
+    amount: 2.1
+    unit: g
+  - id: vanilla
+    ingredientRef: vanilla
+    formRef: standard
+    amount: 4.2
+    unit: ml
+steps:
+  - { id: yolks, durationSec: 300, type: active, phase: prep }
+  - { id: whites, durationSec: 300, type: active, phase: make }
+  - { id: fold, durationSec: 180, type: active, phase: make }
+---
+
+<Step id="yolks">
+  Separate the eggs into two large bowls. Beat the <Qty ref="yolks"/> with the room-temperature
+  <Qty ref="butter"/> and the <Qty ref="sugar"/> for <Dur step="yolks"/>, until it is slightly
+  chunky.
+</Step>
+
+<Step id="whites">
+  With clean beaters, whip the <Qty ref="whites"/> to stiff peaks over <Dur step="whites"/>. Any
+  fat on the beaters or in the bowl will stop them rising.
+</Step>
+
+<Step id="fold">
+  Fold the whites into the yolk mixture until colour and texture are uniform, then stir in the
+  ground <Qty ref="allspice"/>, <Qty ref="cinnamon"/> and <Qty ref="cloves"/> and the
+  <Qty ref="vanilla"/>. Folding takes <Dur step="fold"/>. The batter is used the same day.
+</Step>

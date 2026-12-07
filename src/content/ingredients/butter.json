@@ -1,0 +1,46 @@
+{
+  "id": "butter",
+  "name": "Butter",
+  "kind": "ingredient",
+  "category": "dairy",
+  "proprietary": false,
+  "pantryStaple": false,
+  "names": {
+    "notToBeConfusedWith": [
+      {
+        "name": "Ghee",
+        "note": "Butter with the milk solids and water cooked out; not the same product and not interchangeable by weight."
+      }
+    ]
+  },
+  "generalSubstitutes": [],
+  "forms": [
+    {
+      "id": "unsalted",
+      "label": "Unsalted",
+      "proseName": "unsalted butter",
+      "abvPercent": 0,
+      "densityGPerMl": 0.9603,
+      "densitySource": "estimated",
+      "sugarGPer100": 0.06,
+      "nutritionPer100g": {
+        "kcal": 717,
+        "carbohydrateG": 0.06,
+        "sugarsG": 0.06,
+        "proteinG": 0.85,
+        "fatG": 81.11,
+        "saturatedFatG": 50.489,
+        "fibreG": 0,
+        "sodiumMg": 11
+      },
+      "animalOrigin": "dairy",
+      "allergenTags": [
+        "dairy"
+      ],
+      "containsCaffeine": false,
+      "sourceDataset": "USDA FoodData Central (SR Legacy)",
+      "sourceId": "173430",
+      "sourceNote": "Butter, without salt. Public domain. USDA's 0.9603 g/ml comes from a tablespoon portion of a soft solid, which is why it is marked estimated and not measured: it is plausible for butter but is not a liquid measure. Salted butter would add sodium that this record does not carry. acidPercent left off."
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+---
+id: classic
+label: Classic
+name: Hot Buttered Rum
+subtitle: Dark rum and hot black tea over a spiced butter, honey and ice cream batter, in a warmed mug.
+defaultDrinks: 1
+method: heated
+dilutionClass: none
+glasswareRef: mug
+iceStyle: none
+servedOverIce: false
+serveTempC: 70
+bitterness: low
+batchable: partial
+batchNote: >-
+  The batter batches and keeps for days; the tea and rum are added to the mug at service, since
+  the drink is meant to arrive hot with a cream layer of rum on top.
+zeroProof: false
+tags:
+  category: [cocktail, hot-drink]
+  origin: [united-states]
+  method: [heated]
+  occasion: [holiday]
+difficulty: Medium
+names:
+  notToBeConfusedWith:
+    - name: Hot toddy
+      note: Spirit, honey, lemon and hot water with no butter or spiced batter.
+    - name: Tom and Jerry
+      note: A related hot holiday drink built on a batter of whipped egg, with milk or water, rum and brandy.
+ingredients:
+  - id: batter
+    ingredientRef: hot-buttered-rum-batter
+    formRef: standard
+    amount: 15
+    unit: ml
+  - id: tea
+    ingredientRef: water
+    formRef: standard
+    amount: 118
+    unit: ml
+    portions:
+      - { id: tea-first, amount: 59 }
+      - { id: tea-top, amount: 59 }
+  - id: leaf
+    ingredientRef: black-tea
+    formRef: standard
+    amount: 2.4
+    unit: g
+    consumedFraction: 0
+    consumedFractionNote: >-
+      The leaf is steeped in the hot water and strained out before the tea is used; only the
+      brewed tea reaches the mug.
+  - id: rum
+    ingredientRef: dark-rum
+    formRef: standard
+    amount: 60
+    unit: ml
+    portions:
+      - { id: rum-first, amount: 30 }
+      - { id: rum-second, amount: 30 }
+  - id: star-anise
+    ingredientRef: star-anise
+    formRef: whole
+    amount: 0.5
+    unit: g
+    garnish: true
+    consumedFraction: 0
+    consumedFractionNote: A single whole pod floats on the surface and is not part of the composition.
+steps:
+  - { id: warm, durationSec: 90, type: active, phase: prep }
+  - { id: brew, durationSec: 180, type: passive, phase: rest }
+  - { id: build, durationSec: 40, type: active, phase: make }
+  - { id: top, durationSec: 20, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: top
+    text: >-
+      The second pour of tea goes in last and slowly, so the rum rises into a layer on the
+      surface and the drink arrives with its aroma first. The butter melts into the tea below.
+  - kind: pitfall
+    text: >-
+      Without a warmed mug the batter sets back into flecks of butter on the first sip. Rinsing
+      the mug with hot water first keeps the fat in suspension, so the drink is rich and not
+      greasy.
+makeAhead:
+  aheadInstructions: >-
+    Make the batter ahead and keep it refrigerated; build each mug fresh with hot tea.
+  batchKeepDays: 5
+  batchStorage: refrigerated and covered
+  freezable: true
+---
+
+<Step id="warm">
+  Fill a mug with hot water, let it stand for a minute or two, then pour it out.
+</Step>
+
+<Step id="brew">
+  Steep the <Qty ref="leaf"/> in the <Qty ref="tea"/>, freshly boiled, for
+  <Dur step="brew"/>, then strain and keep the tea hot.
+</Step>
+
+<Step id="build">
+  Spoon the <Qty ref="batter"/> into the warmed mug, pour over the first <Qty ref="tea-first"/>
+  and stir for <Dur step="build"/> until the batter has melted. Add the <Qty ref="rum-first"/>,
+  then the <Qty ref="rum-second"/>, which can be a second rum.
+</Step>
+
+<Step id="top">
+  Top with the remaining <Qty ref="tea-top"/>, poured slowly, and float the
+  <Qty ref="star-anise"/> on the surface. The finishing pour takes <Dur step="top"/>.
+</Step>

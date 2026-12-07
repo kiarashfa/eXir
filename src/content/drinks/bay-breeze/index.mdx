@@ -1,0 +1,93 @@
+---
+id: classic
+label: Classic
+name: Bay Breeze
+subtitle: Vodka, cranberry and pineapple juice over ice, with a lime wedge on the rim.
+defaultDrinks: 1
+method: built-over-ice
+dilutionClass: built-over-ice
+glasswareRef: collins
+iceStyle: cubed
+servedOverIce: true
+bitterness: low
+batchable: partial
+batchNote: >-
+  The vodka and the two juices can be mixed and chilled ahead, since none of
+  them carbonates. The ice is added to order, so the drink is poured over fresh
+  ice each time and never over a batch that has been sitting in its own melt.
+zeroProof: false
+family: highball
+familyRole: descendant
+derivedFrom: cape-codder
+difficulty: Easy
+tags:
+  category: [cocktail]
+  origin: [united-states]
+  method: [built-over-ice]
+  occasion: [party]
+names:
+  alsoKnownAs:
+    - name: Downeaster
+      note: Sometimes given as a second name for the same vodka, cranberry and pineapple build.
+  notToBeConfusedWith:
+    - name: Sea Breeze
+      note: The same vodka and cranberry base with grapefruit juice in place of the pineapple, which changes the drink's sharpness and colour.
+ingredients:
+  - id: vodka
+    ingredientRef: vodka
+    formRef: standard
+    amount: 40
+    unit: ml
+  - id: cranberry
+    ingredientRef: cranberry-juice
+    formRef: bottled
+    amount: 115
+    unit: ml
+  - id: pineapple
+    ingredientRef: pineapple-juice
+    formRef: fresh
+    amount: 30
+    unit: ml
+  - id: wedge
+    ingredientRef: lime
+    formRef: standard
+    amount: 8
+    unit: g
+    garnish: true
+    consumedFraction: 0
+    consumedFractionNote: >-
+      The wedge is set on the rim and not squeezed, so none of its juice enters
+      the drink. It is bought whole and left out of the composition.
+steps:
+  - { id: fill, durationSec: 30, type: active, phase: make }
+  - { id: pour, durationSec: 20, type: active, phase: make }
+  - { id: garnish, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: pour
+    text: >-
+      The drink is built over the ice and not shaken. Shaking would chill the
+      juices faster and pour a thinner, colder drink than the one the name
+      describes, and the cranberry and pineapple read best when they meet the
+      ice gradually.
+  - kind: pitfall
+    text: >-
+      Cranberry juice cocktail and pure cranberry juice are different products.
+      The bottled juice used here is sweetened, and a tart pure juice in its
+      place pulls the drink well away from the balance the recipe is written
+      for.
+---
+
+<Step id="fill">
+  Fill a highball glass with cubed ice.
+</Step>
+
+<Step id="pour">
+  Pour in the <Qty ref="vodka"/>, then the <Qty ref="cranberry"/> and the
+  <Qty ref="pineapple"/>, over the ice. Do not stir; the drink is left to
+  settle as it is poured.
+</Step>
+
+<Step id="garnish">
+  Set the <Qty ref="wedge"/> of lime on the rim, unsqueezed.
+</Step>

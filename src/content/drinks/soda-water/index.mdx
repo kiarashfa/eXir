@@ -1,0 +1,59 @@
+---
+id: classic
+label: Classic
+name: Soda Water
+subtitle: Plain carbonated water, served cold and poured gently so it keeps its fizz.
+defaultDrinks: 1
+method: built
+dilutionClass: none
+glasswareRef: highball
+iceStyle: none
+servedOverIce: false
+bitterness: none
+batchable: none
+batchNote: >-
+  Carbonation is lost within minutes of opening, so it is poured at service and never
+  held in a jug.
+zeroProof: true
+tags:
+  category: [soft-traditional, zero-proof]
+  origin: [british-isles]
+  method: [built]
+difficulty: Easy
+names:
+  notToBeConfusedWith:
+    - name: Sparkling mineral water
+      note: Naturally effervescent water whose mineral content comes from its source, where soda water has its minerals added.
+    - name: Tonic water
+      note: A sweetened, quinine-flavoured mixer, not plain carbonated water.
+  searchOnly: ["club soda", "seltzer", "carbonated water", "fizzy water"]
+ingredients:
+  - id: soda
+    ingredientRef: water
+    formRef: soda
+    amount: 200
+    unit: ml
+steps:
+  - { id: chill, durationSec: 1800, type: passive, phase: rest }
+  - { id: pour, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: pour
+    text: >-
+      Carbon dioxide leaves the water fastest where it is agitated, so the <Qty ref="soda"/>
+      goes down the inside wall of a tilted glass and not straight onto the base.
+  - kind: pitfall
+    text: >-
+      Warm soda water foams hard on pouring and goes flat in the glass. The bottle is chilled
+      before it is opened, and an opened bottle is not saved for later.
+---
+
+<Step id="chill">
+  Chill the bottle in the refrigerator for <Dur step="chill"/> before opening it. Cold water
+  holds dissolved carbon dioxide far better than warm.
+</Step>
+
+<Step id="pour">
+  Open the bottle and pour the <Qty ref="soda"/> in a slow stream down the side of a tilted
+  highball glass over <Dur step="pour"/>, straightening the glass as it fills.
+</Step>

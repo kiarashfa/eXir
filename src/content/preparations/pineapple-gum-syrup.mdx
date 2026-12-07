@@ -1,0 +1,97 @@
+---
+id: pineapple-gum-syrup
+name: Pineapple Gum Syrup
+kind: preparation
+category: syrup
+names:
+  searchOnly:
+    - pineapple gomme
+    - pineapple gomme syrup
+purchasable: true
+purchaseNote: >-
+  Pineapple gomme is sold by specialist syrup makers. Bottles vary in sugar, in gum content and
+  in how much real pineapple they carry, so a bought bottle will not match this preparation
+  exactly.
+yieldMl: 250
+shelfLife:
+  days: 7
+  storage: refrigerated and sealed
+forms:
+  - id: standard
+    label: Pineapple gum syrup
+    proseName: pineapple gum syrup
+    per100Basis: ml
+    abvPercent: 0
+    densityGPerMl: 1.3
+    densitySource: estimated
+    sugarGPer100: 81.02
+    acidPercent: 0.0
+    nutritionPer100g:
+      kcal: 315.6
+      carbohydrateG: 81.56
+      sugarsG: 81.02
+      proteinG: 0.06
+      fatG: 0.01
+      saturatedFatG: 0
+      fibreG: 0.17
+      sodiumMg: 1.86
+    animalOrigin: none
+    allergenTags: []
+    containsCaffeine: false
+    sourceDataset: Derived from the ingredient records
+    sourceNote: >-
+      Every per-100-ml figure is the lines' totals over the stated yield, derived from the
+      ingredient records. Gum arabic carries no figure and so adds none. The density is a
+      rich-syrup class value, marked estimated: summing line volumes would count neither the gum
+      nor the pineapple, which have no density, and would overstate it. The fraction of the
+      pineapple that reaches the syrup is a model, not a measurement, and no loaded source states
+      the pineapple's weight or the syrup's yield. The gum syrup proportions are halved from a
+      published homemade recipe, and the gum arabic mass is converted from that recipe's powder
+      cup by an estimate of its bulk weight.
+ingredients:
+  - id: water
+    ingredientRef: water
+    formRef: standard
+    amount: 118
+    unit: ml
+  - id: sugar
+    ingredientRef: granulated-sugar
+    formRef: standard
+    amount: 200
+    unit: g
+  - id: gum
+    ingredientRef: gum-arabic
+    formRef: powder
+    amount: 18
+    unit: g
+  - id: pineapple
+    ingredientRef: pineapple
+    formRef: standard
+    amount: 150
+    unit: g
+    consumedFraction: 0.2
+    consumedFractionNote: >-
+      Ripe pineapple cubes steep overnight in the syrup and are then lifted out and kept for
+      garnish. Only the sugar and juice they exchange with the syrup stays behind, and that
+      share is an assumption.
+steps:
+  - { id: paste, durationSec: 420, type: active, phase: prep }
+  - { id: dissolve, durationSec: 300, type: active, phase: make }
+  - { id: steep, durationSec: 43200, type: passive, phase: rest }
+---
+
+<Step id="paste">
+  Rub the <Qty ref="gum"/> with a little of the <Qty ref="water"/> into a paste with the back
+  of a spoon, then work in the rest of the water until the solution is thick and straw coloured.
+  This takes about <Dur step="paste"/>.
+</Step>
+
+<Step id="dissolve">
+  Warm the gum solution gently and stir in the <Qty ref="sugar"/> in two additions until it has
+  dissolved, taking <Dur step="dissolve"/>. The syrup must not approach a boil.
+</Step>
+
+<Step id="steep">
+  Let the syrup cool, add cubes cut from the <Qty ref="pineapple"/> and leave them covered for
+  <Dur step="steep"/>. Strain, keeping the cubes for garnish.
+</Step>

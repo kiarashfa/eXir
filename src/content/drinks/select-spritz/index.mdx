@@ -1,0 +1,96 @@
+---
+id: classic
+label: Classic
+name: Select Spritz
+subtitle: Select and Prosecco over ice, lengthened with soda water and finished with a green olive.
+defaultDrinks: 1
+method: built-over-ice
+dilutionClass: built-over-ice
+glasswareRef: collins
+iceStyle: cubed
+servedOverIce: true
+bitterness: medium
+batchable: none
+batchNote: >-
+  The Prosecco and soda are both poured to order for their bubbles. Batching
+  either one flattens the drink before it reaches the glass.
+zeroProof: false
+family: highball
+familyRole: riff
+difficulty: Easy
+tags:
+  category: [cocktail]
+  origin: [italy]
+  method: [built-over-ice]
+  occasion: [aperitivo]
+names:
+  notToBeConfusedWith:
+    - name: Spritz Veneziano
+      note: The older Venetian form with still white wine and a red bitter in place of Prosecco and Select; the two share a city and a garnish but not their wine or their bitter.
+ingredients:
+  - id: select
+    ingredientRef: select-aperitivo
+    formRef: standard
+    amount: 60
+    unit: ml
+  - id: prosecco
+    ingredientRef: prosecco
+    formRef: extra-dry
+    amount: 90
+    unit: ml
+    addedAfterDilution: true
+  - id: soda
+    ingredientRef: water
+    formRef: soda
+    amount: 30
+    unit: ml
+    addedAfterDilution: true
+  - id: olive
+    ingredientRef: olive
+    formRef: green-brined
+    amount: 8
+    unit: g
+    garnish: true
+    consumedFraction: 0
+    consumedFractionNote: >-
+      The olive is skewered on a pick and rests across the glass. It is not part
+      of the liquid, so it is left out of the composition.
+steps:
+  - { id: fill, durationSec: 30, type: active, phase: make }
+  - { id: pour, durationSec: 15, type: active, phase: make }
+  - { id: stir, durationSec: 10, type: active, phase: make }
+  - { id: top, durationSec: 20, type: active, phase: make }
+  - { id: garnish, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: stir
+    text: >-
+      The Select and Prosecco get no more than a handful of turns, since a longer
+      stir knocks the bead out of the wine before the soda goes on. The soda is
+      added last and is not stirred in.
+  - kind: pitfall
+    text: >-
+      Prosecco added after the soda loses its bead within seconds, and the drink
+      then tastes of bitter and sweet water with nothing lifting it. Select and
+      Prosecco go over the ice first, then the soda on top.
+---
+
+<Step id="fill">
+  Fill a highball glass with cubed ice.
+</Step>
+
+<Step id="pour">
+  Pour the <Qty ref="select"/> over the ice, then add the <Qty ref="prosecco"/>.
+</Step>
+
+<Step id="stir">
+  Stir the two for <Dur step="stir"/> and no longer.
+</Step>
+
+<Step id="top">
+  Top with the <Qty ref="soda"/>, poured down the side of the glass.
+</Step>
+
+<Step id="garnish">
+  Rest the <Qty ref="olive"/> on a pick across the top of the glass.
+</Step>

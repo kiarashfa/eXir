@@ -1,0 +1,28 @@
+{
+  "id": "cynar",
+  "name": "Cynar",
+  "kind": "ingredient",
+  "category": "bitter-aperitivo",
+  "proprietary": true,
+  "producer": "Davide Campari-Milano",
+  "countryOfOrigin": "Italy",
+  "pantryStaple": false,
+  "generalSubstitutes": [],
+  "forms": [
+    {
+      "id": "standard",
+      "label": "Standard",
+      "proseName": "Cynar",
+      "abvPercent": 16.5,
+      "densityGPerMl": 1.03,
+      "densitySource": "estimated",
+      "animalOrigin": "varies",
+      "animalOriginNote": "The producer does not publish its fining agents, and the botanical blend (thirteen plants, artichoke the only one named) is not published in full.",
+      "allergenTags": [],
+      "containsCaffeine": false,
+      "sourceDataset": "Open Food Facts",
+      "sourceId": "8002240001023",
+      "sourceNote": "Open Food Facts lists Cynar Ricetta Originale at 16.5% ABV; the figure is cross-checked against the Wikipedia article on Cynar, which states 16.5% alc./vol. (33 US proof) and describes the 13-botanical blend. No sugar figure is published by the producer or on file, so sugarGPer100 is omitted rather than estimated; the drink's sweetness is therefore not shown. The density is taken from the fortified-wine class (1.03 g/ml, near 16% ABV) because no measured density is on file, and is marked estimated. acidPercent is left off: no source. Cynar 70 (35% ABV) is a separate bottling and is not this record."
+    }
+  ]
+}

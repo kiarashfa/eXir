@@ -1,0 +1,26 @@
+{
+  "id": "limoncello",
+  "name": "Limoncello",
+  "kind": "ingredient",
+  "category": "liqueur",
+  "proprietary": false,
+  "pantryStaple": false,
+  "generalSubstitutes": [],
+  "forms": [
+    {
+      "id": "standard",
+      "label": "Standard",
+      "proseName": "limoncello",
+      "abvPercent": 30,
+      "densityGPerMl": 1.09,
+      "densitySource": "estimated",
+      "animalOrigin": "varies",
+      "animalOriginNote": "Limoncello is lemon peel steeped in spirit and sweetened with syrup; commercial bottlings differ in their clarifying steps, and producers do not all state whether animal-derived fining is used.",
+      "allergenTags": [],
+      "containsCaffeine": false,
+      "sourceDataset": "Open Food Facts",
+      "sourceId": "8001929117680",
+      "sourceNote": "A generic Italian limoncello as bottled by Sprint Distillery, recorded at 30% ABV on Open Food Facts. The Wikipedia article on limoncello gives a typical strength of about 30% (plus or minus 3). The origin of the style is disputed in the sources, and this record does not represent any one producer. Open Food Facts sugar figures for limoncello vary widely between listings (some are sweetened liqueurs and some are desserts), so no sugar is taken from them and sugarGPer100 is omitted. The density is taken from the sweetened-liqueur class and marked estimated. acidPercent is left off: no source."
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+---
+id: hot-buttered-rum-batter
+name: Hot Buttered Rum Batter
+kind: preparation
+category: batter
+names:
+  searchOnly:
+    - buttered rum batter
+    - hot buttered rum mix
+purchasable: false
+purchaseNote: >-
+  Boxed and jarred mixes exist but are different products, and none is the butter, honey and
+  ice cream batter described here.
+yieldMl: 470
+shelfLife:
+  days: 5
+  storage: refrigerated and covered
+forms:
+  - id: standard
+    label: Spiced butter batter
+    proseName: hot buttered rum batter
+    per100Basis: ml
+    abvPercent: 0
+    densityGPerMl: 1.31
+    densitySource: estimated
+    sugarGPer100: 62.24
+    acidPercent: 0.0
+    nutritionPer100g:
+      kcal: 624.23
+      carbohydrateG: 68.8
+      sugarsG: 62.24
+      proteinG: 1.28
+      fatG: 41.27
+      saturatedFatG: 25.58
+      fibreG: 3.08
+      sodiumMg: 529.44
+    animalOrigin: dairy
+    animalOriginNote: Made with butter, ice cream and honey, so it is dairy and also contains honey.
+    allergenTags: [dairy]
+    containsCaffeine: false
+    sourceDataset: Derived from the ingredient records
+    sourceNote: >-
+      Every figure is derived from the ingredient records the recipe names: mass and volume are
+      summed over the lines, the density falls out of the two (1.31 g/ml), and each per-100-ml
+      figure is the lines' totals over that volume. Volume adds only where a line carries a
+      density, so the spices, which carry none, add no volume. The density is marked estimated
+      because it is a derivation, not a measurement.
+ingredients:
+  - id: butter
+    ingredientRef: butter
+    formRef: unsalted
+    amount: 226
+    unit: g
+  - id: sugar
+    ingredientRef: brown-sugar
+    formRef: standard
+    amount: 220
+    unit: g
+  - id: honey
+    ingredientRef: honey
+    formRef: standard
+    amount: 85
+    unit: g
+  - id: ice-cream
+    ingredientRef: ice-cream
+    formRef: vanilla
+    amount: 33
+    unit: g
+  - id: cinnamon
+    ingredientRef: cinnamon
+    formRef: stick
+    amount: 11.7
+    unit: g
+  - id: nutmeg
+    ingredientRef: nutmeg
+    formRef: ground
+    amount: 10.4
+    unit: g
+  - id: cloves
+    ingredientRef: cloves
+    formRef: whole
+    amount: 9.5
+    unit: g
+  - id: allspice
+    ingredientRef: allspice
+    formRef: whole
+    amount: 9
+    unit: g
+  - id: cayenne
+    ingredientRef: cayenne-pepper
+    formRef: ground
+    amount: 1.8
+    unit: g
+  - id: salt
+    ingredientRef: salt
+    formRef: standard
+    amount: 6
+    unit: g
+steps:
+  - { id: soften, durationSec: 1800, type: passive, phase: rest }
+  - { id: beat, durationSec: 240, type: active, phase: make }
+  - { id: chill, durationSec: 3600, type: passive, phase: rest }
+---
+
+<Step id="soften">
+  Leave the <Qty ref="butter"/> at room temperature until it gives easily under a finger.
+  Butter that is still cold will not take up the sugar.
+</Step>
+
+<Step id="beat">
+  Beat the softened butter with the <Qty ref="sugar"/>, the <Qty ref="honey"/> and the
+  <Qty ref="ice-cream"/> in a mixer until smooth, then add the ground <Qty ref="cinnamon"/>,
+  <Qty ref="nutmeg"/>, <Qty ref="cloves"/> and <Qty ref="allspice"/> with the <Qty ref="cayenne"/>
+  and the <Qty ref="salt"/>. Beating takes <Dur step="beat"/>, until no streaks of butter remain.
+</Step>
+
+<Step id="chill">
+  Pack into a covered tub and chill for <Dur step="chill"/> until it is firm enough to scoop by
+  the spoonful.
+</Step>

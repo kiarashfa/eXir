@@ -1,0 +1,98 @@
+---
+id: classic
+label: Classic
+name: Mexican Mule
+subtitle: Blanco tequila, lime and ginger beer in a copper mug, built over ice.
+defaultDrinks: 1
+method: built-over-ice
+dilutionClass: built-over-ice
+glasswareRef: mule-mug
+iceStyle: cubed
+servedOverIce: true
+bitterness: none
+batchable: partial
+batchNote: >-
+  The tequila and the lime can be measured out ahead, though lime juice is
+  best squeezed on the day. The ginger beer is poured to order so it keeps its
+  carbonation, and the mug is filled with ice for each drink.
+zeroProof: false
+family: highball
+familyRole: descendant
+derivedFrom: moscow-mule
+difficulty: Easy
+tags:
+  category: [cocktail]
+  origin: [united-states]
+  method: [built-over-ice]
+  occasion: [party]
+names:
+  notToBeConfusedWith:
+    - name: Paloma
+      note: Also made with tequila and a long mixer, but the Paloma is built with grapefruit soda rather than ginger beer, so it is a different drink.
+ingredients:
+  - id: tequila
+    ingredientRef: tequila
+    formRef: blanco
+    amount: 60
+    unit: ml
+  - id: lime
+    ingredientRef: lime-juice
+    formRef: fresh
+    amount: 15
+    unit: ml
+  - id: ginger-beer
+    ingredientRef: ginger-beer
+    formRef: standard
+    amount: 90
+    unit: ml
+  - id: wheel
+    ingredientRef: lime
+    formRef: standard
+    amount: 8
+    unit: g
+    garnish: true
+    consumedFraction: 0
+    consumedFractionNote: >-
+      A wheel is dropped in for its look and aroma. It is bought and cut but
+      not squeezed, so it stays out of the composition.
+steps:
+  - { id: fill, durationSec: 30, type: active, phase: make }
+  - { id: pour, durationSec: 20, type: active, phase: make }
+  - { id: top, durationSec: 15, type: active, phase: make }
+  - { id: stir, durationSec: 25, type: active, phase: make }
+  - { id: garnish, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: stir
+    text: >-
+      The tequila and lime are combined with the ginger beer by a slow stir. A
+      mule is built in its mug and is never shaken, because a shake would
+      drive the carbonation out of the ginger beer before the drink is poured.
+  - kind: pitfall
+    text: >-
+      Lime juice squeezed ahead of time goes dull and bitter within a short
+      while. The lime is squeezed for each drink, and the juice is not kept in
+      a jug alongside the tequila.
+---
+
+<Step id="fill">
+  Fill a copper mug with cubed ice.
+</Step>
+
+<Step id="pour">
+  Pour in the <Qty ref="tequila"/> and the <Qty ref="lime"/> over the ice.
+</Step>
+
+<Step id="top">
+  Top with the <Qty ref="ginger-beer"/>, poured gently down the side of the mug
+  and not straight onto the ice.
+</Step>
+
+<Step id="stir">
+  Stir slowly for <Dur step="stir"/>, to bring the tequila and lime into the
+  ginger beer.
+</Step>
+
+<Step id="garnish">
+  Drop in the <Qty ref="wheel"/> of lime.
+</Step>

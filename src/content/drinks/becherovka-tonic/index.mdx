@@ -1,0 +1,76 @@
+---
+id: classic
+label: Classic
+name: Beton
+subtitle: Becherovka and tonic water over ice in a Collins glass, with a lemon wedge.
+defaultDrinks: 1
+method: built-over-ice
+dilutionClass: built-over-ice
+glasswareRef: collins
+iceStyle: cubed
+servedOverIce: true
+bitterness: medium
+batchable: partial
+batchNote: >-
+  The Becherovka can be measured out ahead. The tonic is poured to order so its
+  carbonation reaches the glass, and the Collins is filled with ice for each
+  drink rather than from a batch.
+zeroProof: false
+family: highball
+familyRole: riff
+difficulty: Easy
+tags:
+  category: [cocktail]
+  origin: [central-eastern-europe]
+  method: [built-over-ice]
+  occasion: [party]
+ingredients:
+  - id: becherovka
+    ingredientRef: becherovka
+    formRef: standard
+    amount: 50
+    unit: ml
+  - id: tonic
+    ingredientRef: tonic-water
+    formRef: standard
+    amount: 105
+    unit: ml
+  - id: wedge
+    ingredientRef: lemon
+    formRef: standard
+    amount: 10
+    unit: g
+    garnish: true
+    consumedFraction: 0
+    consumedFractionNote: >-
+      A wedge is set on the rim for its aroma and is not squeezed. It is bought
+      whole and left out of the composition.
+steps:
+  - { id: pour, durationSec: 20, type: active, phase: make }
+  - { id: fill, durationSec: 30, type: active, phase: make }
+  - { id: garnish, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: fill
+    text: >-
+      The Becherovka and tonic go into the glass first, and the ice is added last.
+      The glass is chilled beforehand, as the recipe source directs, so the drink
+      starts cold before the ice is in.
+  - kind: pitfall
+    text: >-
+      The sources give both lemon and lime as the garnish, and the choice changes
+      only the wedge. The page follows the recipe source in using lemon.
+---
+
+<Step id="pour">
+  Pour the <Qty ref="becherovka"/> and the <Qty ref="tonic"/> into a chilled
+  Collins glass.
+</Step>
+
+<Step id="fill">
+  Fill the glass with cubed ice.
+</Step>
+
+<Step id="garnish">
+  Set the <Qty ref="wedge"/> of lemon on the rim.
+</Step>

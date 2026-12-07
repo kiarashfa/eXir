@@ -1,0 +1,47 @@
+{
+  "id": "ground-ginger",
+  "name": "Ground Ginger",
+  "kind": "ingredient",
+  "category": "spice",
+  "proprietary": false,
+  "pantryStaple": false,
+  "names": {
+    "notToBeConfusedWith": [
+      {
+        "name": "Fresh ginger",
+        "note": "The raw root, a separate record; ground ginger is dried and milled, hotter and less fresh in flavour."
+      }
+    ]
+  },
+  "generalSubstitutes": [
+    {
+      "substitute": "ginger",
+      "note": "Fresh root is brighter and wetter; use more of it by mass and expect a different, sharper flavour."
+    }
+  ],
+  "forms": [
+    {
+      "id": "ground",
+      "label": "Ground",
+      "proseName": "ground ginger",
+      "abvPercent": 0,
+      "sugarGPer100": 3.39,
+      "nutritionPer100g": {
+        "kcal": 335,
+        "carbohydrateG": 71.62,
+        "sugarsG": 3.39,
+        "proteinG": 8.98,
+        "fatG": 4.24,
+        "saturatedFatG": 2.599,
+        "fibreG": 14.1,
+        "sodiumMg": 27
+      },
+      "animalOrigin": "none",
+      "allergenTags": [],
+      "containsCaffeine": false,
+      "sourceDataset": "USDA FoodData Central (SR Legacy)",
+      "sourceId": "170926",
+      "sourceNote": "Spices, ginger, ground. Public domain. The record's only density is a tablespoon packing figure of 0.352 g/ml, rejected because a measure of powder is mostly air. It is left off: a spice used in a pinch and infused adds no volume worth modelling. acidPercent left off."
+    }
+  ]
+}

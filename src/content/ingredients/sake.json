@@ -1,0 +1,27 @@
+{
+  "id": "sake",
+  "name": "Sake",
+  "kind": "ingredient",
+  "category": "sake",
+  "proprietary": false,
+  "pantryStaple": false,
+  "generalSubstitutes": [],
+  "forms": [
+    {
+      "id": "standard",
+      "label": "Standard",
+      "proseName": "sake",
+      "abvPercent": 15,
+      "densityGPerMl": 0.984,
+      "densitySource": "measured",
+      "sugarGPer100": 0,
+      "animalOrigin": "varies",
+      "animalOriginNote": "Rice wine clarified after pressing. Brewers differ in their clarifying agents; some use activated carbon and some may use animal-derived finings, and bottles do not always say which.",
+      "allergenTags": [],
+      "containsCaffeine": false,
+      "sourceDataset": "USDA FoodData Central (SR Legacy)",
+      "sourceId": "167723",
+      "sourceNote": "USDA record 167723, Alcoholic beverage, rice (sake). Density 0.984 g/ml is the record's measured liquid density, and the sugar figure of 0 is the record's own. The record's alcohol content (16.1 g per 100 g) converts to 20.1% ABV, which is the strength of undiluted sake. Wikipedia gives a typical range of 15 to 22% ABV and notes that undiluted sake runs 18 to 20% and that bottling dilution usually lowers the strength. abvPercent is set to 15, the bottom of that range, rather than the USDA conversion, because a bottled product is what this record describes; a stronger bottle moves every figure it touches. The USDA carbohydrate figure (5 g per 100 g) is not used as sugar. acidPercent is left off: USDA does not report it. Sulphite status is not checked for this record and allergenTags is left empty for that reason."
+    }
+  ]
+}

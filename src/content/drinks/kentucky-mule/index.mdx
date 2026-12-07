@@ -1,0 +1,99 @@
+---
+id: classic
+label: Classic
+name: Kentucky Mule
+subtitle: Bourbon, lime and ginger beer in a copper mug, built over ice.
+defaultDrinks: 1
+method: built-over-ice
+dilutionClass: built-over-ice
+glasswareRef: mule-mug
+iceStyle: cubed
+servedOverIce: true
+bitterness: none
+batchable: partial
+batchNote: >-
+  The bourbon and the lime can be measured out ahead. The ginger beer is poured
+  to order so it keeps its carbonation, and the copper mug is filled with ice
+  for each drink rather than being prepared in advance.
+zeroProof: false
+family: highball
+familyRole: descendant
+derivedFrom: moscow-mule
+difficulty: Easy
+tags:
+  category: [cocktail]
+  origin: [united-states]
+  method: [built-over-ice]
+  occasion: [party]
+names:
+  notToBeConfusedWith:
+    - name: Moscow Mule
+      note: The same build with vodka in place of bourbon; the base spirit changes the drink's whole character, so the two are not interchangeable.
+ingredients:
+  - id: bourbon
+    ingredientRef: bourbon
+    formRef: standard
+    amount: 60
+    unit: ml
+  - id: lime
+    ingredientRef: lime-juice
+    formRef: fresh
+    amount: 15
+    unit: ml
+  - id: ginger-beer
+    ingredientRef: ginger-beer
+    formRef: standard
+    amount: 90
+    unit: ml
+  - id: wheel
+    ingredientRef: lime
+    formRef: standard
+    amount: 8
+    unit: g
+    garnish: true
+    consumedFraction: 0
+    consumedFractionNote: >-
+      A wheel is dropped in for its look and aroma. It is bought and cut but
+      not squeezed, so it stays out of the composition.
+steps:
+  - { id: fill, durationSec: 30, type: active, phase: make }
+  - { id: pour, durationSec: 20, type: active, phase: make }
+  - { id: top, durationSec: 15, type: active, phase: make }
+  - { id: stir, durationSec: 25, type: active, phase: make }
+  - { id: garnish, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: stir
+    text: >-
+      The bourbon and lime are combined with the ginger beer by a slow stir, and
+      nothing more. A mule is a long drink built over ice, and a fast stir
+      spends the carbonation the drink depends on.
+  - kind: pitfall
+    text: >-
+      Ginger beer poured hard onto the ice loses most of its fizz at once, and
+      the copper mug then holds a flat, sweet drink that the bourbon cannot lift.
+      The mug should be filled with ice first and the ginger beer should run in
+      slowly.
+---
+
+<Step id="fill">
+  Fill a copper mug with cubed ice.
+</Step>
+
+<Step id="pour">
+  Pour in the <Qty ref="bourbon"/> and the <Qty ref="lime"/> over the ice.
+</Step>
+
+<Step id="top">
+  Top with the <Qty ref="ginger-beer"/>, poured gently down the side of the mug
+  and not straight onto the ice.
+</Step>
+
+<Step id="stir">
+  Stir slowly for <Dur step="stir"/>, to bring the bourbon and lime into the
+  ginger beer.
+</Step>
+
+<Step id="garnish">
+  Drop in the <Qty ref="wheel"/> of lime.
+</Step>

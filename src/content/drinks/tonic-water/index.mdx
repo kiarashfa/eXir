@@ -1,0 +1,58 @@
+---
+id: classic
+label: Classic
+name: Tonic Water
+subtitle: A chilled, lightly sweet and bitter quinine soda, drunk on its own.
+defaultDrinks: 1
+method: built
+dilutionClass: none
+glasswareRef: highball
+iceStyle: none
+servedOverIce: false
+bitterness: medium
+batchable: none
+batchNote: >-
+  A carbonated drink cannot be poured ahead without going flat.
+zeroProof: true
+tags:
+  category: [soft-traditional, zero-proof]
+  origin: [british-isles]
+  method: [built]
+difficulty: Easy
+names:
+  notToBeConfusedWith:
+    - name: Gin and tonic
+      note: The cocktail that uses tonic water as its mixer; this page is the bottled drink alone.
+    - name: Soda water
+      note: Plain carbonated water with no sweetener or quinine.
+  searchOnly: ["indian tonic", "quinine water"]
+ingredients:
+  - id: tonic
+    ingredientRef: tonic-water
+    formRef: standard
+    amount: 200
+    unit: ml
+steps:
+  - { id: chill, durationSec: 1800, type: passive, phase: rest }
+  - { id: pour, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: pour
+    text: >-
+      Tonic holds sugar as well as gas, so it foams more readily than soda water when poured
+      into a dry glass. Pouring it against the wall of a tilted glass keeps the head small.
+  - kind: pitfall
+    text: >-
+      Quinine is the bitter part and it does not fade, but the sweetness and the fizz both do.
+      Tonic left open for a day tastes sharply bitter and flat, with nothing left to balance it.
+---
+
+<Step id="chill">
+  Chill the bottle for <Dur step="chill"/>. A cold bottle opens quietly and loses less gas on
+  the pour.
+</Step>
+
+<Step id="pour">
+  Tilt a highball glass and pour the <Qty ref="tonic"/> down its side in a slow stream over
+  <Dur step="pour"/>, straightening the glass as it fills. Drink it while it is still lively.
+</Step>

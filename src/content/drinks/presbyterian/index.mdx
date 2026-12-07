@@ -1,0 +1,96 @@
+---
+id: classic
+label: Classic
+name: Presbyterian
+subtitle: Blended Scotch and soda water, topped with ginger ale over ice.
+defaultDrinks: 1
+method: built-over-ice
+dilutionClass: built-over-ice
+glasswareRef: collins
+iceStyle: cubed
+servedOverIce: true
+bitterness: low
+batchable: partial
+batchNote: >-
+  The Scotch and the soda water can be measured out ahead, but the soda water
+  loses its carbonation in a jug and the ginger ale is poured on top to order,
+  so the fizz is kept in the glass rather than in a batch.
+zeroProof: false
+family: highball
+difficulty: Easy
+tags:
+  category: [cocktail]
+  origin: [british-isles]
+  method: [built-over-ice]
+  occasion: [aperitivo]
+names:
+  notToBeConfusedWith:
+    - name: Scotch and soda
+      note: The same spirit with soda water alone; the Presbyterian adds ginger ale, which makes it sweeter and gives it a spiced finish.
+ingredients:
+  - id: scotch
+    ingredientRef: scotch
+    formRef: blended
+    amount: 45
+    unit: ml
+  - id: soda
+    ingredientRef: water
+    formRef: soda
+    amount: 45
+    unit: ml
+  - id: ginger-ale
+    ingredientRef: ginger-ale
+    formRef: bottled
+    amount: 90
+    unit: ml
+  - id: wheel
+    ingredientRef: lemon
+    formRef: standard
+    amount: 10
+    unit: g
+    garnish: true
+    consumedFraction: 0
+    consumedFractionNote: >-
+      A slice is set on the rim for its look and is not squeezed. The fruit is
+      bought whole, and the slice is left out of the composition.
+steps:
+  - { id: fill, durationSec: 30, type: active, phase: make }
+  - { id: pour, durationSec: 20, type: active, phase: make }
+  - { id: top, durationSec: 15, type: active, phase: make }
+  - { id: stir, durationSec: 25, type: active, phase: make }
+  - { id: garnish, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: stir
+    text: >-
+      The drink is stirred only lightly, after the ginger ale has gone in.
+      Stirring it hard drives out the carbonation that gives the drink its
+      lift, so the bar spoon moves through the glass without churning it.
+  - kind: pitfall
+    text: >-
+      Ginger ale poured straight onto the spirit in a warm glass goes flat
+      quickly. The glass should be full of ice before the mixers go in, and the
+      ginger ale should be added last, down the side of the glass.
+---
+
+<Step id="fill">
+  Fill a highball glass with cubed ice.
+</Step>
+
+<Step id="pour">
+  Pour in the <Qty ref="scotch"/> and the <Qty ref="soda"/>.
+</Step>
+
+<Step id="top">
+  Top with the <Qty ref="ginger-ale"/>, poured gently down the side of the
+  glass.
+</Step>
+
+<Step id="stir">
+  Stir the drink lightly for <Dur step="stir"/>, so the spirit and the mixers
+  combine without losing their fizz.
+</Step>
+
+<Step id="garnish">
+  Set the <Qty ref="wheel"/> of lemon on the rim.
+</Step>

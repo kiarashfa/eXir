@@ -1,0 +1,59 @@
+---
+id: classic
+label: Classic
+name: Tomato Juice
+subtitle: Chilled tomato juice with a little salt, served as a plain breakfast or aperitif drink.
+defaultDrinks: 1
+method: built
+dilutionClass: none
+glasswareRef: highball
+iceStyle: none
+servedOverIce: false
+bitterness: none
+batchable: full
+zeroProof: true
+tags:
+  category: [juice-agua-fresca, zero-proof]
+  origin: [united-states]
+  method: [built]
+  occasion: [breakfast]
+difficulty: Easy
+names:
+  notToBeConfusedWith:
+    - name: Bloody Mary
+      note: The cocktail built on tomato juice with vodka and seasonings; this page is the juice alone.
+ingredients:
+  - id: juice
+    ingredientRef: tomato-juice
+    formRef: bottled
+    amount: 200
+    unit: ml
+  - id: salt
+    ingredientRef: salt
+    formRef: standard
+    amount: 0.6
+    unit: g
+steps:
+  - { id: chill, durationSec: 3600, type: passive, phase: rest }
+  - { id: season, durationSec: 20, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: season
+    text: >-
+      The unsalted juice is seasoned in the glass with the <Qty ref="salt"/>, which lifts the
+      flavour of the tomato and lets the sweetness read as fruit and not as sugar.
+  - kind: pitfall
+    text: >-
+      Tomato juice separates on standing into a clear watery layer and a thick red one. Stir it
+      once more just before drinking and the layers come back together.
+---
+
+<Step id="chill">
+  Chill the carton or bottle for <Dur step="chill"/>. Cold tomato juice tastes cleaner and less
+  cooked than juice at room temperature.
+</Step>
+
+<Step id="season">
+  Pour the <Qty ref="juice"/> into a highball glass, add the <Qty ref="salt"/> and stir until
+  the salt has dissolved, about <Dur step="season"/>.
+</Step>

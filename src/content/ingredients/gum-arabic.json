@@ -1,0 +1,35 @@
+{
+  "id": "gum-arabic",
+  "name": "Gum Arabic",
+  "kind": "ingredient",
+  "category": "flavouring",
+  "proprietary": false,
+  "pantryStaple": false,
+  "names": {
+    "alsoKnownAs": [
+      {
+        "name": "Gum acacia"
+      }
+    ],
+    "searchOnly": [
+      "acacia gum",
+      "gomme arabic",
+      "gum arabic powder"
+    ]
+  },
+  "generalSubstitutes": [],
+  "forms": [
+    {
+      "id": "powder",
+      "label": "Powder",
+      "proseName": "gum arabic powder",
+      "abvPercent": 0,
+      "animalOrigin": "none",
+      "allergenTags": [],
+      "containsCaffeine": false,
+      "sourceDataset": "None carries a figure",
+      "sourceId": "none",
+      "sourceNote": "The dried sap of the acacia tree, used in old syrup recipes to stop sugar crystallising and to give a smooth body. USDA carries no gum arabic record, so no sugar, energy or density is stated, and the small mass used in a syrup is therefore left out of every computed figure. It is a soluble fibre, so its sugar is none and its energy contribution to a drink is small. No density is given because it is dissolved into the syrup."
+    }
+  ]
+}

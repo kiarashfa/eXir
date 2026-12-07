@@ -1,0 +1,101 @@
+---
+id: classic
+label: Classic
+name: Fish House Punch
+subtitle: Rum, brandy and peach brandy with lemon and sugar, chilled over a block of ice in a bowl.
+defaultDrinks: 20
+method: built
+dilutionClass: none
+glasswareRef: punch-bowl
+iceStyle: none
+servedOverIce: false
+bitterness: none
+batchable: full
+zeroProof: false
+tags:
+  category: [punch-large-format]
+  origin: [united-states]
+  method: [built]
+  occasion: [party]
+difficulty: Medium
+ingredients:
+  - id: water
+    ingredientRef: water
+    formRef: standard
+    amount: 473
+    unit: ml
+  - id: sugar
+    ingredientRef: granulated-sugar
+    formRef: standard
+    amount: 113
+    unit: g
+  - id: lemon
+    ingredientRef: lemon-juice
+    formRef: fresh
+    amount: 355
+    unit: ml
+  - id: rum
+    ingredientRef: white-rum
+    formRef: gold
+    amount: 757
+    unit: ml
+  - id: brandy
+    ingredientRef: brandy
+    formRef: standard
+    amount: 379
+    unit: ml
+  - id: peach
+    ingredientRef: peach-brandy
+    formRef: standard
+    amount: 118
+    unit: ml
+  - id: block
+    ingredientRef: water
+    formRef: standard
+    amount: 379
+    unit: ml
+    consumedFraction: 0.5
+    consumedFractionNote: >-
+      Frozen into a block and floated in the bowl, so only part of it melts into the punch while
+      the bowl stands and is served. The share that melts is an assumption; the source says how
+      fast the ice melts decides the strength, and gives no figure.
+steps:
+  - { id: dissolve, durationSec: 180, type: active, phase: prep }
+  - { id: combine, durationSec: 120, type: active, phase: make }
+  - { id: rest, durationSec: 10800, type: passive, phase: rest }
+notes:
+  - kind: technique
+    stepRef: rest
+    text: >-
+      The punch is left to stand with the block floating in it, so the spirits, lemon and
+      sugar marry before the first cup is ladled. A single large block melts slowly and chills
+      the bowl without watering it down the way a scoop of cubes would.
+  - kind: pitfall
+    text: >-
+      Scooping from a bowl whose block has shrunk to a sliver leaves the late servings noticeably
+      stronger than the first. The block is replaced, or the bowl topped with cold water, when
+      it is nearly gone.
+makeAhead:
+  aheadInstructions: >-
+    Mix the sugar, water, lemon and spirits ahead and keep them cold; float the frozen block just
+    before serving.
+  batchKeepDays: 2
+  batchStorage: sealed and refrigerated, without the ice
+  freezable: false
+---
+
+<Step id="dissolve">
+  Stir the <Qty ref="sugar"/> into the <Qty ref="water"/> in the bowl until no grains remain,
+  which takes about <Dur step="dissolve"/>.
+</Step>
+
+<Step id="combine">
+  Add the <Qty ref="lemon"/>, the <Qty ref="rum"/>, the <Qty ref="brandy"/> and the
+  <Qty ref="peach"/>, in that order, stirring once after each. The mixing takes
+  <Dur step="combine"/>.
+</Step>
+
+<Step id="rest">
+  Float a frozen block of the <Qty ref="block"/>, made in a bowl or a jug a day ahead, on top and
+  let the bowl stand for <Dur step="rest"/> before serving.
+</Step>

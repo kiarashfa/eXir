@@ -1,0 +1,41 @@
+{
+  "id": "cayenne-pepper",
+  "name": "Cayenne Pepper",
+  "kind": "ingredient",
+  "category": "spice",
+  "proprietary": false,
+  "pantryStaple": false,
+  "names": {
+    "searchOnly": [
+      "red pepper",
+      "ground cayenne",
+      "chilli powder"
+    ]
+  },
+  "generalSubstitutes": [],
+  "forms": [
+    {
+      "id": "ground",
+      "label": "Ground",
+      "proseName": "ground cayenne pepper",
+      "abvPercent": 0,
+      "sugarGPer100": 10.34,
+      "nutritionPer100g": {
+        "kcal": 318,
+        "carbohydrateG": 56.63,
+        "sugarsG": 10.34,
+        "proteinG": 12.01,
+        "fatG": 17.27,
+        "saturatedFatG": 3.26,
+        "fibreG": 27.2,
+        "sodiumMg": 30
+      },
+      "animalOrigin": "none",
+      "allergenTags": [],
+      "containsCaffeine": false,
+      "sourceDataset": "USDA FoodData Central (SR Legacy)",
+      "sourceId": "170932",
+      "sourceNote": "Spices, pepper, red or cayenne. Public domain. No density is carried: the USDA portion is a teaspoon of powder, a packing figure, and the amounts used in a drink are a pinch that adds no volume worth modelling. acidPercent left off."
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+---
+id: classic
+label: Classic
+name: Tom and Jerry
+subtitle: A spoonful of whipped spiced egg batter, brandy and aged rum, filled up with warm milk.
+defaultDrinks: 1
+method: heated
+dilutionClass: none
+glasswareRef: mug
+iceStyle: none
+servedOverIce: false
+serveTempC: 65
+bitterness: none
+batchable: partial
+batchNote: >-
+  The batter is made in one large batch and holds for a day; the spirits and the warm milk are
+  added to each mug at service.
+zeroProof: false
+tags:
+  category: [cocktail, hot-drink]
+  origin: [united-states]
+  method: [heated]
+  occasion: [holiday]
+difficulty: Medium
+names:
+  notToBeConfusedWith:
+    - name: Eggnog
+      note: A cold, creamy drink of milk, cream, egg and spirit; this one is a warm batter drink, spooned into a mug and topped with hot milk.
+ingredients:
+  - id: batter
+    ingredientRef: tom-and-jerry-batter
+    formRef: standard
+    amount: 33
+    unit: ml
+  - id: brandy
+    ingredientRef: brandy
+    formRef: standard
+    amount: 30
+    unit: ml
+  - id: rum
+    ingredientRef: dark-rum
+    formRef: standard
+    amount: 30
+    unit: ml
+  - id: milk
+    ingredientRef: milk
+    formRef: whole
+    amount: 150
+    unit: ml
+  - id: nutmeg
+    ingredientRef: nutmeg
+    formRef: ground
+    amount: 0.3
+    unit: g
+    garnish: true
+    consumedFraction: 0
+    consumedFractionNote: A scrape of freshly grated nutmeg on the foam; too little to count as an input.
+steps:
+  - { id: warm, durationSec: 240, type: active, phase: prep }
+  - { id: build, durationSec: 30, type: active, phase: make }
+  - { id: fill, durationSec: 20, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: build
+    text: >-
+      The spirits go in while the batter is being stirred, so the alcohol thins it before it can
+      clot on the base of the mug. The hot milk afterwards cooks the egg lightly and raises the
+      foam.
+  - kind: pitfall
+    text: >-
+      The batter holds raw egg and goes off within a day, even refrigerated. Milk that boils over
+      the batter scrambles it into strands, so the milk is warmed, not boiled.
+makeAhead:
+  aheadInstructions: >-
+    Make the batter on the day it is used and keep it refrigerated and covered; it is not kept
+    longer than a day.
+  batchKeepDays: 1
+  batchStorage: refrigerated and covered
+  freezable: false
+---
+
+<Step id="warm">
+  Heat the <Qty ref="milk"/> gently in a saucepan, taking <Dur step="warm"/>, until it steams
+  without boiling.
+</Step>
+
+<Step id="build">
+  Put the <Qty ref="batter"/> in a warmed mug. While stirring it, pour in the <Qty ref="brandy"/>
+  and then the <Qty ref="rum"/>, and keep stirring for <Dur step="build"/>.
+</Step>
+
+<Step id="fill">
+  Fill the mug with the warm milk and stir until foamy. Grate a little of the <Qty ref="nutmeg"/>
+  over the top, which takes about <Dur step="fill"/> with the stirring.
+</Step>

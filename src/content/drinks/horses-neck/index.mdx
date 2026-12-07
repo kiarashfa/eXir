@@ -1,0 +1,88 @@
+---
+id: classic
+label: Classic
+name: Horse's Neck
+subtitle: Cognac and ginger ale over ice, with a long spiral of lemon peel.
+defaultDrinks: 1
+method: built-over-ice
+dilutionClass: built-over-ice
+glasswareRef: highball
+iceStyle: cubed
+servedOverIce: true
+bitterness: none
+batchable: partial
+batchNote: >-
+  The cognac can be measured out ahead. The ginger ale is poured to order,
+  since its carbonation is most of what the drink offers, and a bottle opened
+  and kept for an evening goes flat in the glass.
+zeroProof: false
+family: highball
+familyRole: canonical
+difficulty: Easy
+tags:
+  category: [cocktail]
+  origin: [british-isles]
+  method: [built-over-ice]
+  occasion: [party]
+names:
+  alsoKnownAs:
+    - name: Horse's Neck with a Kick
+      note: The name the drink took once a spirit was added to the original ginger ale and peel mix.
+ingredients:
+  - id: cognac
+    ingredientRef: cognac
+    formRef: standard
+    amount: 40
+    unit: ml
+  - id: ginger-ale
+    ingredientRef: ginger-ale
+    formRef: bottled
+    amount: 120
+    unit: ml
+  - id: spiral
+    ingredientRef: lemon
+    formRef: standard
+    amount: 15
+    unit: g
+    garnish: true
+    consumedFraction: 0
+    consumedFractionNote: >-
+      The spiral is peel only, cut long and set in the glass for its look and
+      aroma. Nothing of the fruit is squeezed or eaten, so it is left out of the
+      composition.
+steps:
+  - { id: fill, durationSec: 30, type: active, phase: make }
+  - { id: pour, durationSec: 20, type: active, phase: make }
+  - { id: stir, durationSec: 25, type: active, phase: make }
+  - { id: garnish, durationSec: 20, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: stir
+    text: >-
+      The cognac and ginger ale are stirred gently, once, in the glass. The
+      drink is one of the few highballs where the mixer is the larger part, so
+      a hard stir knocks out the fizz that is most of its character.
+  - kind: pitfall
+    text: >-
+      A lemon spiral cut short or pressed into the ice does not hang over the
+      rim, and the drink loses the one thing that marks it out. Cut the peel in
+      one long strip and let it hang from the rim.
+---
+
+<Step id="fill">
+  Fill a highball glass with cubed ice.
+</Step>
+
+<Step id="pour">
+  Pour in the <Qty ref="cognac"/>, then the <Qty ref="ginger-ale"/>, over the
+  ice.
+</Step>
+
+<Step id="stir">
+  Stir gently for <Dur step="stir"/>, no more.
+</Step>
+
+<Step id="garnish">
+  Cut a single long strip of peel from the <Qty ref="spiral"/>, and let it
+  hang over the rim of the glass.
+</Step>

@@ -1,0 +1,76 @@
+---
+id: classic
+label: Classic
+name: Tatanka
+subtitle: Bison grass vodka, apple juice and a little lemon, stirred together over ice.
+defaultDrinks: 1
+method: built-over-ice
+dilutionClass: built-over-ice
+glasswareRef: collins
+iceStyle: cubed
+servedOverIce: true
+bitterness: low
+batchable: partial
+batchNote: >-
+  The vodka, the apple juice and the lemon can be mixed ahead and chilled, since
+  none of them carbonates. The ice goes in to order and the drink is stirred in
+  the glass, so each serving is built on fresh ice.
+zeroProof: false
+family: highball
+difficulty: Easy
+tags:
+  category: [cocktail]
+  origin: [central-eastern-europe]
+  method: [built-over-ice]
+  occasion: [party]
+names:
+  alsoKnownAs:
+    - name: Szarlotka
+      lang: pl
+      region: Poland
+      note: The name the apple juice and bison grass vodka serve goes by in Poland, where the same word means apple cake.
+ingredients:
+  - id: vodka
+    ingredientRef: bison-grass-vodka
+    formRef: standard
+    amount: 60
+    unit: ml
+  - id: apple
+    ingredientRef: apple
+    formRef: juice
+    amount: 75
+    unit: ml
+  - id: lemon
+    ingredientRef: lemon-juice
+    formRef: fresh
+    amount: 5
+    unit: ml
+steps:
+  - { id: pour, durationSec: 20, type: active, phase: make }
+  - { id: fill, durationSec: 30, type: active, phase: make }
+  - { id: stir, durationSec: 25, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: stir
+    text: >-
+      The drink is stirred in its glass, as the recipe directs, and is not shaken.
+      A shake would foam the cloudy apple juice that the recipe is written around.
+  - kind: pitfall
+    text: >-
+      The recipe names cloudy, unsweetened apple juice. A clear or sweetened juice
+      changes the sugar in the glass, and the figures on this page assume the juice
+      that is named.
+---
+
+<Step id="pour">
+  Pour the <Qty ref="vodka"/>, the <Qty ref="apple"/> and the <Qty ref="lemon"/>
+  into a Collins glass.
+</Step>
+
+<Step id="fill">
+  Fill the glass with cubed ice.
+</Step>
+
+<Step id="stir">
+  Stir in the glass for <Dur step="stir"/>.
+</Step>

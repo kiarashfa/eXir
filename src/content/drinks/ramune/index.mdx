@@ -1,0 +1,56 @@
+---
+id: classic
+label: Classic
+name: Ramune
+subtitle: Japanese lemon-lime soda, sealed under a glass marble and opened by pushing the marble in.
+defaultDrinks: 1
+method: built
+dilutionClass: none
+iceStyle: none
+servedOverIce: false
+bitterness: none
+batchable: none
+batchNote: >-
+  The marble seal exists to hold the gas in until the moment of opening, so there is nothing to
+  prepare ahead.
+zeroProof: true
+tags:
+  category: [soft-traditional, zero-proof]
+  origin: [japan]
+  method: [built]
+difficulty: Easy
+names:
+  notToBeConfusedWith:
+    - name: Lemon soda
+      note: Any fizzy lemon drink; ramune is defined by its Codd-neck bottle and marble.
+ingredients:
+  - id: ramune
+    ingredientRef: ramune
+    formRef: original
+    amount: 200
+    unit: ml
+steps:
+  - { id: chill, durationSec: 1800, type: passive, phase: rest }
+  - { id: open, durationSec: 20, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: open
+    text: >-
+      The marble is held against a rubber ring by the pressure of the gas, which is the whole
+      seal. Pressing it down with the plunger lets the pressure out and drops the marble into
+      the chamber in the neck.
+  - kind: pitfall
+    text: >-
+      Pushing the marble in slowly or from an angle gives a geyser. A firm, straight press with
+      the bottle upright and well chilled keeps the foam in the neck.
+---
+
+<Step id="chill">
+  Chill the bottle for <Dur step="chill"/>, upright and unshaken.
+</Step>
+
+<Step id="open">
+  Remove the cap, set the plunger on the marble and press straight down in a single movement.
+  The <Qty ref="ramune"/> is drunk from the bottle, tipped so that the marble rolls aside
+  into its chamber and does not block the neck. The whole opening takes <Dur step="open"/>.
+</Step>

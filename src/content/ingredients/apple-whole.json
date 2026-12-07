@@ -1,0 +1,53 @@
+{
+  "id": "apple-whole",
+  "name": "Apple (whole fruit)",
+  "kind": "ingredient",
+  "category": "fruit",
+  "proprietary": false,
+  "pantryStaple": false,
+  "names": {
+    "notToBeConfusedWith": [
+      {
+        "name": "Apple cider",
+        "note": "The apple record on this site holds pressed juice; this record is the whole fruit."
+      }
+    ]
+  },
+  "generalSubstitutes": [
+    {
+      "substitute": "pear",
+      "note": "A similar baked, soft fruit with a gentler flavour."
+    }
+  ],
+  "forms": [
+    {
+      "id": "raw",
+      "label": "Raw, without skin",
+      "proseName": "apple",
+      "abvPercent": 0,
+      "sugarGPer100": 10.1,
+      "nutritionPer100g": {
+        "kcal": 48,
+        "carbohydrateG": 12.76,
+        "sugarsG": 10.1,
+        "proteinG": 0.27,
+        "fatG": 0.13,
+        "saturatedFatG": 0.021,
+        "fibreG": 1.3,
+        "sodiumMg": 0
+      },
+      "animalOrigin": "none",
+      "allergenTags": [],
+      "containsCaffeine": false,
+      "sourceDataset": "USDA FoodData Central (SR Legacy)",
+      "sourceId": "171689",
+      "sourceNote": "Apples, raw, without skin. Public domain. Baking changes the water content slightly; the raw figure is used because the recipe bakes the fruit whole and keeps its juices. USDA reports no density, and none is stated because a solid fruit is not poured. acidPercent left off: no titratable acidity source.",
+      "countUnit": {
+        "singular": "apple",
+        "plural": "apples",
+        "g": 180,
+        "snap": "whole"
+      }
+    }
+  ]
+}

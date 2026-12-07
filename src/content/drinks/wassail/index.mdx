@@ -1,0 +1,133 @@
+---
+id: classic
+label: Classic
+name: Wassail
+subtitle: Hard cider, ale and sherry warmed with baked apples and spices, ladled from a bowl.
+defaultDrinks: 15
+method: heated
+dilutionClass: none
+glasswareRef: punch-bowl
+iceStyle: none
+servedOverIce: false
+serveTempC: 65
+bitterness: low
+batchable: full
+zeroProof: false
+tags:
+  category: [hot-drink, punch-large-format]
+  origin: [british-isles]
+  method: [heated]
+  occasion: [holiday]
+difficulty: Medium
+names:
+  notToBeConfusedWith:
+    - name: Mulled cider
+      note: The non-alcoholic North American drink of spiced apple cider; wassail is built on alcoholic cider, ale and sherry.
+    - name: Mulled wine
+      note: Red wine warmed with spices, without cider, ale or baked apples.
+  searchOnly: ["wassail bowl", "lamb's wool", "lambswool"]
+ingredients:
+  - id: apples
+    ingredientRef: apple-whole
+    formRef: raw
+    amount: 900
+    unit: g
+  - id: sugar
+    ingredientRef: brown-sugar
+    formRef: standard
+    amount: 220
+    unit: g
+  - id: cider
+    ingredientRef: cider
+    formRef: dry
+    amount: 946
+    unit: ml
+  - id: ale
+    ingredientRef: ale
+    formRef: pale
+    amount: 710
+    unit: ml
+  - id: sherry
+    ingredientRef: sherry
+    formRef: cream
+    amount: 473
+    unit: ml
+  - id: cinnamon
+    ingredientRef: cinnamon
+    formRef: stick
+    amount: 3
+    unit: g
+    consumedFraction: 0
+    consumedFractionNote: >-
+      Tied in cloth and lifted out before serving, so it flavours the bowl without adding
+      anything measurable.
+  - id: cloves
+    ingredientRef: cloves
+    formRef: whole
+    amount: 0.3
+    unit: g
+    consumedFraction: 0
+    consumedFractionNote: Tied in the same cloth bundle and lifted out before serving.
+  - id: allspice
+    ingredientRef: allspice
+    formRef: whole
+    amount: 0.4
+    unit: g
+    consumedFraction: 0
+    consumedFractionNote: Tied in the same cloth bundle and lifted out before serving.
+  - id: nutmeg
+    ingredientRef: nutmeg
+    formRef: ground
+    amount: 2.5
+    unit: g
+  - id: ginger
+    ingredientRef: ground-ginger
+    formRef: ground
+    amount: 1.8
+    unit: g
+steps:
+  - { id: bake, durationSec: 2700, type: passive, phase: rest }
+  - { id: prep, durationSec: 600, type: active, phase: prep }
+  - { id: warm, durationSec: 1800, type: passive, phase: rest }
+  - { id: ladle, durationSec: 120, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: warm
+    text: >-
+      The bowl is held warm, never boiled. Alcohol leaves with the steam long before the sherry
+      and cider are fully heated, and a rolling boil drives off the flavour with it.
+  - kind: pitfall
+    text: >-
+      Apples that are not baked until they slump stay hard and give up nothing to the bowl. They
+      should split and collapse, so that their pulp thickens the liquid slightly.
+makeAhead:
+  aheadInstructions: >-
+    The baked apples can be made the day before and kept refrigerated; the bowl itself is warmed
+    on the day it is served.
+  batchStorage: refrigerated
+  freezable: false
+---
+
+<Step id="bake">
+  Core the <Qty ref="apples"/> and fill each cavity with brown sugar, taken from the
+  <Qty ref="sugar"/>, then bake them in a dish with a little water in the base until they are
+  soft, about <Dur step="bake"/>.
+</Step>
+
+<Step id="prep">
+  Meanwhile, tie the <Qty ref="cinnamon"/>, the <Qty ref="cloves"/> and the
+  <Qty ref="allspice"/> in a square of cheesecloth. Pour the <Qty ref="cider"/>, the
+  <Qty ref="ale"/> and the <Qty ref="sherry"/> into a large pot over a low flame, then add the
+  spice bundle, the <Qty ref="nutmeg"/> and the <Qty ref="ginger"/>. Preparing the pot takes
+  <Dur step="prep"/>.
+</Step>
+
+<Step id="warm">
+  Keep the pot warm without boiling for <Dur step="warm"/>, then add the baked apples with
+  their syrupy baking juices and lift out the spice bundle.
+</Step>
+
+<Step id="ladle">
+  Move the wassail to a punch bowl, taking <Dur step="ladle"/>, and ladle into cups with a piece of
+  apple in each.
+</Step>

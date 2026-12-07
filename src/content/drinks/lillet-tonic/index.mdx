@@ -1,0 +1,90 @@
+---
+id: classic
+label: Classic
+name: Lillet Tonic
+subtitle: Lillet Blanc and tonic water over ice, with a lemon slice.
+defaultDrinks: 1
+method: built-over-ice
+dilutionClass: built-over-ice
+glasswareRef: collins
+iceStyle: cubed
+servedOverIce: true
+bitterness: low
+batchable: partial
+batchNote: >-
+  The Lillet can be measured out ahead, since it is a wine and keeps. The tonic
+  is poured to order, so that its bubbles reach the glass, and each drink is
+  built over fresh ice.
+zeroProof: false
+family: highball
+familyRole: riff
+difficulty: Easy
+tags:
+  category: [cocktail]
+  origin: [france]
+  method: [built-over-ice]
+  occasion: [aperitivo]
+names:
+  notToBeConfusedWith:
+    - name: Kina Lillet
+      note: The original, more bitter quinine-forward bottling that Lillet Blanc replaced; a recipe written for Kina Lillet is not made with the Blanc on this page without a change in balance.
+ingredients:
+  - id: lillet
+    ingredientRef: lillet-blanc
+    formRef: standard
+    amount: 60
+    unit: ml
+  - id: tonic
+    ingredientRef: tonic-water
+    formRef: standard
+    amount: 120
+    unit: ml
+  - id: wheel
+    ingredientRef: lemon
+    formRef: standard
+    amount: 10
+    unit: g
+    garnish: true
+    consumedFraction: 0
+    consumedFractionNote: >-
+      A slice is set on the rim for its aroma. It is not squeezed, so it is left
+      out of the composition.
+steps:
+  - { id: fill, durationSec: 30, type: active, phase: make }
+  - { id: pour, durationSec: 20, type: active, phase: make }
+  - { id: top, durationSec: 15, type: active, phase: make }
+  - { id: stir, durationSec: 10, type: active, phase: make }
+  - { id: garnish, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: stir
+    text: >-
+      The Lillet is stirred into the tonic with a bar spoon, briefly, to combine
+      the two. The tonic's carbonation is most of the lift of the drink, and a
+      longer stir spends it.
+  - kind: pitfall
+    text: >-
+      Tonic water that has stood open goes flat, and a flat tonic leaves a glass
+      of Lillet that is simply sweet. The tonic is opened for each round and
+      poured down the side of the glass.
+---
+
+<Step id="fill">
+  Fill a highball glass with cubed ice.
+</Step>
+
+<Step id="pour">
+  Pour the <Qty ref="lillet"/> over the ice.
+</Step>
+
+<Step id="top">
+  Top with the <Qty ref="tonic"/>, poured down the side of the glass.
+</Step>
+
+<Step id="stir">
+  Stir briefly with a bar spoon for <Dur step="stir"/>.
+</Step>
+
+<Step id="garnish">
+  Set the <Qty ref="wheel"/> of lemon on the rim.
+</Step>

@@ -1,0 +1,118 @@
+---
+id: classic
+label: Classic
+name: Mulled Cider
+subtitle: Unfiltered apple cider simmered with whole spices and orange, strained into mugs.
+defaultDrinks: 8
+method: heated
+dilutionClass: none
+glasswareRef: mug
+iceStyle: none
+servedOverIce: false
+serveTempC: 70
+bitterness: none
+batchable: full
+zeroProof: true
+tags:
+  category: [soft-traditional, hot-drink]
+  origin: [united-states]
+  method: [heated]
+  occasion: [holiday]
+difficulty: Easy
+names:
+  notToBeConfusedWith:
+    - name: Wassail
+      note: A related spiced drink built on alcoholic cider or ale, often with sherry or brandy; this page is the non-alcoholic cider version.
+    - name: Mulled wine
+      note: Red wine warmed with spices; here the base is unfermented apple cider, with no alcohol.
+ingredients:
+  - id: cider
+    ingredientRef: apple
+    formRef: juice
+    amount: 1900
+    unit: ml
+  - id: cinnamon
+    ingredientRef: cinnamon
+    formRef: stick
+    amount: 3
+    unit: g
+    consumedFraction: 0
+    consumedFractionNote: >-
+      The whole spices are simmered and strained out, so they flavour the cider without adding
+      anything measurable to the cup.
+  - id: allspice
+    ingredientRef: allspice
+    formRef: whole
+    amount: 6
+    unit: g
+    consumedFraction: 0
+    consumedFractionNote: Strained out with the other whole spices after the simmer.
+  - id: cloves
+    ingredientRef: cloves
+    formRef: whole
+    amount: 2
+    unit: g
+    consumedFraction: 0
+    consumedFractionNote: Strained out with the other whole spices after the simmer.
+  - id: star-anise
+    ingredientRef: star-anise
+    formRef: whole
+    amount: 3
+    unit: g
+    consumedFraction: 0
+    consumedFractionNote: Strained out with the other whole spices after the simmer.
+  - id: cardamom
+    ingredientRef: cardamom
+    formRef: standard
+    amount: 1.5
+    unit: g
+    consumedFraction: 0
+    consumedFractionNote: Strained out with the other whole spices after the simmer.
+  - id: orange
+    ingredientRef: orange
+    formRef: standard
+    amount: 140
+    unit: g
+    consumedFraction: 0.15
+    consumedFractionNote: >-
+      Thin slices simmer in the pot for their peel and juice; most of the fruit is strained
+      out with the spices.
+steps:
+  - { id: heat, durationSec: 420, type: active, phase: make }
+  - { id: simmer, durationSec: 3600, type: passive, phase: rest }
+  - { id: strain, durationSec: 60, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: heat
+    text: >-
+      The cider is brought to a steam and no further. Boiling dulls the fresh apple flavour and
+      concentrates the sugar, and the orange slices go in only once the heat is lowered so the
+      pith does not turn the pot bitter.
+  - kind: pitfall
+    text: >-
+      A long simmer with ground spices leaves the cider gritty and cloudy. Whole spices strained
+      through a fine sieve give a clear amber drink.
+makeAhead:
+  aheadInstructions: >-
+    The strained cider keeps refrigerated and reheats gently without boiling.
+  batchKeepDays: 4
+  batchStorage: refrigerated and covered
+  freezable: false
+---
+
+<Step id="heat">
+  Pour the <Qty ref="cider"/> into a heavy pot and add the <Qty ref="cinnamon"/>, the
+  <Qty ref="allspice"/>, the <Qty ref="cloves"/>, the <Qty ref="star-anise"/> and the
+  <Qty ref="cardamom"/>. Heat over a medium-high flame until it steams without boiling, then
+  turn it down low and add the sliced <Qty ref="orange"/>.
+</Step>
+
+<Step id="simmer">
+  Hold at a bare simmer for <Dur step="simmer"/>, so the spices infuse and the house fills
+  with the smell of baked apple.
+</Step>
+
+<Step id="strain">
+  Strain through a fine sieve into mugs, taking <Dur step="strain"/> to ladle out a full pot,
+  and discard the spices and fruit.
+</Step>

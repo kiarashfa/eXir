@@ -1,0 +1,84 @@
+---
+id: classic
+label: Lannes' recipe
+name: Pisco Punch
+subtitle: Pisco, lemon and pineapple gum syrup, mixed in a bowl and served very cold, from the one recorded recipe.
+defaultDrinks: 17
+method: built
+dilutionClass: none
+glasswareRef: punch-bowl
+iceStyle: none
+servedOverIce: false
+bitterness: none
+batchable: full
+zeroProof: false
+tags:
+  category: [punch-large-format]
+  origin: [united-states]
+  method: [built]
+  occasion: [party]
+difficulty: Hard
+names:
+  notToBeConfusedWith:
+    - name: Pisco sour
+      note: A Peruvian shaken sour of pisco, lime, sugar and egg white, not a punch.
+ingredients:
+  - id: syrup
+    ingredientRef: pineapple-gum-syrup
+    formRef: standard
+    amount: 237
+    unit: ml
+  - id: water
+    ingredientRef: water
+    formRef: standard
+    amount: 473
+    unit: ml
+  - id: lemon
+    ingredientRef: lemon-juice
+    formRef: fresh
+    amount: 296
+    unit: ml
+  - id: pisco
+    ingredientRef: pisco
+    formRef: standard
+    amount: 710
+    unit: ml
+steps:
+  - { id: combine, durationSec: 180, type: active, phase: make }
+  - { id: chill, durationSec: 7200, type: passive, phase: rest }
+  - { id: serve, durationSec: 120, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: combine
+    text: >-
+      The drink is stirred, never shaken, and the sugar comes from a gum syrup. Gum arabic gives
+      the punch a smoother body than plain sugar syrup, and it is the one element of the recipe
+      that is documented as the Bank Exchange's own.
+  - kind: pitfall
+    text: >-
+      A shop-bought pineapple gomme is a different product: thinner, sweeter or lighter in
+      pineapple than this syrup. It will not reproduce the recorded recipe, and the lemon will
+      read sharper against it.
+makeAhead:
+  aheadInstructions: >-
+    Mix the whole bowl a day ahead and keep it sealed and cold; the pineapple cubes strained from
+    the syrup are kept for garnish.
+  batchKeepDays: 3
+  batchStorage: sealed and refrigerated
+  freezable: false
+---
+
+<Step id="combine">
+  Pour the <Qty ref="syrup"/>, the <Qty ref="water"/> and the <Qty ref="lemon"/> into a large
+  bowl and stir well, then add the <Qty ref="pisco"/>. Stir for <Dur step="combine"/>.
+</Step>
+
+<Step id="chill">
+  Chill the bowl, covered, for <Dur step="chill"/> so it is very cold before it is served. The
+  recipe does not call for ice, so the water in the mix is the dilution.
+</Step>
+
+<Step id="serve">
+  Ladle into small, cold glasses and set one sugar-coated pineapple cube, strained from the
+  syrup, in each. Serving takes <Dur step="serve"/>.
+</Step>
