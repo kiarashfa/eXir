@@ -1,0 +1,118 @@
+---
+id: classic
+label: Classic
+name: Enzoni
+subtitle: Gin and Campari with lemon, syrup and muddled green grapes, shaken and strained over ice.
+defaultDrinks: 1
+method: shaken
+dilutionClass: shaken
+glasswareRef: rocks
+iceStyle: cubed
+servedOverIce: true
+bitterness: high
+batchable: partial
+batchNote: >-
+  The base batches as far as the shake, but the grapes are muddled and strained
+  per drink so their juice stays fresh and their skins are removed from the
+  batch. The ice is added per glass at service.
+zeroProof: false
+family: sour
+difficulty: Easy
+tags:
+  category: [cocktail]
+  origin: [italy]
+  method: [shaken]
+names:
+  searchOnly:
+    - enzoni cocktail
+ingredients:
+  - id: grapes
+    ingredientRef: grapes
+    formRef: raw
+    amount: 25
+    unit: g
+    consumedFraction: 0.7
+    consumedFractionNote: >-
+      The grapes are crushed in the shaker and double strained, so the juice
+      reaches the glass while the skins and seeds do not. The share that becomes
+      juice is an estimate.
+  - id: gin
+    ingredientRef: gin
+    formRef: london-dry
+    amount: 30
+    unit: ml
+  - id: campari
+    ingredientRef: campari
+    formRef: standard
+    amount: 30
+    unit: ml
+  - id: lemon
+    ingredientRef: lemon-juice
+    formRef: fresh
+    amount: 22.5
+    unit: ml
+  - id: syrup
+    ingredientRef: simple-syrup
+    formRef: standard
+    amount: 15
+    unit: ml
+  - id: garnish-orange
+    ingredientRef: orange
+    formRef: standard
+    amount: 60
+    unit: g
+    garnish: true
+    consumedFraction: 0
+    consumedFractionNote: >-
+      A slice is set on the rim. The rest of the fruit is not part of the drink,
+      but it is still bought.
+steps:
+  - { id: juice, durationSec: 45, type: active, phase: prep }
+  - { id: muddle, durationSec: 20, type: active, phase: prep }
+  - { id: build, durationSec: 20, type: active, phase: make }
+  - { id: shake, durationSec: 12, type: active, phase: make }
+  - { id: strain, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: muddle
+    text: >-
+      The grapes are crushed in the shaker before the other ingredients are added,
+      so their juice is in the tin when the ice goes in and the drink is shaken
+      with it.
+  - kind: pitfall
+    text: >-
+      Campari is the drink's only bitter element, and the grapes add sweetness
+      without bitterness, so the Campari measure is not interchangeable with a
+      lighter aperitivo.
+makeAhead:
+  aheadInstructions: >-
+    The base batches with the site adding the water the shake would have
+    contributed. Muddle the grapes per drink rather than in the batch, and
+    squeeze the lemon on the day it is needed.
+  batchKeepDays: 1
+  batchStorage: sealed and refrigerated
+  freezable: false
+---
+
+<Step id="juice">
+  Squeeze the <Qty ref="lemon"/> and strain out the pips and pulp.
+</Step>
+
+<Step id="muddle">
+  Put the <Qty ref="grapes"/> in a shaker and crush them firmly until the skins
+  split and the juice runs.
+</Step>
+
+<Step id="build">
+  Add the <Qty ref="gin"/>, the <Qty ref="campari"/>, the <Qty ref="lemon"/> and
+  the <Qty ref="syrup"/> to the shaker with cubed ice.
+</Step>
+
+<Step id="shake">
+  Shake hard for <Dur step="shake"/> until the tin is cold.
+</Step>
+
+<Step id="strain">
+  Double strain into a rocks glass filled with fresh cubed ice, then hang a slice
+  of orange on the rim.
+</Step>

@@ -1,0 +1,86 @@
+---
+id: classic
+label: Classic
+name: Kingston Negroni
+subtitle: Overproof Jamaican pot still rum in place of gin, with Campari and sweet vermouth, stirred over a large cube.
+defaultDrinks: 1
+method: stirred
+dilutionClass: stirred
+glasswareRef: rocks
+iceStyle: block
+servedOverIce: true
+bitterness: high
+batchable: full
+difficulty: Easy
+family: old-fashioned
+familyRole: riff
+derivedFrom: negroni
+tags:
+  category: [cocktail]
+  origin: [caribbean]
+  method: [stirred]
+ingredients:
+  - id: rum
+    ingredientRef: jamaican-pot-still-rum
+    formRef: navy-strength
+    amount: 30
+    unit: ml
+  - id: campari
+    ingredientRef: campari
+    formRef: standard
+    amount: 30
+    unit: ml
+  - id: vermouth
+    ingredientRef: sweet-vermouth
+    formRef: standard
+    amount: 30
+    unit: ml
+  - id: orange
+    ingredientRef: orange
+    formRef: standard
+    amount: 140
+    unit: g
+    garnish: true
+    consumedFraction: 0
+    consumedFractionNote: >-
+      A long strip of peel is trimmed, expressed over the surface and dropped in.
+      The rest of the fruit is not part of the drink but still has to be bought.
+steps:
+  - { id: chill, durationSec: 40, type: active, phase: prep }
+  - { id: stir, durationSec: 25, type: active, phase: make }
+  - { id: strain, durationSec: 15, type: active, phase: make }
+  - { id: garnish, durationSec: 20, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: stir
+    text: >-
+      Every ingredient is spirituous, so the drink is stirred to chill and
+      dilute it, and strained over the large cube. A shake would break the
+      rum's strength into a cold, thin drink that loses its character.
+  - kind: pitfall
+    text: >-
+      The navy-strength rum is what the drink is built on. A standard dark rum
+      at forty per cent leaves the drink a sweet bitter aperitif, and the rum
+      that does the work is lost in the Campari.
+---
+
+<Step id="chill">
+  Chill a rocks glass with a large cube in it while the drink is made, so the
+  cube is cold and does not break up in the first sip.
+</Step>
+
+<Step id="stir">
+  Put the <Qty ref="rum"/>, the <Qty ref="campari"/> and the
+  <Qty ref="vermouth"/> into a mixing glass with cubed ice, and stir for
+  <Dur step="stir"/>, until the outside of the glass frosts.
+</Step>
+
+<Step id="strain">
+  Strain over the large cube in the chilled rocks glass. The cube is the only
+  ice the drink is served with.
+</Step>
+
+<Step id="garnish">
+  Trim a <Len cm={10}/> strip of orange peel, express it over the surface and
+  drop it in.
+</Step>

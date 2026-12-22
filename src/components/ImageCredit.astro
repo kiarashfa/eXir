@@ -19,6 +19,8 @@
 export interface ImageAttribution {
   source: string;
   file?: string;
+  /** The work's own title, where the source gives one. */
+  title?: string;
   sourceUrl?: string;
   author?: string;
   credit?: string;
@@ -34,6 +36,10 @@ interface Props {
 }
 
 const { attribution, alt } = Astro.props;
+
+// A Commons file name reads as a title; a bare image address does not.
+const named = attribution.file?.startsWith('File:') ? attribution.file.slice(5) : undefined;
+const work = attribution.title || named || attribution.source;
 ---
 
 <div class="attribution">
@@ -49,7 +55,7 @@ const { attribution, alt } = Astro.props;
   <div class="attribution-popover" data-attribution-popover>
     {attribution.sourceUrl ? (
       <a href={attribution.sourceUrl} rel="nofollow noopener">
-        {(attribution.file ?? attribution.source).replace('File:', '')}
+        {work}
       </a>
     ) : (
       <span>{attribution.source}</span>

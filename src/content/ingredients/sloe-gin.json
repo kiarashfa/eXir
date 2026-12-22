@@ -1,0 +1,40 @@
+{
+  "id": "sloe-gin",
+  "name": "Sloe gin",
+  "kind": "ingredient",
+  "category": "liqueur",
+  "proprietary": false,
+  "pantryStaple": false,
+  "names": {
+    "notToBeConfusedWith": [
+      {
+        "name": "Sloe juice",
+        "note": "The fruit, pressed or macerated; it has no alcohol, and a recipe that names sloe juice does not mean the spirit."
+      }
+    ],
+    "searchOnly": ["sloe gin liqueur", "slo gin"]
+  },
+  "generalSubstitutes": [
+    {
+      "substitute": "creme-de-mure",
+      "note": "A blackberry liqueur at a lower strength with no gin base. It gives the colour and the fruit but not the bitter-almond edge of the sloe, so a drink built on it reads as a berry drink rather than a sloe one."
+    }
+  ],
+  "forms": [
+    {
+      "id": "standard",
+      "label": "Standard",
+      "proseName": "sloe gin",
+      "abvPercent": 26,
+      "densityGPerMl": 1.09,
+      "densitySource": "estimated",
+      "animalOrigin": "varies",
+      "animalOriginNote": "Some producers clarify spirits with animal-derived fining agents. Whether the reference bottle's producer does was not verified here, so the field reports that it varies rather than stating none.",
+      "allergenTags": [],
+      "containsCaffeine": false,
+      "sourceDataset": "Difford's Guide (reference bottle listing)",
+      "sourceId": "1478",
+      "sourceNote": "The strength of 26% alc./vol. is taken from Difford's listing for Hayman's Sloe Gin, the reference bottle for this record. No sugar figure is given: the listing's residual sugar field reads 0 g/litre, which is a database field rather than a published figure and is not credible for a sweetened liqueur, so sugar is omitted rather than entered as zero. The density is taken from the sweetened liqueur class (liqueur-sweet, about 1.09 g/ml) and marked estimated. Sloe gin sits near 25 per cent alcohol with sugar as its dominant solid, which is the class's reference. No acid figure is in any dataset, so none is given."
+    }
+  ]
+}

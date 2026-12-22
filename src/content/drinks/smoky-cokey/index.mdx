@@ -1,0 +1,79 @@
+---
+id: classic
+label: Classic
+name: Smoky Cokey
+subtitle: Peated Islay malt and cola built over cubed ice in a highball, finished with a lemon twist.
+defaultDrinks: 1
+method: built
+dilutionClass: built-over-ice
+glasswareRef: highball
+iceStyle: cubed
+servedOverIce: true
+bitterness: none
+batchable: none
+zeroProof: false
+family: highball
+difficulty: Easy
+tags:
+  category: [cocktail]
+  origin: [british-isles]
+  method: [built]
+names:
+  notToBeConfusedWith:
+    - name: Penicillin
+      note: A Scotch sour of honey, ginger and lemon shaken and served over ice, with a float of smoky malt on top; the Smoky Cokey has no sour, no honey and no shake.
+  searchOnly:
+    - smoky cokey cocktail
+    - lagavulin and coke
+ingredients:
+  - id: scotch
+    ingredientRef: scotch
+    formRef: islay
+    amount: 45
+    unit: ml
+  - id: cola
+    ingredientRef: cola
+    formRef: standard
+    amount: 105
+    unit: ml
+  - id: twist
+    ingredientRef: lemon
+    formRef: standard
+    amount: 8
+    unit: g
+    garnish: true
+    consumedFraction: 0
+    consumedFractionNote: >-
+      A strip of peel is expressed over the surface and dropped in. The rest of
+      the fruit is not part of the drink, but it is still bought.
+steps:
+  - { id: build, durationSec: 20, type: active, phase: make }
+  - { id: stir, durationSec: 5, type: active, phase: make }
+  - { id: twist, durationSec: 20, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: stir
+    text: >-
+      The whisky goes into the ice first and the cola on top of it. The stir is
+      brief because the drink is built, not mixed.
+  - kind: pitfall
+    text: >-
+      The cola is poured almost flat, as Difford's describes the serve. A
+      lively cola lifts the smoke off the whisky and the drink reads as a fizzy
+      cola rather than a whisky highball.
+makeAhead:
+  aheadInstructions: >-
+    Not suited to batching. Each glass is built when it is ordered.
+---
+
+<Step id="build">
+  Fill a highball glass with cubed ice and pour in the <Qty ref="scotch"/>.
+</Step>
+
+<Step id="stir">
+  Top with the <Qty ref="cola"/> and stir briefly.
+</Step>
+
+<Step id="twist">
+  Cut a strip of peel from the lemon, express it over the surface and drop it in.
+</Step>

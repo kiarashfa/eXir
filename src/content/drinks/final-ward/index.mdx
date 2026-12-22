@@ -1,0 +1,105 @@
+---
+id: classic
+label: Classic
+name: Final Ward
+subtitle: Rye, green Chartreuse, maraschino and lemon in equal parts, shaken and served up.
+defaultDrinks: 1
+method: shaken
+dilutionClass: shaken
+glasswareRef: coupe
+iceStyle: none
+servedOverIce: false
+bitterness: medium
+batchable: full
+zeroProof: false
+family: sour
+familyRole: descendant
+derivedFrom: last-word
+difficulty: Easy
+tags:
+  category: [cocktail]
+  origin: [united-states]
+  method: [shaken]
+names:
+  searchOnly:
+    - final ward cocktail
+ingredients:
+  - id: rye
+    ingredientRef: rye
+    formRef: standard
+    amount: 22.5
+    unit: ml
+  - id: chartreuse
+    ingredientRef: green-chartreuse
+    formRef: standard
+    amount: 22.5
+    unit: ml
+  - id: maraschino
+    ingredientRef: maraschino-liqueur
+    formRef: standard
+    amount: 22.5
+    unit: ml
+  - id: lemon
+    ingredientRef: lemon-juice
+    formRef: fresh
+    amount: 22.5
+    unit: ml
+  - id: twist
+    ingredientRef: lemon
+    formRef: standard
+    amount: 10
+    unit: g
+    garnish: true
+    consumedFraction: 0
+    consumedFractionNote: >-
+      A strip of peel is expressed over the surface and discarded. The rest of
+      the fruit is not part of the drink, but it is still bought.
+steps:
+  - { id: juice, durationSec: 45, type: active, phase: prep }
+  - { id: build, durationSec: 20, type: active, phase: make }
+  - { id: shake, durationSec: 12, type: active, phase: make }
+  - { id: strain, durationSec: 15, type: active, phase: make }
+  - { id: twist, durationSec: 20, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: shake
+    text: >-
+      The four parts are equal, so the balance is set by the recipe and not by
+      the measure. A rye's spice and the Chartreuse's herbal strength are both
+      present at full weight, which is why the drink is shaken hard and fine
+      strained rather than stirred.
+  - kind: pitfall
+    text: >-
+      The equal parts only hold if every measure is taken with the same care.
+      A heavier pour of the Chartreuse than of the lemon is what turns this drink
+      into a herbal liqueur sour.
+makeAhead:
+  aheadInstructions: >-
+    The base batches with the site adding the water the shake would have
+    contributed. Lemon is the limit, so squeeze it on the day it is needed.
+  batchKeepDays: 1
+  batchStorage: sealed and refrigerated
+  freezable: false
+---
+
+<Step id="juice">
+  Squeeze the <Qty ref="lemon"/> and strain out the pips and pulp.
+</Step>
+
+<Step id="build">
+  Combine the <Qty ref="rye"/>, the <Qty ref="chartreuse"/>, the
+  <Qty ref="maraschino"/> and the <Qty ref="lemon"/> in a shaker with cubed ice.
+</Step>
+
+<Step id="shake">
+  Shake for <Dur step="shake"/> until the tin is cold.
+</Step>
+
+<Step id="strain">
+  Double strain into a chilled coupe, leaving the ice shards in the shaker.
+</Step>
+
+<Step id="twist">
+  Cut a swathe of peel from the lemon, express it over the surface and discard
+  it.
+</Step>

@@ -1,0 +1,45 @@
+{
+  "id": "grapes",
+  "name": "Grapes",
+  "kind": "ingredient",
+  "category": "fruit",
+  "proprietary": false,
+  "pantryStaple": false,
+  "names": {
+    "notToBeConfusedWith": [
+      {
+        "name": "Grape juice",
+        "note": "The pressed liquid, sold in bottles; a recipe that names grapes means the whole fruit muddled in the shaker, with its skins and pulp strained out."
+      }
+    ],
+    "searchOnly": ["green grapes", "seedless grapes", "table grapes"]
+  },
+  "forms": [
+    {
+      "id": "raw",
+      "label": "Raw green seedless",
+      "proseName": "green grapes",
+      "abvPercent": 0,
+      "sugarGPer100": 15.48,
+      "acidPercent": 0,
+      "densityGPerMl": 1.05,
+      "densitySource": "estimated",
+      "nutritionPer100g": {
+        "kcal": 69,
+        "carbohydrateG": 18.1,
+        "sugarsG": 15.48,
+        "proteinG": 0.72,
+        "fatG": 0.16,
+        "saturatedFatG": 0.054,
+        "fibreG": 0.9,
+        "sodiumMg": 2
+      },
+      "animalOrigin": "none",
+      "allergenTags": [],
+      "containsCaffeine": false,
+      "sourceDataset": "USDA FoodData Central (SR Legacy)",
+      "sourceId": "174683",
+      "sourceNote": "Grapes, red or green (European type, such as Thompson seedless), raw, from USDA SR Legacy. Sugar and nutrition are per 100 g as USDA reports them. The USDA bulk density of 0.638 g/ml is a packing density, the air between the fruit included, and is rejected. A liquid density is not measured for the fruit, so the juice class (juice-sweet, about 1.05 g/ml) is used and marked estimated. Titratable acid is not in USDA and is not supplied, so the fruit carries no acid figure."
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+---
+id: classic
+label: Classic
+name: Hedgerow Sling
+subtitle: Gin and sloe gin with lemon and rich syrup, shaken over crushed ice, topped with soda and a drizzle of blackberry liqueur.
+defaultDrinks: 1
+method: shaken
+dilutionClass: shaken
+glasswareRef: hurricane
+iceStyle: crushed
+servedOverIce: true
+bitterness: low
+batchable: partial
+batchNote: >-
+  The base batches, with the site adding the water the shake would have
+  contributed. The soda and the blackberry liqueur are added per glass, and the
+  crushed ice is packed at service.
+zeroProof: false
+family: sour
+difficulty: Easy
+tags:
+  category: [cocktail]
+  origin: [british-isles]
+  method: [shaken]
+names:
+  searchOnly:
+    - hedgerow sling cocktail
+ingredients:
+  - id: gin
+    ingredientRef: gin
+    formRef: london-dry
+    amount: 30
+    unit: ml
+  - id: sloe
+    ingredientRef: sloe-gin
+    formRef: standard
+    amount: 30
+    unit: ml
+  - id: lemon
+    ingredientRef: lemon-juice
+    formRef: fresh
+    amount: 30
+    unit: ml
+  - id: syrup
+    ingredientRef: rich-simple-syrup
+    formRef: standard
+    amount: 15
+    unit: ml
+  - id: soda
+    ingredientRef: water
+    formRef: soda
+    amount: 30
+    unit: ml
+    addedAfterDilution: true
+  - id: mure
+    ingredientRef: creme-de-mure
+    formRef: standard
+    amount: 7.5
+    unit: ml
+    addedAfterDilution: true
+  - id: twist
+    ingredientRef: lemon
+    formRef: standard
+    amount: 10
+    unit: g
+    garnish: true
+    consumedFraction: 0
+    consumedFractionNote: >-
+      A lemon slice is set on the rim. The rest of the fruit is not part of the
+      drink, but it is still bought.
+steps:
+  - { id: build, durationSec: 20, type: active, phase: make }
+  - { id: shake, durationSec: 12, type: active, phase: make }
+  - { id: strain, durationSec: 15, type: active, phase: make }
+  - { id: top, durationSec: 5, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: top
+    text: >-
+      The soda and the blackberry liqueur go on after the strain. The liqueur is
+      drizzled over the top so it sits as a layer of colour on the drink rather
+      than blending into the shake.
+  - kind: pitfall
+    text: >-
+      Crushed ice that is poured in before the strain takes up room the drink
+      needs. The glass should be filled with crushed ice first and the drink
+      poured over it.
+makeAhead:
+  aheadInstructions: >-
+    The base batches with the site adding the water the shake would have
+    contributed. Keep the soda, the blackberry liqueur and the crushed ice for
+    each glass at service.
+  batchKeepDays: 1
+  batchStorage: sealed and refrigerated
+  freezable: false
+---
+
+<Step id="build">
+  Combine the <Qty ref="gin"/>, the <Qty ref="sloe"/>, the <Qty ref="lemon"/> and
+  the <Qty ref="syrup"/> in a shaker with cubed ice.
+</Step>
+
+<Step id="shake">
+  Shake for <Dur step="shake"/> until the tin is cold.
+</Step>
+
+<Step id="strain">
+  Strain over crushed ice in a tall glass filled with it.
+</Step>
+
+<Step id="top">
+  Top with the <Qty ref="soda"/> and drizzle the <Qty ref="mure"/> over the
+  surface.
+</Step>

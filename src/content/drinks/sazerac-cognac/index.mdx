@@ -1,0 +1,108 @@
+---
+id: classic
+label: Classic
+name: Cognac Sazerac
+subtitle: Cognac, sugar and Peychaud's bitters in an absinthe-rinsed glass, the form the drink took before rye.
+defaultDrinks: 1
+method: stirred
+dilutionClass: stirred
+glasswareRef: rocks
+iceStyle: none
+servedOverIce: false
+bitterness: medium
+batchable: partial
+batchNote: >-
+  The cognac, sugar and bitters batch, but the absinthe rinse is made into each
+  glass as it is poured, because a rinse left standing in a batch loses its
+  aroma and evaporates from the open glass.
+difficulty: Medium
+family: old-fashioned
+tags:
+  category: [cocktail]
+  origin: [united-states]
+  method: [stirred]
+names:
+  notToBeConfusedWith:
+    - name: Sazerac
+      note: The later rye whiskey version, which replaced the cognac in the drink's base when cognac became scarce.
+ingredients:
+  - id: rinse
+    ingredientRef: absinthe
+    formRef: standard
+    amount: 10
+    unit: ml
+    consumedFraction: 0.15
+    consumedFractionNote: >-
+      Poured into the chilled glass, swirled to coat the inside and tipped out
+      before anything else goes in. A film stays behind on the glass; the rest
+      never reaches the drink, so it is bought and measured but mostly
+      discarded rather than drunk.
+  - id: cognac
+    ingredientRef: cognac
+    formRef: standard
+    amount: 50
+    unit: ml
+  - id: sugar
+    ingredientRef: granulated-sugar
+    formRef: standard
+    amount: 4
+    unit: g
+  - id: bitters
+    ingredientRef: peychauds-bitters
+    formRef: standard
+    amount: 1.8
+    unit: ml
+  - id: lemon
+    ingredientRef: lemon
+    formRef: standard
+    amount: 40
+    unit: g
+    garnish: true
+    consumedFraction: 0
+    consumedFractionNote: >-
+      A strip of peel is cut, expressed over the surface and dropped in. The
+      rest of the lemon is not part of the drink but still has to be bought.
+steps:
+  - { id: chill, durationSec: 40, type: active, phase: prep }
+  - { id: rinse, durationSec: 15, type: active, phase: prep }
+  - { id: stir, durationSec: 25, type: active, phase: make }
+  - { id: strain, durationSec: 15, type: active, phase: make }
+  - { id: garnish, durationSec: 20, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: rinse
+    text: >-
+      The absinthe is poured into the glass and tipped out, so the glass carries
+      only a film of it. The drink is then stirred and strained into that glass,
+      which keeps the anise on the nose rather than in the drink.
+  - kind: pitfall
+    text: >-
+      The sugar has to be dissolved in the bitters and a little cognac before the
+      ice goes in. Sugar left as granules in the bottom of the mixing glass
+      reads as grit on the palate and never melts into the drink.
+---
+
+<Step id="chill">
+  Chill a rocks glass in the freezer or with cold water while the drink is made.
+</Step>
+
+<Step id="rinse">
+  Pour the <Qty ref="rinse"/> into the chilled glass, swirl it to coat the
+  inside, then tip out whatever does not cling to the glass.
+</Step>
+
+<Step id="stir">
+  Put the <Qty ref="sugar"/>, the <Qty ref="bitters"/> and the
+  <Qty ref="cognac"/> into a mixing glass with cubed ice, and stir for
+  <Dur step="stir"/>, until the sugar has melted and the glass is cold.
+</Step>
+
+<Step id="strain">
+  Strain into the absinthe-rinsed glass. Nothing is served over ice, so the
+  glass holds only the drink.
+</Step>
+
+<Step id="garnish">
+  Cut a <Len cm={5}/> strip of lemon peel, express it over the surface of the
+  drink and drop it in.
+</Step>

@@ -1,0 +1,92 @@
+---
+id: classic
+label: Classic
+name: Matador
+subtitle: Blanco tequila, pineapple juice and lime shaken with ice and strained up.
+defaultDrinks: 1
+method: shaken
+dilutionClass: shaken
+glasswareRef: coupe
+iceStyle: none
+servedOverIce: false
+bitterness: none
+batchable: full
+zeroProof: false
+family: sour
+difficulty: Easy
+tags:
+  category: [cocktail]
+  origin: [united-states]
+  method: [shaken]
+names:
+  searchOnly:
+    - tequila matador
+    - matador cocktail
+ingredients:
+  - id: tequila
+    ingredientRef: tequila
+    formRef: blanco
+    amount: 30
+    unit: ml
+  - id: pineapple
+    ingredientRef: pineapple-juice
+    formRef: fresh
+    amount: 60
+    unit: ml
+  - id: lime
+    ingredientRef: lime-juice
+    formRef: fresh
+    amount: 15
+    unit: ml
+  - id: garnish-pineapple
+    ingredientRef: pineapple
+    formRef: standard
+    amount: 40
+    unit: g
+    garnish: true
+    consumedFraction: 0
+    consumedFractionNote: >-
+      A wedge is cut from the pineapple and set on the rim. The rest of the fruit
+      is not part of the drink, but it is still bought.
+steps:
+  - { id: juice, durationSec: 45, type: active, phase: prep }
+  - { id: build, durationSec: 20, type: active, phase: make }
+  - { id: shake, durationSec: 12, type: active, phase: make }
+  - { id: strain, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: shake
+    text: >-
+      The original method is a hard shake with ice and a strain into a chilled
+      glass, with no ice left in the drink. The pineapple and lime are the only
+      sweetness and sourness, so the shake is what brings them together.
+  - kind: pitfall
+    text: >-
+      Commercial pineapple juice is often sweetened, and a sweetened juice
+      reads sweet and flat against the lime. The juice here is the only sweetener,
+      so an added syrup or a sweetened carton is a different drink.
+makeAhead:
+  aheadInstructions: >-
+    The base batches with the site adding the water the shake would have
+    contributed. Lime is the limit, so squeeze it on the day it is needed.
+  batchKeepDays: 1
+  batchStorage: sealed and refrigerated
+  freezable: false
+---
+
+<Step id="juice">
+  Squeeze the <Qty ref="lime"/> and strain out the pips and pulp.
+</Step>
+
+<Step id="build">
+  Combine the <Qty ref="tequila"/>, the <Qty ref="pineapple"/> and the
+  <Qty ref="lime"/> in a shaker with cubed ice.
+</Step>
+
+<Step id="shake">
+  Shake for <Dur step="shake"/> until the tin is cold.
+</Step>
+
+<Step id="strain">
+  Fine strain into a chilled coupe, leaving the ice shards in the shaker.
+</Step>

@@ -1,0 +1,97 @@
+---
+id: classic
+label: Classic
+name: Rum Old Fashioned
+subtitle: Aged blended rum with a little overproof white rum, falernum and rich syrup, stirred over a large cube.
+defaultDrinks: 1
+method: stirred
+dilutionClass: stirred
+glasswareRef: rocks
+iceStyle: block
+servedOverIce: true
+bitterness: medium
+batchable: full
+difficulty: Medium
+family: old-fashioned
+familyRole: riff
+derivedFrom: old-fashioned
+tags:
+  category: [cocktail]
+  origin: [caribbean]
+  method: [stirred]
+ingredients:
+  - id: rum
+    ingredientRef: dark-rum
+    formRef: standard
+    amount: 50
+    unit: ml
+  - id: white-rum
+    ingredientRef: white-rum
+    formRef: overproof
+    amount: 10
+    unit: ml
+  - id: falernum
+    ingredientRef: falernum
+    formRef: standard
+    amount: 7.5
+    unit: ml
+  - id: syrup
+    ingredientRef: rich-simple-syrup
+    formRef: standard
+    amount: 2.5
+    unit: ml
+  - id: bitters
+    ingredientRef: angostura-bitters
+    formRef: standard
+    amount: 0.9
+    unit: ml
+  - id: orange
+    ingredientRef: orange
+    formRef: standard
+    amount: 140
+    unit: g
+    garnish: true
+    consumedFraction: 0
+    consumedFractionNote: >-
+      A twist of peel is cut, expressed over the surface and dropped in. The
+      rest of the fruit is not part of the drink but still has to be bought.
+steps:
+  - { id: chill, durationSec: 40, type: active, phase: prep }
+  - { id: stir, durationSec: 25, type: active, phase: make }
+  - { id: strain, durationSec: 15, type: active, phase: make }
+  - { id: garnish, durationSec: 20, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: stir
+    text: >-
+      The rums, syrup and bitters are all spirituous or near it, so the drink
+      is stirred until cold and strained over the large cube. The falernum is
+      the one ingredient that could cloud a shake, and stirring keeps it clear.
+  - kind: pitfall
+    text: >-
+      The overproof white rum is a small measure but a strong one, and it sets
+      the drink's bite. Using a standard white rum in its place leaves the drink
+      soft and makes the blended rum taste thinner than it is.
+---
+
+<Step id="chill">
+  Chill a rocks glass with a large cube in it while the drink is made, so the
+  cube is cold and does not break up in the first sip.
+</Step>
+
+<Step id="stir">
+  Put the <Qty ref="rum"/>, the <Qty ref="white-rum"/>, the
+  <Qty ref="falernum"/>, the <Qty ref="syrup"/> and the <Qty ref="bitters"/> into
+  a mixing glass with cubed ice, and stir for <Dur step="stir"/>, until the
+  outside of the glass frosts.
+</Step>
+
+<Step id="strain">
+  Strain over the large cube in the chilled rocks glass. The cube is the only
+  ice the drink is served with.
+</Step>
+
+<Step id="garnish">
+  Cut a <Len cm={5}/> strip of orange peel, express it over the surface and drop
+  it in.
+</Step>

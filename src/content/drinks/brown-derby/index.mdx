@@ -1,0 +1,104 @@
+---
+id: classic
+label: Classic
+name: Brown Derby
+subtitle: Bourbon, fresh grapefruit and honey syrup shaken and strained up.
+defaultDrinks: 1
+method: shaken
+dilutionClass: shaken
+glasswareRef: coupe
+iceStyle: none
+servedOverIce: false
+bitterness: low
+batchable: full
+zeroProof: false
+family: sour
+difficulty: Easy
+tags:
+  category: [cocktail]
+  origin: [united-states]
+  method: [shaken]
+names:
+  alsoKnownAs:
+    - name: De Rigueur
+      note: The name the drink first appears under in cocktail books, before it took the name of the Los Angeles diner.
+  searchOnly:
+    - brown derby cocktail
+ingredients:
+  - id: bourbon
+    ingredientRef: bourbon
+    formRef: standard
+    amount: 45
+    unit: ml
+  - id: grapefruit
+    ingredientRef: grapefruit-juice
+    formRef: fresh
+    amount: 22.5
+    unit: ml
+  - id: honey
+    ingredientRef: honey-syrup
+    formRef: standard
+    amount: 22.5
+    unit: ml
+  - id: twist
+    ingredientRef: grapefruit
+    formRef: standard
+    amount: 15
+    unit: g
+    garnish: true
+    consumedFraction: 0
+    consumedFractionNote: >-
+      A strip of peel is expressed over the surface and dropped in. The rest of
+      the fruit is not part of the drink, but it is still bought.
+steps:
+  - { id: juice, durationSec: 45, type: active, phase: prep }
+  - { id: build, durationSec: 20, type: active, phase: make }
+  - { id: shake, durationSec: 12, type: active, phase: make }
+  - { id: strain, durationSec: 15, type: active, phase: make }
+  - { id: twist, durationSec: 20, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: shake
+    text: >-
+      Everything is shaken, including the honey syrup, so the sweetener is
+      fully taken in before the drink reaches the glass. The bourbon is the
+      only spirit, and the grapefruit is the only citrus, so the balance is
+      set by the grapefruit and the honey alone.
+  - kind: pitfall
+    text: >-
+      Grapefruit juice that is squeezed in advance tastes flat and bitter
+      within hours. The honey must also be dissolved as syrup before it is
+      measured, since honey straight from the jar does not blend into the cold
+      tin.
+makeAhead:
+  aheadInstructions: >-
+    The base batches with the site adding the water the shake would have
+    contributed. Grapefruit is the limit, so squeeze it on the day it is
+    needed.
+  batchKeepDays: 1
+  batchStorage: sealed and refrigerated
+  freezable: false
+---
+
+<Step id="juice">
+  Squeeze the <Qty ref="grapefruit"/> and strain out the pulp.
+</Step>
+
+<Step id="build">
+  Combine the <Qty ref="bourbon"/>, the <Qty ref="grapefruit"/> and the
+  <Qty ref="honey"/> in a shaker with cubed ice.
+</Step>
+
+<Step id="shake">
+  Shake for <Dur step="shake"/> until the tin is cold to the touch.
+</Step>
+
+<Step id="strain">
+  Double strain into a chilled coupe, catching the ice shards the shake has
+  broken off.
+</Step>
+
+<Step id="twist">
+  Cut a swathe of peel from the grapefruit, express it over the surface and
+  drop it in.
+</Step>

@@ -43,6 +43,10 @@ jobs:
       - name: Contrast
         run: npm run check:contrast
 
+      # The counts in THIRD_PARTY.md are recounted from the content, so they cannot go stale.
+      - name: Third-party notice
+        run: npm run check:notice
+
       - name: Type check
         run: npm run check
 

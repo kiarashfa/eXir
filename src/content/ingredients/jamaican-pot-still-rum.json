@@ -1,0 +1,57 @@
+{
+  "id": "jamaican-pot-still-rum",
+  "name": "Jamaican pot still rum",
+  "kind": "ingredient",
+  "category": "rum",
+  "proprietary": false,
+  "pantryStaple": false,
+  "countryOfOrigin": "Jamaica",
+  "names": {
+    "notToBeConfusedWith": [
+      {
+        "name": "Dark rum",
+        "note": "The general category. Jamaican pot still rum is a single style within it, distilled in pot stills and bottled at a much higher strength than a standard dark rum."
+      }
+    ],
+    "searchOnly": [
+      "jamaican rum",
+      "navy strength rum",
+      "smith and cross"
+    ]
+  },
+  "generalSubstitutes": [
+    {
+      "substitute": "dark-rum",
+      "note": "A standard dark rum at forty per cent is a much gentler spirit; a drink built on navy strength Jamaican rum loses its ester character and most of its strength with it."
+    }
+  ],
+  "forms": [
+    {
+      "id": "navy-strength",
+      "label": "Navy strength, 57%",
+      "proseName": "Jamaican pot still rum",
+      "per100Basis": "ml",
+      "abvPercent": 57,
+      "densityGPerMl": 0.93,
+      "densitySource": "estimated",
+      "sugarGPer100": 0,
+      "acidPercent": 0,
+      "nutritionPer100g": {
+        "kcal": 339,
+        "carbohydrateG": 0,
+        "sugarsG": 0,
+        "proteinG": 0,
+        "fatG": 0,
+        "saturatedFatG": 0,
+        "fibreG": 0,
+        "sodiumMg": 0
+      },
+      "animalOrigin": "none",
+      "allergenTags": [],
+      "containsCaffeine": false,
+      "sourceDataset": "Producer published figures",
+      "sourceId": "diffordsguide.com/beer-wine-spirits/688",
+      "sourceNote": "The reference bottle is Smith & Cross Traditional Pot Still Navy Strength, which the Kingston Negroni page names and which is distilled at the Hampden Estate. The listing states 57% alc./vol. (114 proof) and residual sugar of 0 g per litre, and gives the producer as Hampden Distillery. The density is not published, so the spirit-high class (0.93 g/ml, for spirits of 50% and above) is used and marked estimated. The energy figure is not published either: it is derived at seven kilocalories per gram of ethanol, which is 0.57 of 107.5 ml per 100 g at that density, giving 339 kcal per 100 g, and is marked here as derived rather than measured. A lighter, unaged or less pungent Jamaican rum is a different bottle and does not share these figures."
+    }
+  ]
+}

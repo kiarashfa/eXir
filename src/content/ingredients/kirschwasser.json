@@ -1,0 +1,36 @@
+{
+  "id": "kirschwasser",
+  "name": "Kirschwasser",
+  "kind": "ingredient",
+  "category": "brandy",
+  "proprietary": false,
+  "pantryStaple": false,
+  "names": {
+    "notToBeConfusedWith": [
+      {
+        "name": "Cherry liqueur",
+        "note": "A sweetened cherry liqueur at roughly half the strength; kirschwasser is an unsweetened clear spirit distilled from cherries, so the two are not interchangeable in a recipe that calls for a dry cherry spirit."
+      }
+    ],
+    "searchOnly": ["kirsch", "cherry brandy kirsch", "kirschwasser cherry brandy"]
+  },
+  "forms": [
+    {
+      "id": "standard",
+      "label": "Standard",
+      "proseName": "kirschwasser",
+      "abvPercent": 40,
+      "densityGPerMl": 0.95,
+      "densitySource": "estimated",
+      "sugarGPer100": 0,
+      "acidPercent": 0,
+      "animalOrigin": "varies",
+      "animalOriginNote": "A distilled fruit spirit normally carries no animal input, but the producer's fining and filtration were not verified, so the field reports that it varies rather than stating none.",
+      "allergenTags": [],
+      "containsCaffeine": false,
+      "sourceDataset": "Wikipedia, Kirsch",
+      "sourceId": "Kirsch",
+      "sourceNote": "The strength is the low end of the 40 to 50 per cent range the article gives for kirschwasser, which is typically made from double-distilled morello cherries. The article describes kirschwasser as not sweet, so the sugar is entered as zero. The density is taken from the distilled spirit class (spirit-40, about 0.95 g/ml) and marked estimated, because no measured figure for kirschwasser is in any dataset held here. Producers bottle between the 40 and 50 per cent range, so a bottle's strength may differ from this figure."
+    }
+  ]
+}

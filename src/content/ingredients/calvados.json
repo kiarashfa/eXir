@@ -1,0 +1,55 @@
+{
+  "id": "calvados",
+  "name": "Calvados",
+  "kind": "ingredient",
+  "category": "calvados",
+  "countryOfOrigin": "France",
+  "proprietary": false,
+  "pantryStaple": false,
+  "names": {
+    "notToBeConfusedWith": [
+      {
+        "name": "Applejack",
+        "note": "The American apple brandy, a different spirit with its own make and a different reference bottle; a recipe that names calvados does not take applejack in its place."
+      },
+      {
+        "name": "Pommeau",
+        "note": "A fortified blend of apple juice and apple brandy, not a spirit, and a different drink entirely."
+      }
+    ]
+  },
+  "generalSubstitutes": [
+    {
+      "substitute": "applejack",
+      "note": "The American apple brandy. Rounder and less dry than calvados in most bottlings, so a drink built on calvados reads somewhat lighter in apple with it."
+    }
+  ],
+  "forms": [
+    {
+      "id": "standard",
+      "label": "Standard",
+      "proseName": "calvados",
+      "abvPercent": 40,
+      "densityGPerMl": 0.95,
+      "densitySource": "estimated",
+      "sugarGPer100": 0,
+      "acidPercent": 0,
+      "nutritionPer100g": {
+        "kcal": 231,
+        "carbohydrateG": 0,
+        "sugarsG": 0,
+        "proteinG": 0,
+        "fatG": 0,
+        "saturatedFatG": 0,
+        "fibreG": 0,
+        "sodiumMg": 1
+      },
+      "animalOrigin": "none",
+      "allergenTags": [],
+      "containsCaffeine": false,
+      "sourceDataset": "USDA FoodData Central (Survey (FNDDS))",
+      "sourceId": "2710699",
+      "sourceNote": "Strength is 40%, the bottling strength the appellation's marketing rule is taken to require. The Business France page for Calvados Pays d'Auge gives the bottling strength in a caption as forty degrees, and the French appellation specification states a minimum of 40% alc./vol. at marketing; that minimum sentence was not itself read for this record, so treat the strength as the standard bottling figure rather than a checked legal text. The appellation requires at least two years in French oak casks (Difford's encyclopedia, which also records that no sugar may be added after the fruit's own sugars). The kilocalories and carbohydrate are the USDA brandy figure, the same record the cognac form cites. The density is not published, so the spirit-40 class is used and marked estimated. No producer sugar or acid figure is given, so acidPercent is set to zero only because a distilled spirit carries none; the sugar figure is the appellation's no-added-sugar rule, not a measurement. Older or sweetened bottlings are outside this record."
+    }
+  ]
+}

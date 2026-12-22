@@ -1,0 +1,114 @@
+---
+id: classic
+label: Classic
+name: Brandy Daisy
+subtitle: Cognac, yellow Chartreuse, lemon and rich syrup stirred and poured over crushed ice, then topped with soda.
+defaultDrinks: 1
+method: stirred
+dilutionClass: stirred
+glasswareRef: wine-red
+iceStyle: crushed
+servedOverIce: true
+bitterness: low
+batchable: partial
+batchNote: >-
+  The base batches, with the site adding the water the stir would have
+  contributed. The soda and the crushed ice are added per glass at service,
+  because soda poured into a batch loses its fizz before it is served.
+zeroProof: false
+family: sour
+difficulty: Easy
+tags:
+  category: [cocktail]
+  origin: [united-states]
+  method: [stirred]
+names:
+  notToBeConfusedWith:
+    - name: Daiquiri
+      note: A rum sour that is shaken and served up, with no liqueur and no soda. The two names differ by a syllable, and the drinks are built in unrelated ways.
+  searchOnly:
+    - brandy daisy cocktail
+ingredients:
+  - id: cognac
+    ingredientRef: cognac
+    formRef: standard
+    amount: 45
+    unit: ml
+  - id: chartreuse
+    ingredientRef: yellow-chartreuse
+    formRef: standard
+    amount: 20
+    unit: ml
+  - id: lemon
+    ingredientRef: lemon-juice
+    formRef: fresh
+    amount: 15
+    unit: ml
+  - id: syrup
+    ingredientRef: rich-simple-syrup
+    formRef: standard
+    amount: 10
+    unit: ml
+  - id: soda
+    ingredientRef: water
+    formRef: soda
+    amount: 10
+    unit: ml
+    addedAfterDilution: true
+  - id: mint
+    ingredientRef: mint
+    formRef: fresh
+    amount: 2
+    unit: g
+    garnish: true
+    consumedFraction: 0
+    consumedFractionNote: >-
+      A sprig is set in the glass against the ice. The leaves stay on the outside
+      of the drink, so none of the mass reaches it.
+steps:
+  - { id: build, durationSec: 20, type: active, phase: make }
+  - { id: stir, durationSec: 25, type: active, phase: make }
+  - { id: strain, durationSec: 15, type: active, phase: make }
+  - { id: top, durationSec: 5, type: active, phase: make }
+  - { id: mint, durationSec: 20, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: stir
+    text: >-
+      The spirit, the liqueur, the lemon and the syrup are stirred over ice, as
+      the published recipes give them, and poured over crushed ice. The crushed
+      ice is what the drink is served over, so the glass is filled with it.
+  - kind: pitfall
+    text: >-
+      The soda goes into the glass after the strain, never into the mixing glass,
+      because it has to reach the drink without being stirred back out of it.
+makeAhead:
+  aheadInstructions: >-
+    The base batches with the site adding the water the stir would have
+    contributed. Keep the soda and the crushed ice for each glass at service.
+  batchKeepDays: 1
+  batchStorage: sealed and refrigerated
+  freezable: false
+---
+
+<Step id="build">
+  Combine the <Qty ref="cognac"/>, the <Qty ref="chartreuse"/>, the
+  <Qty ref="lemon"/> and the <Qty ref="syrup"/> in a mixing glass with cubed ice.
+</Step>
+
+<Step id="stir">
+  Stir for <Dur step="stir"/> until the glass is cold.
+</Step>
+
+<Step id="strain">
+  Strain into a wine glass filled with crushed ice.
+</Step>
+
+<Step id="top">
+  Top with the <Qty ref="soda"/> from a siphon and stir briefly.
+</Step>
+
+<Step id="mint">
+  Slap the <Qty ref="mint"/> once between the palms and set the sprig in the
+  glass against the ice.
+</Step>

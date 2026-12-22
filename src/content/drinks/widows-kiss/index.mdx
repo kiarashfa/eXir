@@ -1,0 +1,76 @@
+---
+id: classic
+label: Classic
+name: Widow's Kiss
+subtitle: Calvados with Bénédictine and yellow Chartreuse in a two-to-one-to-one balance, stirred and served up.
+defaultDrinks: 1
+method: stirred
+dilutionClass: stirred
+glasswareRef: coupe
+iceStyle: none
+servedOverIce: false
+bitterness: medium
+batchable: full
+difficulty: Easy
+family: old-fashioned
+tags:
+  category: [cocktail]
+  origin: [united-states]
+  method: [stirred]
+ingredients:
+  - id: calvados
+    ingredientRef: calvados
+    formRef: standard
+    amount: 45
+    unit: ml
+  - id: benedictine
+    ingredientRef: benedictine
+    formRef: standard
+    amount: 22.5
+    unit: ml
+  - id: chartreuse
+    ingredientRef: yellow-chartreuse
+    formRef: standard
+    amount: 22.5
+    unit: ml
+  - id: bitters
+    ingredientRef: angostura-bitters
+    formRef: standard
+    amount: 1.8
+    unit: ml
+steps:
+  - { id: chill, durationSec: 40, type: active, phase: prep }
+  - { id: stir, durationSec: 25, type: active, phase: make }
+  - { id: strain, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: stir
+    text: >-
+      Every ingredient is clear and spirituous, so the drink is stirred and
+      strained up. The original recipe was shaken, and the stirred version is kept
+      here because a shake gives the drink a frothy surface that the apple
+      brandy and the two liqueurs do not need.
+  - kind: pitfall
+    text: >-
+      The two liqueurs are sweet and sit close together, and the apple brandy
+      is the only thing in the glass that is dry. Measuring the liqueurs by eye
+      rather than by the millilitre is how the drink ends up tasting of
+      Bénédictine alone.
+---
+
+<Step id="chill">
+  Chill a coupe with cold water or cubed ice while the drink is made, then
+  empty it so the glass is cold and dry when the drink goes in.
+</Step>
+
+<Step id="stir">
+  Put the <Qty ref="calvados"/>, the <Qty ref="benedictine"/>, the
+  <Qty ref="chartreuse"/> and the <Qty ref="bitters"/> into a mixing glass with
+  cubed ice, and stir for <Dur step="stir"/>, until the glass frosts on the
+  outside.
+</Step>
+
+<Step id="strain">
+  Strain into the chilled coupe. Nothing is served over ice, and the drink
+  takes no garnish, so the glass holds only the drink.
+</Step>

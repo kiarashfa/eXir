@@ -1,0 +1,119 @@
+---
+id: classic
+label: Classic
+name: Bitter Mai Tai
+subtitle: Campari in place of the Mai Tai's orange-and-almond base, shaken and strained over crushed ice.
+defaultDrinks: 1
+method: shaken
+dilutionClass: shaken
+glasswareRef: double-rocks
+iceStyle: crushed
+servedOverIce: true
+bitterness: high
+batchable: partial
+batchNote: >-
+  The base batches, with the site adding the water the shake would have
+  contributed. The crushed ice is packed into each glass at service, because
+  ice held in a batch melts into the drink before it is poured.
+zeroProof: false
+family: sour
+familyRole: descendant
+derivedFrom: mai-tai
+difficulty: Medium
+tags:
+  category: [cocktail]
+  origin: [united-states]
+  method: [shaken]
+names:
+  notToBeConfusedWith:
+    - name: Mai Tai
+      note: The rum sour with orange curaçao and orgeat that this version takes as its base, without the Campari bitter.
+  searchOnly:
+    - bitter mai-tai
+ingredients:
+  - id: campari
+    ingredientRef: campari
+    formRef: standard
+    amount: 45
+    unit: ml
+  - id: rum
+    ingredientRef: dark-rum
+    formRef: standard
+    amount: 22.5
+    unit: ml
+  - id: curacao
+    ingredientRef: orange-curacao
+    formRef: standard
+    amount: 15
+    unit: ml
+  - id: orgeat
+    ingredientRef: orgeat
+    formRef: standard
+    amount: 22.5
+    unit: ml
+  - id: lime
+    ingredientRef: lime-juice
+    formRef: fresh
+    amount: 30
+    unit: ml
+  - id: mint
+    ingredientRef: mint
+    formRef: fresh
+    amount: 3
+    unit: g
+    garnish: true
+    consumedFraction: 0
+    consumedFractionNote: >-
+      A bouquet of mint is slapped once over the glass and set in it. The leaves
+      stay on the outside of the drink, so none of the mass reaches the glass.
+steps:
+  - { id: juice, durationSec: 45, type: active, phase: prep }
+  - { id: build, durationSec: 20, type: active, phase: make }
+  - { id: shake, durationSec: 12, type: active, phase: make }
+  - { id: strain, durationSec: 15, type: active, phase: make }
+  - { id: mint, durationSec: 20, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: strain
+    text: >-
+      The drink is strained over crushed ice rather than cubed ice, because the
+      crushed ice fills the glass around the drink and chills it at once. A
+      large cube would leave the drink standing in its own melt.
+  - kind: pitfall
+    text: >-
+      The Campari is the drink's only bitter element, so a lighter aperitivo in
+      its place leaves a rum sour with orgeat and curaçao, which is the Mai Tai
+      and not this drink.
+makeAhead:
+  aheadInstructions: >-
+    The base batches with the site adding the water the shake would have
+    contributed. Lime is the limit, so squeeze it on the day, and pack the
+    crushed ice into each glass at service.
+  batchKeepDays: 1
+  batchStorage: sealed and refrigerated
+  freezable: false
+---
+
+<Step id="juice">
+  Squeeze the <Qty ref="lime"/> and strain out the pips and pulp.
+</Step>
+
+<Step id="build">
+  Combine the <Qty ref="campari"/>, the <Qty ref="rum"/>, the
+  <Qty ref="curacao"/>, the <Qty ref="orgeat"/> and the <Qty ref="lime"/> in a
+  shaker with cubed ice.
+</Step>
+
+<Step id="shake">
+  Shake for <Dur step="shake"/> until the tin is cold.
+</Step>
+
+<Step id="strain">
+  Strain over crushed ice in a pre-chilled double old fashioned glass, keeping
+  the ice shards out of the drink.
+</Step>
+
+<Step id="mint">
+  Slap the <Qty ref="mint"/> once between the palms to release the oils,
+  set it in the glass against the ice and garnish with a lime wheel.
+</Step>

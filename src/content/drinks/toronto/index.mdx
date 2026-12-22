@@ -1,0 +1,89 @@
+---
+id: classic
+label: Classic
+name: Toronto
+subtitle: Rye whiskey with Fernet-Branca, demerara syrup and Angostura, stirred and served up.
+defaultDrinks: 1
+method: stirred
+dilutionClass: stirred
+glasswareRef: coupe
+iceStyle: none
+servedOverIce: false
+bitterness: high
+batchable: full
+difficulty: Easy
+family: old-fashioned
+tags:
+  category: [cocktail]
+  origin: [international]
+  method: [stirred]
+ingredients:
+  - id: rye
+    ingredientRef: rye
+    formRef: standard
+    amount: 60
+    unit: ml
+  - id: fernet
+    ingredientRef: fernet-branca
+    formRef: standard
+    amount: 7.5
+    unit: ml
+  - id: syrup
+    ingredientRef: demerara-syrup
+    formRef: standard
+    amount: 7.5
+    unit: ml
+  - id: bitters
+    ingredientRef: angostura-bitters
+    formRef: standard
+    amount: 1.8
+    unit: ml
+  - id: orange
+    ingredientRef: orange
+    formRef: standard
+    amount: 140
+    unit: g
+    garnish: true
+    consumedFraction: 0
+    consumedFractionNote: >-
+      A strip of peel is cut, expressed over the surface and dropped in. The
+      rest of the fruit is not part of the drink but still has to be bought.
+steps:
+  - { id: chill, durationSec: 40, type: active, phase: prep }
+  - { id: stir, durationSec: 25, type: active, phase: make }
+  - { id: strain, durationSec: 15, type: active, phase: make }
+  - { id: garnish, durationSec: 20, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: stir
+    text: >-
+      Everything in the glass is spirituous, so the drink is stirred and
+      strained rather than shaken. The Fernet is strong and bitter, and a
+      shake would add an aerated texture that dulls its finish.
+  - kind: pitfall
+    text: >-
+      Fernet-Branca is the dominant flavour at this measure. A lighter hand
+      with it leaves a drink that tastes like a rye Old Fashioned, and a
+      heavier one buries the whisky entirely.
+---
+
+<Step id="chill">
+  Chill a coupe with cold water or cubed ice while the drink is made, then
+  empty it so the glass is cold and dry when the drink goes in.
+</Step>
+
+<Step id="stir">
+  Put the <Qty ref="rye"/>, the <Qty ref="fernet"/>, the <Qty ref="syrup"/> and
+  the <Qty ref="bitters"/> into a mixing glass with cubed ice, and stir for
+  <Dur step="stir"/>, until the outside of the glass is cold to hold.
+</Step>
+
+<Step id="strain">
+  Strain into the chilled coupe. The drink is served up, so the glass holds
+  only the drink.
+</Step>
+
+<Step id="garnish">
+  Cut a <Len cm={5}/> strip of orange peel, express it over the surface of
+  the drink and drop it in.
+</Step>

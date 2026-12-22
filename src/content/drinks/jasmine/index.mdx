@@ -1,0 +1,105 @@
+---
+id: classic
+label: Classic
+name: Jasmine
+subtitle: Gin, lemon, Cointreau and Campari shaken and served up with a lemon twist.
+defaultDrinks: 1
+method: shaken
+dilutionClass: shaken
+glasswareRef: coupe
+iceStyle: none
+servedOverIce: false
+bitterness: medium
+batchable: full
+zeroProof: false
+family: sour
+familyRole: descendant
+derivedFrom: pegu-club
+difficulty: Easy
+tags:
+  category: [cocktail]
+  origin: [united-states]
+  method: [shaken]
+names:
+  searchOnly:
+    - jasmin cocktail
+ingredients:
+  - id: gin
+    ingredientRef: gin
+    formRef: london-dry
+    amount: 45
+    unit: ml
+  - id: lemon
+    ingredientRef: lemon-juice
+    formRef: fresh
+    amount: 22.5
+    unit: ml
+  - id: cointreau
+    ingredientRef: orange-liqueur
+    formRef: standard
+    amount: 7.5
+    unit: ml
+  - id: campari
+    ingredientRef: campari
+    formRef: standard
+    amount: 7.5
+    unit: ml
+  - id: twist
+    ingredientRef: lemon
+    formRef: standard
+    amount: 10
+    unit: g
+    garnish: true
+    consumedFraction: 0
+    consumedFractionNote: >-
+      A strip of peel is expressed over the surface and dropped in. The rest of
+      the fruit is not part of the drink, but it is still bought.
+steps:
+  - { id: juice, durationSec: 45, type: active, phase: prep }
+  - { id: build, durationSec: 20, type: active, phase: make }
+  - { id: shake, durationSec: 12, type: active, phase: make }
+  - { id: strain, durationSec: 15, type: active, phase: make }
+  - { id: twist, durationSec: 20, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: shake
+    text: >-
+      The Campari goes into the shake with the other ingredients rather than
+      being floated on top. Its measure is small, so it sets the colour and the
+      bitter edge of the drink rather than a flavour of its own, and that only
+      happens when it is blended through the chilled liquid.
+  - kind: pitfall
+    text: >-
+      Lemon juice squeezed the day before reads duller than fresh, and the drink
+      has little else to hide that. The lemon is squeezed for the drink on the
+      day it is made.
+makeAhead:
+  aheadInstructions: >-
+    The base batches with the site adding the water the shake would have
+    contributed. Lemon is the limit, so squeeze it on the day it is needed.
+  batchKeepDays: 1
+  batchStorage: sealed and refrigerated
+  freezable: false
+---
+
+<Step id="juice">
+  Squeeze the <Qty ref="lemon"/> and strain out the pips and pulp.
+</Step>
+
+<Step id="build">
+  Combine the <Qty ref="gin"/>, the <Qty ref="lemon"/>, the
+  <Qty ref="cointreau"/> and the <Qty ref="campari"/> in a shaker with cubed ice.
+</Step>
+
+<Step id="shake">
+  Shake for <Dur step="shake"/> until the tin is cold.
+</Step>
+
+<Step id="strain">
+  Strain into a chilled coupe, leaving the ice shards in the shaker.
+</Step>
+
+<Step id="twist">
+  Cut a swathe of peel from the lemon, express it over the surface and drop it
+  in.
+</Step>

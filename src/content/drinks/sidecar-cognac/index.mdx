@@ -1,0 +1,111 @@
+---
+id: classic
+label: Classic
+name: Champs-Élysées
+subtitle: Cognac, green Chartreuse, lemon and rich syrup shaken and served up with a lemon twist.
+defaultDrinks: 1
+method: shaken
+dilutionClass: shaken
+glasswareRef: coupe
+iceStyle: none
+servedOverIce: false
+bitterness: medium
+batchable: full
+zeroProof: false
+family: sour
+familyRole: descendant
+derivedFrom: sidecar
+difficulty: Easy
+tags:
+  category: [cocktail]
+  origin: [france]
+  method: [shaken]
+names:
+  searchOnly:
+    - champs elysees
+    - champs-elysees cocktail
+ingredients:
+  - id: cognac
+    ingredientRef: cognac
+    formRef: standard
+    amount: 45
+    unit: ml
+  - id: chartreuse
+    ingredientRef: green-chartreuse
+    formRef: standard
+    amount: 10
+    unit: ml
+  - id: lemon
+    ingredientRef: lemon-juice
+    formRef: fresh
+    amount: 20
+    unit: ml
+  - id: syrup
+    ingredientRef: rich-simple-syrup
+    formRef: standard
+    amount: 15
+    unit: ml
+  - id: bitters
+    ingredientRef: angostura-bitters
+    formRef: standard
+    amount: 0.9
+    unit: ml
+  - id: twist
+    ingredientRef: lemon
+    formRef: standard
+    amount: 10
+    unit: g
+    garnish: true
+    consumedFraction: 0
+    consumedFractionNote: >-
+      A strip of peel is expressed over the surface and dropped in. The rest of
+      the fruit is not part of the drink, but it is still bought.
+steps:
+  - { id: juice, durationSec: 45, type: active, phase: prep }
+  - { id: build, durationSec: 20, type: active, phase: make }
+  - { id: shake, durationSec: 12, type: active, phase: make }
+  - { id: strain, durationSec: 15, type: active, phase: make }
+  - { id: twist, durationSec: 20, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: shake
+    text: >-
+      The Chartreuse is a small measure against the cognac, so it sets the herbal
+      edge of the drink rather than its sweetness. The bitters go in with the rest
+      and are not dashed on top.
+  - kind: pitfall
+    text: >-
+      Green and yellow Chartreuse are not interchangeable here. The green is the
+      stronger and more herbal of the two, and the recipe's balance was set against
+      it, so a yellow bottle makes a milder drink than the one described.
+makeAhead:
+  aheadInstructions: >-
+    The base batches with the site adding the water the shake would have
+    contributed. Lemon is the limit, so squeeze it on the day it is needed.
+  batchKeepDays: 1
+  batchStorage: sealed and refrigerated
+  freezable: false
+---
+
+<Step id="juice">
+  Squeeze the <Qty ref="lemon"/> and strain out the pips and pulp.
+</Step>
+
+<Step id="build">
+  Combine the <Qty ref="cognac"/>, the <Qty ref="chartreuse"/>, the
+  <Qty ref="lemon"/>, the <Qty ref="syrup"/> and the <Qty ref="bitters"/> in a
+  shaker with cubed ice.
+</Step>
+
+<Step id="shake">
+  Shake for <Dur step="shake"/> until the tin is cold.
+</Step>
+
+<Step id="strain">
+  Double strain into a chilled coupe, leaving the ice shards in the shaker.
+</Step>
+
+<Step id="twist">
+  Cut a swathe of peel from the lemon, express it over the surface and drop it
+  in.
+</Step>

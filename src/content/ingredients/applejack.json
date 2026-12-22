@@ -1,0 +1,56 @@
+{
+  "id": "applejack",
+  "name": "Applejack",
+  "kind": "ingredient",
+  "category": "brandy",
+  "proprietary": false,
+  "pantryStaple": false,
+  "countryOfOrigin": "United States",
+  "names": {
+    "notToBeConfusedWith": [
+      {
+        "name": "Calvados",
+        "note": "French apple brandy under its own appellation rules, a different spirit from the American applejack it is sometimes substituted for."
+      }
+    ],
+    "searchOnly": [
+      "apple jack",
+      "apple brandy",
+      "applejack brandy"
+    ]
+  },
+  "generalSubstitutes": [
+    {
+      "substitute": "calvados",
+      "note": "The French apple brandy. Substituting it moves a drink built on applejack toward a different spirit, though the apple character is shared."
+    }
+  ],
+  "forms": [
+    {
+      "id": "standard",
+      "label": "Blended, 40%",
+      "proseName": "applejack",
+      "abvPercent": 40,
+      "densityGPerMl": 0.95,
+      "densitySource": "estimated",
+      "sugarGPer100": 0,
+      "acidPercent": 0,
+      "nutritionPer100g": {
+        "kcal": 231,
+        "carbohydrateG": 0,
+        "sugarsG": 0,
+        "proteinG": 0,
+        "fatG": 0,
+        "saturatedFatG": 0,
+        "fibreG": 0,
+        "sodiumMg": 1
+      },
+      "animalOrigin": "none",
+      "allergenTags": [],
+      "containsCaffeine": false,
+      "sourceDataset": "Producer published figures",
+      "sourceId": "diffordsguide.com/beer-wine-spirits/574",
+      "sourceNote": "The reference bottle is Laird & Company's blended applejack, which the Diamondback page prefers by name. Its listing states 40% alc./vol. (80 proof) and residual sugar of 0 g per litre, the blend being 35 per cent apple brandy aged three to four years in charred oak and 65 per cent neutral grain spirit. The sugar and strength figures are taken as stated. The density is not published, so the spirit-40 class (0.95 g/ml) is used and marked estimated. The kilocalories are the USDA brandy figure, 231 kcal per 100 g with no carbohydrate, the same record the cognac form cites, because a generic apple brandy has no other figure. A straight, unblended applejack at a higher proof would move the strength and every figure that follows it, and is a different bottle this record does not describe."
+    }
+  ]
+}

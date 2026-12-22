@@ -22,6 +22,8 @@ export interface Candidate {
   title: string;
   pageId: number;
   url: string;
+  /** A 1600px copy, for review sheets: originals run past 100 MB. */
+  previewUrl: string;
   descriptionUrl: string;
   width: number;
   height: number;
@@ -39,6 +41,7 @@ export interface Candidate {
 
 interface ApiImageInfo {
   url: string;
+  thumburl?: string;
   descriptionurl: string;
   width: number;
   height: number;
@@ -71,6 +74,7 @@ function toCandidate(page: ApiPage): Candidate | null {
     title: page.title,
     pageId: page.pageid,
     url: info.url,
+    previewUrl: info.thumburl ?? info.url,
     descriptionUrl: info.descriptionurl,
     width: info.width,
     height: info.height,

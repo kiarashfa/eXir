@@ -57,16 +57,24 @@ const groups: Array<{ title: string; note: string; sources: Source[] }> = [
       {
         name: 'Wikimedia Commons',
         url: 'https://commons.wikimedia.org/',
-        gives: 'Every photograph on the site, chosen by hand and put through one treatment.',
+        gives: 'Most photographs on the site. Each is put through one treatment.',
         terms:
           'Per-file licences. Cropping and grading makes an adaptation, so a share-alike file obliges the result and the change is named in that image’s own credit.',
         tag: 'per file',
       },
       {
+        name: 'Openverse',
+        url: 'https://openverse.org/',
+        gives:
+          'Photographs that Commons does not have, mostly from Flickr. Each licence is checked on the photograph’s own page.',
+        terms:
+          'Per-file licences. No non-commercial or no-derivatives work is used, and the title, author and licence travel with the image.',
+        tag: 'per file',
+      },
+      {
         name: 'Open Food Facts',
         url: 'https://world.openfoodfacts.org/',
-        gives:
-          'Composition for branded products no dataset carries, and images where Commons has none.',
+        gives: 'Composition for branded products no dataset carries.',
         terms: 'Database contents under the Open Database Licence: attribution and share-alike.',
         tag: 'ODbL',
       },
@@ -90,6 +98,13 @@ const groups: Array<{ title: string; note: string; sources: Source[] }> = [
           'Alcohol content and sugar for proprietary products, where the producer publishes them and no dataset carries the product.',
         terms:
           'Cited as published, on the ingredient’s own page. The site computes from them and never reproduces a producer’s arithmetic.',
+        tag: 'cited',
+      },
+      {
+        name: 'Other published references',
+        gives:
+          'Composition where no dataset or producer covers a product: retailers’ listings, drinks guides such as Difford’s Guide and VinePair, Wikipedia, published research, food-composition references and standard ethanol-water tables.',
+        terms: 'Cited on the ingredient’s own page.',
         tag: 'cited',
       },
       {

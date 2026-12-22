@@ -1,0 +1,107 @@
+---
+id: classic
+label: Classic
+name: Aperol Sour
+subtitle: Aperol, gin, lemon, syrup and egg white dry shaken, shaken with ice and served up.
+defaultDrinks: 1
+method: shaken
+dilutionClass: shaken-long
+glasswareRef: rocks
+iceStyle: none
+servedOverIce: false
+bitterness: low
+batchable: none
+zeroProof: false
+family: sour
+difficulty: Easy
+tags:
+  category: [cocktail]
+  origin: [italy]
+  method: [shaken]
+names:
+  searchOnly:
+    - aperol sour cocktail
+ingredients:
+  - id: aperol
+    ingredientRef: aperol
+    formRef: standard
+    amount: 60
+    unit: ml
+  - id: gin
+    ingredientRef: gin
+    formRef: london-dry
+    amount: 15
+    unit: ml
+  - id: lemon
+    ingredientRef: lemon-juice
+    formRef: fresh
+    amount: 22.5
+    unit: ml
+  - id: syrup
+    ingredientRef: simple-syrup
+    formRef: standard
+    amount: 15
+    unit: ml
+  - id: egg
+    ingredientRef: egg
+    formRef: white
+    amount: 30
+    unit: ml
+  - id: twist
+    ingredientRef: lemon
+    formRef: standard
+    amount: 10
+    unit: g
+    garnish: true
+    consumedFraction: 0
+    consumedFractionNote: >-
+      A strip of peel is expressed over the surface and dropped in. The rest of
+      the fruit is not part of the drink, but it is still bought.
+steps:
+  - { id: juice, durationSec: 45, type: active, phase: prep }
+  - { id: dry, durationSec: 20, type: active, phase: make }
+  - { id: shake, durationSec: 14, type: active, phase: make }
+  - { id: strain, durationSec: 15, type: active, phase: make }
+  - { id: twist, durationSec: 20, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: dry
+    text: >-
+      The egg is shaken first with no ice, which is what builds the foam. The
+      ice goes in only for the second shake, so the foam is already formed
+      when the drink is chilled and strained.
+  - kind: pitfall
+    text: >-
+      A dry shake that is too short leaves the egg white thin and the drink
+      without its foam. The white has to be whisked before the ice goes in,
+      because ice cools the egg and stops it from aerating.
+makeAhead:
+  aheadInstructions: >-
+    Not suited to batching. The egg white and the lemon both lose their
+    character within hours, and the foam only forms properly when the drink is
+    shaken for each glass.
+---
+
+<Step id="juice">
+  Squeeze the <Qty ref="lemon"/> and strain out the pips and pulp.
+</Step>
+
+<Step id="dry">
+  Combine the <Qty ref="aperol"/>, the <Qty ref="gin"/>, the <Qty ref="lemon"/>,
+  the <Qty ref="syrup"/> and the <Qty ref="egg"/> in a shaker with no ice. Dry
+  shake for <Dur step="dry"/> until the white is foamy.
+</Step>
+
+<Step id="shake">
+  Add cubed ice to the shaker and shake for <Dur step="shake"/> until the tin is
+  cold.
+</Step>
+
+<Step id="strain">
+  Double strain into a chilled rocks glass, leaving the ice shards in the shaker.
+</Step>
+
+<Step id="twist">
+  Cut a swathe of peel from the lemon, express it over the surface and drop it
+  in.
+</Step>

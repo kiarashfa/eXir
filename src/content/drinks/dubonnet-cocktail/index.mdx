@@ -1,0 +1,80 @@
+---
+id: classic
+label: Classic
+name: Dubonnet Cocktail
+subtitle: Gin and Dubonnet Rouge in equal measure, stirred and served up with a lemon twist.
+defaultDrinks: 1
+method: stirred
+dilutionClass: stirred
+glasswareRef: coupe
+iceStyle: none
+servedOverIce: false
+bitterness: low
+batchable: full
+difficulty: Easy
+family: old-fashioned
+tags:
+  category: [cocktail]
+  origin: [british-isles]
+  method: [stirred]
+ingredients:
+  - id: gin
+    ingredientRef: gin
+    formRef: london-dry
+    amount: 45
+    unit: ml
+  - id: dubonnet
+    ingredientRef: dubonnet
+    formRef: standard
+    amount: 45
+    unit: ml
+  - id: lemon
+    ingredientRef: lemon
+    formRef: standard
+    amount: 40
+    unit: g
+    garnish: true
+    consumedFraction: 0
+    consumedFractionNote: >-
+      A strip of peel is cut, expressed over the surface and dropped in. The
+      rest of the lemon is not part of the drink but still has to be bought.
+steps:
+  - { id: chill, durationSec: 40, type: active, phase: prep }
+  - { id: stir, durationSec: 25, type: active, phase: make }
+  - { id: strain, durationSec: 15, type: active, phase: make }
+  - { id: garnish, durationSec: 20, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: stir
+    text: >-
+      The gin and the wine-based aperitif are both clear, so the drink is
+      stirred to chill and dilute it rather than shaken. A shake would turn the
+      same two ingredients into a different, lighter drink that the older
+      recipe books call by another name.
+  - kind: pitfall
+    text: >-
+      Dubonnet is wine, and an opened bottle kept warm loses its fresh
+      sweetness within weeks. The drink then tastes flat and bitter, and the
+      fault is usually put down to the gin.
+---
+
+<Step id="chill">
+  Chill a coupe with cold water or cubed ice while the drink is made, then
+  empty it so the glass is cold and dry when the drink goes in.
+</Step>
+
+<Step id="stir">
+  Put the <Qty ref="gin"/> and the <Qty ref="dubonnet"/> into a mixing glass
+  with cubed ice, and stir for <Dur step="stir"/>, until the glass frosts on
+  the outside.
+</Step>
+
+<Step id="strain">
+  Strain into the chilled coupe. Nothing is served over ice, so the glass
+  holds only the drink.
+</Step>
+
+<Step id="garnish">
+  Cut a <Len cm={5}/> strip of lemon peel, express it over the surface of the
+  drink and drop it in.
+</Step>

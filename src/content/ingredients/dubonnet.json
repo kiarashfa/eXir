@@ -1,0 +1,43 @@
+{
+  "id": "dubonnet",
+  "name": "Dubonnet",
+  "kind": "ingredient",
+  "category": "quinquina",
+  "proprietary": true,
+  "producer": "Pernod Ricard",
+  "countryOfOrigin": "France",
+  "pantryStaple": false,
+  "names": {
+    "notToBeConfusedWith": [
+      {
+        "name": "Lillet",
+        "note": "Another French wine-based aperitif made by a different house to a different recipe, so a drink that names Dubonnet does not take Lillet in its place."
+      }
+    ],
+    "searchOnly": [
+      "dubonnet rouge",
+      "dubonnet red"
+    ]
+  },
+  "forms": [
+    {
+      "id": "standard",
+      "label": "Rouge, French bottling",
+      "proseName": "Dubonnet Rouge",
+      "per100Basis": "ml",
+      "abvPercent": 14.8,
+      "densityGPerMl": 1.03,
+      "densitySource": "estimated",
+      "sugarGPer100": 14.3,
+      "animalOrigin": "varies",
+      "animalOriginNote": "A wine-based aperitif. Wine may be fined with isinglass or gelatine, and the colourant and any animal-derived finings are not declared on the producer's listing, so whether a given bottling is animal-free is a question about that bottling.",
+      "allergenTags": [
+        "sulphites"
+      ],
+      "containsCaffeine": false,
+      "sourceDataset": "Producer published figures",
+      "sourceId": "systembolaget.se/produkt/vin/835001",
+      "sourceNote": "The producer's own listing, which the Swedish state retailer publishes, states 14.8% alc./vol. and 14.3 g of sugar per 100 ml, with Ricard as producer. The sugar is the figure taken here. A second listing from a Canadian retailer gives 130 g per litre, which is within a gram of it, while the Difford's page for the product gives residual sugar as zero; that zero is treated as a missing figure rather than a measurement, because a mistelle-based aperitif of this strength is not dry, so it is not used. The density is not published, so the fortified-wine class (1.03 g/ml) is used and marked estimated; the true figure is higher because the sugar outweighs the alcohol. No energy figure is published on the producer's listing, and no acid figure is published, so neither is given and both read as absent. The product is a mistelle of grapes from the Languedoc-Roussillon with added quinine, cocoa, colombo, orange peel, coffee, cinnamon, camomile and elderflower, per the Difford's description; the coffee and cocoa are flavourings and their caffeine is not quantified, so the flag is set false on that basis."
+    }
+  ]
+}

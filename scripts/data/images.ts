@@ -4,8 +4,14 @@
  *   node scripts/data/images.ts search "negroni cocktail"
  *   node scripts/data/images.ts review "negroni cocktail" --slug negroni
  *   node scripts/data/images.ts review "…" --slug <s> --sheet   # one tiled sheet
+ *   node scripts/data/images.ts review "negroni|negroni cocktail" --slug negroni --sheet
+ *   node scripts/data/images.ts adopt "openverse:<id>" --slug negroni --kind drink --alt "..."
  *   node scripts/data/images.ts adopt "File:Negroni.jpg" --slug negroni --kind drink \
  *        --alt "A Negroni in a rocks glass over a single large cube, orange twist on the rim"
+ *
+ * Two sources, in this order: Wikimedia Commons, then Openverse. `--source`
+ * narrows a search or review to `commons` or `openverse`; a query may hold
+ * several wordings separated by `|`.
  *
  * `review` writes before/after contact sheets into the gitignored
  * `image-review/` scratch. NEVER adopt an image unseen — the whole point of
@@ -23,8 +29,8 @@ import path from 'node:path';
 
 import { attribution, byTitle, search, type Candidate } from './commons.ts';
 import { readLicence } from './licence.ts';
-import { searchOpenverse } from './openverse.ts';
-import { fetchBinary } from './http.ts';
+import { confirmLicence, openverseById, searchOpenverse } from './openverse.ts';
+import { fetchBinary, HttpError } from './http.ts';
 import { RENDITIONS, contactSheet, render, treat, triageSheet } from './image-treatment.ts';
 
 const REVIEW_DIR = 'image-review';
@@ -66,21 +72,70 @@ function describe(c: Candidate, index?: number): void {
   console.log(`      ${c.licenseShortName ?? 'licence unknown'} · ${c.artist ?? 'author unknown'}`);
 }
 
-async function doSearch(query: string, limit: number): Promise<Candidate[]> {
-  const results = await search(query, limit);
-  console.log(
-    `${results.length} candidates for "${query}"  [PD public domain · BY attribution · SA! share-alike]\n`,
-  );
-  results.forEach((c, i) => describe(c, i + 1));
-  if (results.some((c) => c.shareAlike)) {
-    console.log(
-      '\nSA! marks share-alike. Cropping and grading makes a derivative, so adopting one obliges',
-    );
-    console.log(
-      'the result to carry the same licence. Prefer PD or BY where quality is comparable.',
-    );
+type Source = 'commons' | 'openverse';
+
+/** One photograph on offer, whichever source holds it. */
+interface Offer {
+  /** What `adopt` takes. */
+  id: string;
+  label: string;
+  url: string;
+}
+
+const why = (error: unknown): string => (error instanceof Error ? error.message : String(error));
+
+/** A source that failed is reported as failed, never as having found nothing. */
+function failed(source: string, error: unknown): void {
+  process.exitCode = 1;
+  console.log(`\n${source} FAILED: ${why(error)}`);
+  console.log(`This is an error, not an empty result: ${source} was not searched.`);
+}
+
+async function doSearch(query: string, limit: number, sources: Source[]): Promise<Offer[]> {
+  const queries = query
+    .split('|')
+    .map((q) => q.trim())
+    .filter(Boolean);
+  const offers: Offer[] = [];
+
+  if (sources.includes('commons')) {
+    try {
+      const merged = new Map<string, Candidate>();
+      for (const q of queries) for (const c of await search(q, limit)) merged.set(c.title, c);
+      const results = [...merged.values()].slice(0, limit);
+      console.log(
+        `\nCommons: ${results.length} candidate(s) for "${query}"  [PD public domain · BY attribution · SA! share-alike]\n`,
+      );
+      results.forEach((c, i) => describe(c, i + 1));
+      offers.push(...results.map((c) => ({ id: c.title, label: c.title, url: c.previewUrl })));
+    } catch (error) {
+      failed('Commons', error);
+    }
   }
-  return results;
+
+  if (sources.includes('openverse')) {
+    try {
+      const results = await searchOpenverse(queries, limit);
+      console.log(`\nOpenverse: ${results.length} candidate(s) for "${query}"\n`);
+      for (const [i, c] of results.entries()) {
+        const n = offers.length + i + 1;
+        console.log(`${String(n).padStart(2)}. ${c.title.slice(0, 64)}`);
+        console.log(
+          `      openverse:${c.id} · ${c.licence} · ${c.creator} · ${c.provider} ${c.width}x${c.height}`,
+        );
+      }
+      offers.push(
+        ...results.map((c) => ({
+          id: `openverse:${c.id}`,
+          label: `openverse:${c.id}  ${c.title}`,
+          url: c.url,
+        })),
+      );
+    } catch (error) {
+      failed('Openverse', error);
+    }
+  }
+  return offers;
 }
 
 /**
@@ -90,84 +145,68 @@ async function doSearch(query: string, limit: number): Promise<Candidate[]> {
  * on a colour-dominant photograph it should have backed most of the way off,
  * and the sheet is where you confirm it did.
  */
-async function doReview(query: string, slug: string, limit: number, sheet: boolean): Promise<void> {
-  const results = await doSearch(query, limit);
+async function doReview(
+  query: string,
+  slug: string,
+  limit: number,
+  sheet: boolean,
+  sources: Source[],
+): Promise<void> {
+  const offers = await doSearch(query, limit, sources);
   const dir = path.join(REVIEW_DIR, slug);
+  // A second review must not leave the first one's numbers lying beside its own.
+  await rm(dir, { recursive: true, force: true });
   await mkdir(dir, { recursive: true });
 
   console.log(`\nWriting sheets to ${dir}/\n`);
   const tiles: Buffer[] = [];
   const index: string[] = [];
-  for (const [i, candidate] of results.entries()) {
+  for (const offer of offers) {
     try {
-      const original = await fetchBinary(candidate.url, {
-        onRetry: (n, why) => console.error(`  retry ${n}: ${why}`),
+      const original = await fetchBinary(offer.url, {
+        onRetry: (n, reason) => console.error(`  retry ${n}: ${reason}`),
       });
       const { image, report } = await treat(original);
       const after = await image.clone().webp({ quality: 80 }).toBuffer();
       const pair = await contactSheet(original, after);
 
-      const n = String(i + 1).padStart(2, '0');
-      const name = `${n}-${candidate.title
-        .replace(/^File:/, '')
+      // Numbered by what was written, so a tile's number is its line's number.
+      const n = String(index.length + 1).padStart(2, '0');
+      const stem = offer.id
+        .replace(/^(File:|openverse:)/, '')
         .replace(/[^\w.-]+/g, '_')
-        .slice(0, 40)}.webp`;
+        .slice(0, 40);
+      const name = `${n}-${stem}.webp`;
       await writeFile(path.join(dir, name), pair);
       if (sheet) tiles.push(after);
-      index.push(`${n}  ${candidate.title}`);
+      index.push(`${n}  ${offer.label}`);
 
       console.log(
         `  ${name.padEnd(46)} dominance ${report.colourDominance.toFixed(2)} · ` +
           `white balance applied ${(report.appliedStrength * 100).toFixed(0)}%`,
       );
     } catch (error) {
-      console.log(`  ${candidate.title}: ${error instanceof Error ? error.message : error}`);
+      console.log(`  ${offer.id}: ${why(error)}`);
     }
   }
+  await writeFile(path.join(dir, 'candidates.txt'), `${index.join('\n')}\n`, 'utf8');
 
   if (sheet && tiles.length > 0) {
-    await writeFile(path.join(dir, 'candidates.txt'), `${index.join('\n')}\n`, 'utf8');
     const file = path.join(dir, 'sheet.webp');
     await writeFile(file, await triageSheet(tiles));
     console.log(
       `\n${tiles.length} candidate(s). Contact sheet: ${file}\n` +
+        `The line to adopt for each number is in ${path.join(dir, 'candidates.txt')}.\n` +
         `Read the sheet, pick the one that could be right, then open its own ` +
-        `NN-*.webp at full size before adopting — the sheet is triage only and ` +
+        `NN-*.webp at full size before adopting: the sheet is triage only and ` +
         `is too small to show a watermark, a date stamp or the wrong garnish.`,
     );
     return;
   }
 
   console.log('\nLeft half is the original, right half is treated. Look before adopting.');
-  console.log('A strongly coloured drink should show white balance well below full strength —');
+  console.log('A strongly coloured drink should show white balance well below full strength;');
   console.log('if it corrected hard, the background will have gone the opposite colour.');
-}
-
-/**
- * Search everything free that is not on Commons.
- *
- * Prints the exact `adopt-url` line for each candidate, because the failure
- * this pass is prone to is a mistyped licence or a missing page URL, and a
- * command you can copy cannot be mistyped.
- */
-async function doOpen(query: string, limit: number, slug?: string, kind?: string): Promise<void> {
-  const results = await searchOpenverse(query, limit);
-  console.log(`${results.length} free candidate(s) for "${query}" outside Commons\n`);
-  for (const [i, c] of results.entries()) {
-    const size = c.width && c.height ? `${c.width}x${c.height}` : 'size unknown';
-    console.log(`${String(i + 1).padStart(2)}. ${c.title.slice(0, 64)}`);
-    console.log(`    ${c.provider} · ${c.licence} · ${c.creator} · ${size}`);
-    console.log(`    ${c.pageUrl}`);
-    console.log(
-      `    node scripts/data/images.ts adopt-url "${c.url}" --slug ${slug ?? '<slug>'} ` +
-        `--kind ${kind ?? '<kind>'} --alt "..." --source "${c.provider}" ` +
-        `--page "${c.pageUrl}" --author "${c.creator}" --license "${c.licence}"` +
-        (c.licenceUrl ? ` --license-url "${c.licenceUrl}"` : ''),
-    );
-  }
-  if (results.length === 0) {
-    console.log('Nothing free found. That is a result: report it rather than widening to NC.');
-  }
 }
 
 /**
@@ -223,12 +262,6 @@ async function doAdoptUrl(url: string, argv: string[]): Promise<void> {
     process.exit(1);
   }
 
-  const specs = RENDITIONS[kind];
-  if (!specs) {
-    console.error(`Unknown kind "${kind}". One of: ${Object.keys(RENDITIONS).join(', ')}`);
-    process.exit(1);
-  }
-
   console.log(
     `  ${licence.name}${licence.shareAlike ? ' (share-alike: the derivative inherits it)' : ''}`,
   );
@@ -236,8 +269,50 @@ async function doAdoptUrl(url: string, argv: string[]): Promise<void> {
     console.log('  Platform terms rather than a public licence — weaker, and creditable anyway.');
   }
 
+  const record: Record<string, string> = {
+    source,
+    file: url,
+    sourceUrl: page,
+    author,
+    license: licence.name,
+    modified: MODIFIED,
+  };
+  const title = arg('title', argv);
+  if (title) record['title'] = title;
+  if (credit) record['credit'] = credit;
+  if (licenceUrl) record['licenseUrl'] = licenceUrl;
+
+  await publish(url, slug, kind, alt, record);
+}
+
+const MODIFIED = 'Cropped, white-balanced, graded and re-encoded to WebP by eXir.';
+
+/** Download, treat, write every rendition and the manifest entry the site reads. */
+async function publish(
+  url: string,
+  slug: string,
+  kind: Kind,
+  alt: string,
+  record: Record<string, string>,
+): Promise<void> {
+  const specs = RENDITIONS[kind];
+  if (!specs) {
+    console.error(`Unknown kind "${kind}". One of: ${Object.keys(RENDITIONS).join(', ')}`);
+    process.exit(1);
+  }
+
+  const manifest = await loadManifest();
+  const key = `${kind}:${slug}`;
+  const twin = Object.entries(manifest).find(
+    ([other, entry]) => other !== key && entry.attribution['sourceUrl'] === record['sourceUrl'],
+  );
+  if (twin) {
+    console.error(`Refused: this photograph is already on ${twin[0]}.`);
+    process.exit(1);
+  }
+
   const original = await fetchBinary(url, {
-    onRetry: (n, why) => console.error(`  retry ${n}: ${why}`),
+    onRetry: (n, reason) => console.error(`  retry ${n}: ${reason}`),
   });
   const { image, report } = await treat(original);
 
@@ -260,33 +335,20 @@ async function doAdoptUrl(url: string, argv: string[]): Promise<void> {
     console.log(`  ${file.padEnd(34)} ${width}px  ${(buffer.length / 1024).toFixed(0)} kB`);
   }
 
-  const record: Record<string, string> = {
-    source,
-    file: url,
-    sourceUrl: page,
-    author,
-    license: licence.name,
-    modified: 'Cropped, white-balanced, graded and re-encoded to WebP by eXir.',
-  };
-  if (credit) record['credit'] = credit;
-  if (licenceUrl) record['licenseUrl'] = licenceUrl;
-
-  const manifest = await loadManifest();
-  manifest[`${kind}:${slug}`] = { slug, kind, alt, renditions, attribution: record };
+  manifest[key] = { slug, kind, alt, renditions, attribution: record };
   await mkdir(path.dirname(MANIFEST), { recursive: true });
   await writeFile(
     MANIFEST,
-    `${JSON.stringify(Object.fromEntries(Object.entries(manifest).sort()), null, 2)}
-`,
+    `${JSON.stringify(Object.fromEntries(Object.entries(manifest).sort()), null, 2)}\n`,
     'utf8',
   );
 
   console.log(
-    `
-  white balance applied ${(report.appliedStrength * 100).toFixed(0)}% ` +
+    `\n  white balance applied ${(report.appliedStrength * 100).toFixed(0)}% ` +
       `(colour dominance ${report.colourDominance.toFixed(2)})`,
   );
-  console.log(`  ${(total / 1024).toFixed(0)} kB total · manifest updated`);
+  console.log(`  ${(total / 1024).toFixed(0)} kB total across ${specs.length} renditions`);
+  console.log(`  manifest updated: ${MANIFEST}`);
 }
 
 /**
@@ -388,66 +450,51 @@ async function doAdopt(title: string, argv: string[]): Promise<void> {
     console.error('adopt needs --slug and --alt. Alt text is not optional and is not the caption.');
     process.exit(1);
   }
-  const specs = RENDITIONS[kind];
-  if (!specs) {
-    console.error(`Unknown kind "${kind}". One of: ${Object.keys(RENDITIONS).join(', ')}`);
-    process.exit(1);
+
+  if (title.startsWith('openverse:')) {
+    const candidate = await openverseById(title.slice('openverse:'.length));
+    let confirmed;
+    try {
+      confirmed = await confirmLicence(candidate);
+    } catch (error) {
+      // A source that did not answer has refused nothing: say which happened.
+      const down = error instanceof HttpError;
+      console.error(
+        down ? `FAILED, not refused: ${why(error)}. Retry later.` : `Refused: ${why(error)}.`,
+      );
+      process.exit(1);
+    }
+    console.log(
+      `  "${confirmed.title}" by ${confirmed.creator} · ${confirmed.licence.name}, confirmed on ${candidate.pageUrl}`,
+    );
+    const provider = PROVIDERS[candidate.provider] ?? candidate.provider;
+    await publish(candidate.url, slug, kind, alt, {
+      source: provider,
+      title: confirmed.title,
+      file: candidate.url,
+      sourceUrl: candidate.pageUrl,
+      author: confirmed.creator,
+      license: confirmed.licence.name,
+      licenseUrl: confirmed.licenceUrl,
+      modified: MODIFIED,
+    });
+  } else {
+    const candidate = await byTitle(title.startsWith('File:') ? title : `File:${title}`);
+    if (!candidate) {
+      console.error(`No Commons file called "${title}".`);
+      process.exit(1);
+    }
+    describe(candidate);
+    await publish(candidate.url, slug, kind, alt, attribution(candidate));
   }
-
-  const candidate = await byTitle(title.startsWith('File:') ? title : `File:${title}`);
-  if (!candidate) {
-    console.error(`No Commons file called "${title}".`);
-    process.exit(1);
-  }
-  describe(candidate);
-
-  const original = await fetchBinary(candidate.url, {
-    onRetry: (n, why) => console.error(`  retry ${n}: ${why}`),
-  });
-  const { image, report } = await treat(original);
-
-  const outDir = path.join(PUBLIC_DIR, FOLDER[kind] ?? kind);
-  await mkdir(outDir, { recursive: true });
-
-  const renditions: ManifestEntry['renditions'] = {};
-  let total = 0;
-  for (const spec of specs) {
-    const { buffer, width, height } = await render(image, spec);
-    const file = `${slug}-${spec.name}.webp`;
-    await writeFile(path.join(outDir, file), buffer);
-    renditions[spec.name] = {
-      file: `/images/${FOLDER[kind] ?? kind}/${file}`,
-      width,
-      height,
-      bytes: buffer.length,
-    };
-    total += buffer.length;
-    console.log(`  ${file.padEnd(34)} ${width}px  ${(buffer.length / 1024).toFixed(0)} kB`);
-  }
-
-  const manifest = await loadManifest();
-  manifest[`${kind}:${slug}`] = {
-    slug,
-    kind,
-    alt,
-    renditions,
-    attribution: attribution(candidate),
-  };
-  await mkdir(path.dirname(MANIFEST), { recursive: true });
-  await writeFile(
-    MANIFEST,
-    `${JSON.stringify(Object.fromEntries(Object.entries(manifest).sort()), null, 2)}\n`,
-    'utf8',
-  );
-
-  console.log(
-    `\n  white balance applied ${(report.appliedStrength * 100).toFixed(0)}% ` +
-      `(colour dominance ${report.colourDominance.toFixed(2)})`,
-  );
-  console.log(`  ${(total / 1024).toFixed(0)} kB total across ${specs.length} renditions`);
-  console.log(`  manifest updated: ${MANIFEST}`);
   console.log('\nRun `npm run check:images` to see where the budget stands.');
 }
+
+/** Openverse's source codes, as a credit should print them. */
+const PROVIDERS: Record<string, string> = {
+  flickr: 'Flickr',
+  wordpress: 'WordPress Photo Directory',
+};
 
 function arg(name: string, argv: string[]): string | undefined {
   const i = argv.indexOf(`--${name}`);
@@ -458,16 +505,20 @@ async function main(): Promise<void> {
   const [command, target, ...rest] = process.argv.slice(2);
   const argv = [target ?? '', ...rest];
   const limit = Number(arg('limit', argv)) || 10;
+  const only = arg('source', argv);
+  // `adopt-url` uses --source for the credit, so it is read as a filter only here.
+  const sources: Source[] =
+    only === 'commons' || only === 'openverse' ? [only] : ['commons', 'openverse'];
 
   switch (command) {
     case 'search':
       if (!target) return usage();
-      await doSearch(target, limit);
+      await doSearch(target, limit, sources);
       return;
     case 'review': {
       const slug = arg('slug', argv);
       if (!target || !slug) return usage();
-      await doReview(target, slug, limit, process.argv.includes('--sheet'));
+      await doReview(target, slug, limit, process.argv.includes('--sheet'), sources);
       return;
     }
     case 'adopt':
@@ -476,7 +527,7 @@ async function main(): Promise<void> {
       return;
     case 'open':
       if (!target) return usage();
-      await doOpen(target, limit, arg('slug', argv), arg('kind', argv));
+      await doSearch(target, limit, ['openverse']);
       return;
     case 'adopt-url':
       if (!target) return usage();
@@ -495,13 +546,14 @@ async function main(): Promise<void> {
 
 function usage(): void {
   console.log(`Usage:
-  node scripts/data/images.ts search "<query>" [--limit n]
-  node scripts/data/images.ts review "<query>" --slug <slug> [--limit n]
+  node scripts/data/images.ts search "<query>[|<query>]" [--source commons|openverse] [--limit n]
+  node scripts/data/images.ts review "<query>[|<query>]" --slug <slug> [--sheet] [--source ...] [--limit n]
   node scripts/data/images.ts adopt "File:Name.jpg" --slug <slug> --kind drink --alt "..."
-  node scripts/data/images.ts open "<query>" [--limit n] [--slug s] [--kind k]
+  node scripts/data/images.ts adopt "openverse:<id>" --slug <slug> --kind drink --alt "..."
+  node scripts/data/images.ts open "<query>"   (same as search --source openverse)
   node scripts/data/images.ts adopt-url "<image url>" --slug <slug> --kind ingredient
        --alt "..." --source "Flickr" --page "<page url>" --author "..."
-       --license "CC BY 2.0" [--license-url "..."] [--credit "..."]
+       --license "CC BY 2.0" [--license-url "..."] [--title "..."] [--credit "..."]
   node scripts/data/images.ts drop --keys drink:x,ingredient:y --why "reason"
   node scripts/data/images.ts sheet --keys drink:negroni,ingredient:gin [--out file.webp]
 

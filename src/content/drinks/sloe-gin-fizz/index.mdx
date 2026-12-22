@@ -1,0 +1,107 @@
+---
+id: classic
+label: Classic
+name: Sloe Gin Fizz
+subtitle: Sloe gin, lemon and a barspoon of sugar shaken, strained into a chilled highball and topped with sparkling wine.
+defaultDrinks: 1
+method: shaken
+dilutionClass: shaken
+glasswareRef: highball
+iceStyle: none
+servedOverIce: false
+bitterness: low
+batchable: partial
+batchNote: >-
+  The base batches as far as the strain, with the site adding the water the shake
+  would have contributed. The sparkling top is poured per glass at service, as
+  the wine would go flat in a batch.
+zeroProof: false
+family: sour
+difficulty: Easy
+tags:
+  category: [cocktail]
+  origin: [united-states]
+  method: [shaken]
+names:
+  searchOnly:
+    - sloe gin fizz cocktail
+ingredients:
+  - id: sloe
+    ingredientRef: sloe-gin
+    formRef: standard
+    amount: 45
+    unit: ml
+  - id: lemon
+    ingredientRef: lemon-juice
+    formRef: fresh
+    amount: 30
+    unit: ml
+  - id: syrup
+    ingredientRef: rich-simple-syrup
+    formRef: standard
+    amount: 5
+    unit: ml
+  - id: sparkling
+    ingredientRef: sparkling-wine
+    formRef: brut
+    amount: 120
+    unit: ml
+    addedAfterDilution: true
+  - id: twist
+    ingredientRef: lemon
+    formRef: standard
+    amount: 10
+    unit: g
+    garnish: true
+    consumedFraction: 0
+    consumedFractionNote: >-
+      A slice is set on the rim. The rest of the fruit is not part of the drink,
+      but it is still bought.
+steps:
+  - { id: juice, durationSec: 45, type: active, phase: prep }
+  - { id: build, durationSec: 20, type: active, phase: make }
+  - { id: shake, durationSec: 12, type: active, phase: make }
+  - { id: strain, durationSec: 15, type: active, phase: make }
+  - { id: top, durationSec: 5, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: strain
+    text: >-
+      The drink is strained into the glass with no ice in it, so the sloe gin, the
+      lemon and the sugar reach the glass cold and undiluted by the melt. The
+      sparkling wine goes in after the strain, never into the tin.
+  - kind: pitfall
+    text: >-
+      A sparkling wine that is poured in warm loses its bead within moments, and
+      the drink reads as flat sloe gin and lemon rather than a fizz. Chill the
+      bottle and open it when the strain is done.
+makeAhead:
+  aheadInstructions: >-
+    The base batches with the site adding the water the shake would have
+    contributed. The sparkling wine is poured per glass at service, and lemon is
+    squeezed on the day it is needed.
+  batchKeepDays: 1
+  batchStorage: sealed and refrigerated
+  freezable: false
+---
+
+<Step id="juice">
+  Squeeze the <Qty ref="lemon"/> and strain out the pips and pulp.
+</Step>
+
+<Step id="build">
+  Combine the <Qty ref="sloe"/>, the <Qty ref="lemon"/> and the
+  <Qty ref="syrup"/> in a shaker with cubed ice.
+</Step>
+
+<Step id="shake">
+  Shake for <Dur step="shake"/> until the tin is cold.
+</Step>
+
+<Step id="strain">
+  Fine strain into a chilled highball glass with no ice in it.
+</Step>
+
+<Step id="top">
+  Top with the <Qty ref="sparkling"/> and stir gently once.
+</Step>

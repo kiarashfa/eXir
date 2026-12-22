@@ -1,0 +1,85 @@
+---
+id: classic
+label: Classic
+name: Bobby Burns
+subtitle: Blended Scotch, sweet vermouth and Bénédictine, stirred and served up in a coupe.
+defaultDrinks: 1
+method: stirred
+dilutionClass: stirred
+glasswareRef: coupe
+iceStyle: none
+servedOverIce: false
+bitterness: low
+batchable: full
+difficulty: Easy
+family: old-fashioned
+tags:
+  category: [cocktail]
+  origin: [united-states]
+  method: [stirred]
+ingredients:
+  - id: scotch
+    ingredientRef: scotch
+    formRef: blended
+    amount: 45
+    unit: ml
+  - id: vermouth
+    ingredientRef: sweet-vermouth
+    formRef: standard
+    amount: 45
+    unit: ml
+  - id: benedictine
+    ingredientRef: benedictine
+    formRef: standard
+    amount: 7.5
+    unit: ml
+  - id: lemon
+    ingredientRef: lemon
+    formRef: standard
+    amount: 40
+    unit: g
+    garnish: true
+    consumedFraction: 0
+    consumedFractionNote: >-
+      A strip of peel is cut, expressed over the surface and dropped in. The
+      rest of the lemon is not part of the drink but still has to be bought.
+steps:
+  - { id: chill, durationSec: 40, type: active, phase: prep }
+  - { id: stir, durationSec: 25, type: active, phase: make }
+  - { id: strain, durationSec: 15, type: active, phase: make }
+  - { id: garnish, durationSec: 20, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: stir
+    text: >-
+      Scotch, vermouth and liqueur are all clear and spirituous, so the drink
+      is stirred to chill and dilute it and strained up without ice. Stirring
+      keeps the Scotch clear and the drink silky rather than aerated.
+  - kind: pitfall
+    text: >-
+      Sweet vermouth is wine. An opened bottle left out warm goes flat within
+      weeks, and a Bobby Burns made with it tastes of the vermouth rather than
+      the Scotch, which is usually blamed on the whisky.
+---
+
+<Step id="chill">
+  Chill a coupe with cold water or cubed ice while the drink is made, then
+  empty it so the glass is cold and dry when the drink goes in.
+</Step>
+
+<Step id="stir">
+  Put the <Qty ref="scotch"/>, the <Qty ref="vermouth"/> and the
+  <Qty ref="benedictine"/> into a mixing glass with cubed ice, and stir for
+  <Dur step="stir"/>. Stirring is enough to chill the drink without bruising
+  the Scotch.
+</Step>
+
+<Step id="strain">
+  Strain into the chilled coupe. Nothing is served over ice, so the glass
+  holds only the drink.
+</Step>
+
+<Step id="garnish">
+  Cut a <Len cm={5}/> strip of lemon peel, express it over the surface of the
+  drink and drop it in.
+</Step>

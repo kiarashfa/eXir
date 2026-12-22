@@ -1,0 +1,69 @@
+---
+id: classic
+label: Classic
+name: Diamondback
+subtitle: Rye, applejack and yellow Chartreuse in equal shares of two, one and one, stirred and served up.
+defaultDrinks: 1
+method: stirred
+dilutionClass: stirred
+glasswareRef: coupe
+iceStyle: none
+servedOverIce: false
+bitterness: low
+batchable: full
+difficulty: Easy
+family: old-fashioned
+tags:
+  category: [cocktail]
+  origin: [united-states]
+  method: [stirred]
+ingredients:
+  - id: rye
+    ingredientRef: rye
+    formRef: standard
+    amount: 45
+    unit: ml
+  - id: applejack
+    ingredientRef: applejack
+    formRef: standard
+    amount: 22.5
+    unit: ml
+  - id: chartreuse
+    ingredientRef: yellow-chartreuse
+    formRef: standard
+    amount: 22.5
+    unit: ml
+steps:
+  - { id: chill, durationSec: 40, type: active, phase: prep }
+  - { id: stir, durationSec: 25, type: active, phase: make }
+  - { id: strain, durationSec: 15, type: active, phase: make }
+notes:
+  - kind: technique
+    stepRef: stir
+    text: >-
+      All three ingredients are clear and spirituous, so the drink is stirred
+      and strained up rather than shaken. The first printed recipe called for
+      a shake, and that is the one departure from the house method.
+  - kind: pitfall
+    text: >-
+      Yellow Chartreuse is the sweet and gentle bottling, not the green one.
+      Green Chartreuse in the same measure is far more herbal and bitter, and
+      the drink loses the honeyed balance that the rye and apple are meant to
+      sit against.
+---
+
+<Step id="chill">
+  Chill a coupe with cold water or cubed ice while the drink is made, then
+  empty it so the glass is cold and dry when the drink goes in.
+</Step>
+
+<Step id="stir">
+  Put the <Qty ref="rye"/>, the <Qty ref="applejack"/> and the
+  <Qty ref="chartreuse"/> into a mixing glass with cubed ice, and stir for
+  <Dur step="stir"/>, until the outside of the glass is cold to hold.
+</Step>
+
+<Step id="strain">
+  Strain into the chilled coupe. Nothing is served over ice, so the glass
+  holds only the drink, with no garnish to add.
+</Step>
