@@ -8,7 +8,7 @@ import type { BrandConfig } from './brand.ts';
 export default {
   name: 'eXir',
   // The wordmark as HTML. The families are the ones listed in `fonts`; an accent letter is a coloured span.
-  wordmark: `<span style="font-family:Bodoni;font-style:italic;font-weight:400">e</span><span style="font-family:Bodoni;font-weight:600;color:#e9a63f">X</span><span style="font-family:Bodoni;font-style:italic;font-weight:400">ir</span>`,
+  wordmark: `<span style="font-family:Bodoni;font-weight:600">e</span><span style="font-family:Bodoni;font-weight:600;color:#e9a63f">X</span><span style="font-family:Bodoni;font-weight:600">ir</span>`,
   wordmarkSize: 150,
   // One short creative line, specific to this project.
   line: 'Every pour, worked out.',

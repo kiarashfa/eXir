@@ -22,7 +22,6 @@
     "check:fixtures": "node scripts/integrity/run.ts --content test-fixtures/engine-content",
     "check:contrast": "node scripts/integrity/contrast.ts",
     "brand": "node scripts/brand/brand.ts",
-    "brand:icons": "node scripts/brand/icons.mjs",
     "check:layout": "node scripts/integrity/layout.mjs",
     "format": "prettier --write .",
     "format:check": "prettier --check .",

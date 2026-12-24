@@ -59,29 +59,24 @@
 
 .logo {
   display: flex;
-  align-items: center;
-  gap: 10px;
+  align-items: baseline;
+  gap: 7px;
   font-family: var(--font-display);
-  font-size: 25px;
-  letter-spacing: -0.01em;
+  font-size: 26px;
+  font-weight: 600;
   line-height: 1;
   text-decoration: none;
 }
-/* Optically aligned rather than baseline-aligned: the badge is a square and the
-   wordmark is a didone with a high cap height, so matching their boxes leaves
-   the mark sitting low. */
+/* The glass stands on the line of the letters, and its rim is level with the
+   top of the X: the glass is 24.6 of the 32 units of the file, the capital
+   0.75 of the font size. */
 .logo-mark {
+  position: relative;
+  top: 0.4px;
   display: block;
-  width: 26px;
-  height: 26px;
-  margin-top: -2px;
+  width: 25.4px;
+  height: 25.4px;
   flex: 0 0 auto;
-}
-/* The letters lean and the X stands still. A didone italic against its own
-   roman is the whole trick, and the upright letter is the one that reads as
-   the mark. */
-.logo span {
-  font-style: italic;
 }
 /* `--brand-mark`, not `--accent`. The accent is darkened in the light theme so
    it can carry TEXT at 4.5:1; the wordmark's X is not text but half of a
@@ -90,7 +85,6 @@
 .logo b {
   font-weight: 600;
   color: var(--brand-mark);
-  font-style: normal;
 }
 
 .nav {
@@ -1292,10 +1286,8 @@
   font-size: 16px;
   line-height: 1;
   color: var(--ink);
-  font-style: italic;
 }
 .site-foot .foot-brand b {
-  font-style: normal;
   font-weight: 600;
   color: var(--brand-mark);
 }
